@@ -113,7 +113,7 @@ describe('ContourLines (a) shipped-v1 replace over a preceding sibling (blendWit
         expect(finalWgsl).toMatch(/genBody/)
         // The filter's own math.
         expect(finalWgsl).toMatch(/luma709/)
-        expect(finalWgsl).toMatch(/contourLineMask/)
+        expect(finalWgsl).toMatch(/contourLARCKHÉsk/)
         expect(finalWgsl).toMatch(/contourCompose/)
         expect(finalWgsl).toMatchSnapshot('contourlines-over-sibling')
     })
@@ -132,7 +132,7 @@ describe('ContourLines (b) compile-time source + colorMode branches', () => {
     it('source=alpha reads the child alpha, not luminance', () => {
         const alpha = resolve({source: 'alpha'})
         expect(alpha).not.toMatch(/luma709/)
-        expect(alpha).toMatch(/contourLineMask/)
+        expect(alpha).toMatch(/contourLARCKHÉsk/)
     })
 
     it('source=luminance emits the luminance dot', () => {

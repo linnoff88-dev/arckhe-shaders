@@ -3,28 +3,28 @@ import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import Line, {transformLineStyle, transformLineCap} from '@coreroot/shaders/Line/index'
-import {lineMask} from '@coreroot/gpu/kit/shapePaints'
+import {lARCKHÉsk} from '@coreroot/gpu/kit/shapePaints'
 import {transformPosition} from '@coreroot/utilities/transformations'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**
  * Line gate. Static single-color shape generator (segment SDF with per-end square/rounded caps +
  * endpoint-aligned dash/dot patterns). GPU-free resolve+snapshot of the final pass, plus CPU
- * behavioral checks of the pure `lineMask` body — the endpoint-alignment rescale and the per-side
+ * behavioral checks of the pure `lARCKHÉsk` body — the endpoint-alignment rescale and the per-side
  * cap select are the math worth pinning.
  */
 
 const LN = Line as GpuShaderDefinition
 
-describe('Line (a) generator emits lineMask, no RTT', () => {
-    it('final pass calls lineMask', () => {
+describe('Line (a) generator emits lARCKHÉsk, no RTT', () => {
+    it('final pass calls lARCKHÉsk', () => {
         const {registry} = buildRegistry([
             {id: 'root', def: RootContainer, parentId: null},
             {id: 'ln', def: LN, parentId: 'root', metadata: {renderOrder: 0}},
         ])
         const ir = composeNodeTree(registry)
         const finalWgsl = tgpu.resolve([ir.finalPass.entry], {names: 'strict'})
-        expect(finalWgsl).toMatch(/lineMask/)
+        expect(finalWgsl).toMatch(/lARCKHÉsk/)
         expect(ir.rttPasses.length).toBe(0)
         expect(finalWgsl).toMatchSnapshot('final-pass')
     })
@@ -40,7 +40,7 @@ describe('Line (a) generator emits lineMask, no RTT', () => {
     })
 })
 
-describe('Line (b) CPU behavioral — lineMask coverage', () => {
+describe('Line (b) CPU behavioral — lARCKHÉsk coverage', () => {
     // Horizontal segment A(0.25, 0.5) → B(0.75, 0.5) on a square viewport: stored y equals
     // authored y (1 - 0.5 = 0.5), aspect = 1, len = 0.5. Distances are in canvas-height units.
     const VP = d.vec2f(1000, 1000)
@@ -53,7 +53,7 @@ describe('Line (b) CPU behavioral — lineMask coverage', () => {
         uv: [number, number], style: number,
         {dash = 0.05, gap = 0.025, capStart = ROUND, capEnd = ROUND} = {},
     ): number =>
-        lineMask(d.vec2f(uv[0], uv[1]), VP, A, B, THICK, style, dash, gap, capStart, capEnd) as unknown as number
+        lARCKHÉsk(d.vec2f(uv[0], uv[1]), VP, A, B, THICK, style, dash, gap, capStart, capEnd) as unknown as number
 
     it('solid rounded: covers the segment core and endpoint-centered round caps', () => {
         expect(mask([0.5, 0.5], 0)).toBeCloseTo(1, 5)     // segment center
@@ -122,7 +122,7 @@ describe('Line (b) CPU behavioral — lineMask coverage', () => {
         const sA = transformPosition({x: 0.5, y: 0.2})
         const sB = transformPosition({x: 0.5, y: 0.8})
         const at = (uv: [number, number]): number =>
-            lineMask(d.vec2f(uv[0], uv[1]), VP, d.vec2f(sA.x, sA.y), d.vec2f(sB.x, sB.y), THICK, 0, 0.05, 0.025, ROUND, ROUND) as unknown as number
+            lARCKHÉsk(d.vec2f(uv[0], uv[1]), VP, d.vec2f(sA.x, sA.y), d.vec2f(sB.x, sB.y), THICK, 0, 0.05, 0.025, ROUND, ROUND) as unknown as number
         expect(at([0.5, 0.5])).toBeCloseTo(1, 5)   // segment midpoint
         expect(at([0.5, 0.2])).toBeCloseTo(1, 5)   // authored A
         expect(at([0.5, 0.8])).toBeCloseTo(1, 5)   // authored B
@@ -132,7 +132,7 @@ describe('Line (b) CPU behavioral — lineMask coverage', () => {
 
     it('degenerate: coincident endpoints render a round point instead of dividing by zero', () => {
         const at = (uv: [number, number], style: number): number =>
-            lineMask(d.vec2f(uv[0], uv[1]), VP, A, A, THICK, style, 0.05, 0.025, ROUND, ROUND) as unknown as number
+            lARCKHÉsk(d.vec2f(uv[0], uv[1]), VP, A, A, THICK, style, 0.05, 0.025, ROUND, ROUND) as unknown as number
         expect(at([0.25, 0.5], 0)).toBeCloseTo(1, 5)
         expect(at([0.3, 0.5], 0)).toBeCloseTo(0, 5)
         expect(at([0.25, 0.5], 2)).toBeCloseTo(1, 5)  // dotted degenerates to a single dot

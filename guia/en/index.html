@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<!-- INEMA guide for the inematds/shaders mirror (original: shader-effects-inc/shaders, MIT).
+<!-- ARCKHÉ guide for the linnoff88-dev/shaders mirror (original: shader-effects-inc/shaders, MIT).
      PT is the source; en/ and es/ are translated copies. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shaders — WebGPU effects for websites</title>
-<meta name="description" content="INEMA guide to Shaders: more than 200 free (MIT) WebGPU visual effects as components for React, Vue, Svelte, Solid and JavaScript. Live demo, step by step, what is free and what is Pro, and things to watch out for.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/shaders/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/shaders/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/shaders/guia/es/">
+<meta name="description" content="ARCKHÉ guide to Shaders: more than 200 free (MIT) WebGPU visual effects as components for React, Vue, Svelte, Solid and JavaScript. Live demo, step by step, what is free and what is Pro, and things to watch out for.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -42,8 +42,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -119,19 +119,19 @@
   <a class="brand" href="#top"><span class="emoji">✨</span> Shaders</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#demo">Demo</a>
     <a class="sec" href="#oque">What it is</a>
     <a class="sec" href="#guia">How to use</a>
-    <a class="sec" href="#inema">At INEMA</a>
+    <a class="sec" href="#ARCKHÉ">At ARCKHÉ</a>
     <a class="sec" href="#cuidados">Cautions</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/shaders" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/shaders" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -140,7 +140,7 @@
   <div class="wrap">
     <div>
       <span class="chip">WebGPU effects · free · MIT</span>
-      <h1>Give your site <span class="amb">cinema-grade</span> effects</h1>
+      <h1>Give your site <span class="amb">cARCKHÉ-grade</span> effects</h1>
       <p class="lead">More than 200 visual effects (living gradients, glass, metal, light, particles) that you drop into the page like a component.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
@@ -172,7 +172,7 @@
 <section id="oque"><div class="wrap">
   <span class="chip">What it is</span>
   <h2>GPU effects you assemble as layers</h2>
-  <p class="sub">It is an npm package (<code>shaders</code>, version 4.0.4 on Oct 18, 2026) maintained by Shader Effects Inc. This repository, <code>inematds/shaders</code>, is a mirror with this guide; the original project is <a href="https://github.com/shader-effects-inc/shaders" target="_blank" rel="noopener">shader-effects-inc/shaders</a>.</p>
+  <p class="sub">It is an npm package (<code>shaders</code>, version 4.0.4 on Oct 18, 2026) maintained by Shader Effects Inc. This repository, <code>linnoff88-dev/shaders</code>, is a mirror with this guide; the original project is <a href="https://github.com/shader-effects-inc/shaders" target="_blank" rel="noopener">shader-effects-inc/shaders</a>.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner: components, visual editor, CLI, MCP for agents, your own shader, free vs Pro" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧩 200+ components</h3><p>Gradients, noise, glass, metal, light, distortions, transitions, blurs and cursor effects. One <code>&lt;Shader&gt;</code> draws the canvas and each child is a layer.</p></div>
@@ -315,8 +315,8 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
   </div></div>
 </div></section>
 
-<section id="inema"><div class="wrap">
-  <span class="chip">At INEMA</span>
+<section id="ARCKHÉ"><div class="wrap">
+  <span class="chip">At ARCKHÉ</span>
   <h2>Where this fits in our projects</h2>
   <p class="sub">The library shines on website pages. For video and courses, go slowly.</p>
   <div class="grid g2">
@@ -348,10 +348,10 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
 <footer>
   <div class="wrap">
     <div class="pill">WebGPU</div><div class="pill">TypeScript</div><div class="pill">MIT</div>
-    <p style="margin-top:18px">Shaders © Shader Effects, Inc. · mirror with INEMA guide ·
+    <p style="margin-top:18px">Shaders © Shader Effects, Inc. · mirror with ARCKHÉ guide ·
       <a href="https://github.com/shader-effects-inc/shaders">original</a> ·
-      <a href="https://github.com/inematds/shaders">inematds/shaders</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/shaders">linnoff88-dev/shaders</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

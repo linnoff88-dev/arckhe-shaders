@@ -1,6 +1,6 @@
-# Shaders — WebGPU effects for websites (mirror + INEMA guide)
+# Shaders — WebGPU effects for websites (mirror + ARCKHÉ guide)
 
-[![Websites with Shaders](guia/assets/banner-en.jpg)](https://inematds.github.io/shaders/guia/en/)
+[![Websites with Shaders](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Shaders is a free, open-source library (MIT license) with more than 200 visual e
 
 ## 📖 Guide
 
-Full guide (live demo + step by step + caveats): **https://inematds.github.io/shaders/guia/en/**
+Full guide (live demo + step by step + caveats): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 ## Quick start
 
@@ -35,8 +35,8 @@ import { Shader, LinearGradient, CursorTrail } from 'shaders/react'
 
 ## Credits
 
-This repository is a **mirror** of [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) (© Shader Effects, Inc., MIT license), with the INEMA guide in the `guia/` folder. The original README is in [README.upstream.md](README.upstream.md). The author's release and test workflows were removed from the mirror; only the GitHub Pages deploy remains.
+This repository is a **mirror** of [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) (© Shader Effects, Inc., MIT license), with the ARCKHÉ guide in the `guia/` folder. The original README is in [README.upstream.md](README.upstream.md). The author's release and test workflows were removed from the mirror; only the GitHub Pages deploy remains.
 
 ---
 
-[INEMA.CLUB](https://inema.club)
+[ARCKHÉ AI](https://ARCKHÉ AI)

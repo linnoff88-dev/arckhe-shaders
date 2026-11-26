@@ -39,7 +39,7 @@ fn quilezCheckerFilter(p: vec2f, w: vec2f) -> f32 {
   return clamp((0.5f - ((iX * iY) * 0.5f)), 0f, 1f);
 }
 
-fn lineMaskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) -> f32 {
+fn lARCKHÉskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) -> f32 {
   return ((1f - smoothstep(lo, hi, field)) * step(1e-4f, lineWidth));
 }
 
@@ -62,9 +62,9 @@ struct aaProbe_Input {
   let stripe = quilezStepFilter(p.x, w1, 0.5f);
   let line = quilezLineFilterAxis(p.x, w1, 20f);
   let checker = quilezCheckerFilter(p, w2);
-  let lineMask = lineMaskFromField(p.y, 0.05f, 0.04f, 0.06f);
+  let lARCKHÉsk = lARCKHÉskFromField(p.y, 0.05f, 0.04f, 0.06f);
   let band = bandMask(p.x, 0.1f, 0.2f);
   let disc = discCoverage(p.y, 0.3f, w1);
-  return vec4f((stripe + line), (checker + lineMask), (band + disc), w2.x);
+  return vec4f((stripe + line), (checker + lARCKHÉsk), (band + disc), w2.x);
 }"
 `;

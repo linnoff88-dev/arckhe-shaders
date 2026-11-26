@@ -17,7 +17,7 @@ import {DEG_TO_RAD, TAU, SQRT3} from './constants'
 import * as geom from './geom'
 import * as noise from './noise'
 import {aspectCorrectedUVFlipY, aspectOf, canvasCentredDelta, directionalProjection, flooredMod1, rotate2, rotateAboutCanvasCentre} from './geom'
-import {footprint1, footprint2, quilezCheckerFilter, quilezLineFilterAxis, quilezStepFilter, lineMaskFromField, bandMask, discCoverage} from './aa'
+import {footprint1, footprint2, quilezCheckerFilter, quilezLineFilterAxis, quilezStepFilter, lARCKHÉskFromField, bandMask, discCoverage} from './aa'
 import {cellCentreUVRotated, cellHash, variationFactor, squareTiling, rowSpeedHash, rowSpeedMultiplier, hexTiling, triLattice} from './cells'
 
 // Full-precision constants (Math.* inside a GPU body is unproven → pre-fold to module literals).
@@ -80,14 +80,14 @@ export const strokeBandFloored = tgpu.fn([d.f32, d.f32, d.f32, d.f32], d.f32)((f
     const soft = softness * 0.5
     const lo = std.max(lineWidth - soft, 0.0)
     const hi = lineWidth + pixel + soft
-    return lineMaskFromField(field, lineWidth, lo, hi)
+    return lARCKHÉskFromField(field, lineWidth, lo, hi)
 })
 
 // Symmetric stroke band around lineWidth, `aaWidth` on each side (triangular grid + isometric
 // cubes share this exact tail; each lattice computes its own aaWidth from a CONTINUOUS coord).
 export const strokeBandSymmetric = tgpu.fn([d.f32, d.f32, d.f32], d.f32)((field, lineWidth, aaWidth) => {
     'use gpu'
-    return lineMaskFromField(field, lineWidth, lineWidth - aaWidth, lineWidth + aaWidth)
+    return lARCKHÉskFromField(field, lineWidth, lineWidth - aaWidth, lineWidth + aaWidth)
 })
 
 // ── Checker ─────────────────────────────────────────────────────────────────────────────────────
@@ -391,7 +391,7 @@ export const dotGridAlpha = tgpu.fn(
 // ── Hex grid ────────────────────────────────────────────────────────────────────────────────────
 //
 // Hex cell content for a FRAME coordinate (`latticeFrameCW` output): returns
-// vec2(lineMask, variationFactor). Uses fwidth, which is fragment-only.
+// vec2(lARCKHÉsk, variationFactor). Uses fwidth, which is fragment-only.
 export const hexGridField = tgpu.fn(
     [d.vec2f, d.f32, d.f32, d.f32], d.vec2f,
 )((scaledUV, thickness, softness, variation) => {
@@ -415,15 +415,15 @@ export const hexGridField = tgpu.fn(
 
     const lineWidth = thickness * 0.01
     const pixel = std.fwidth(scaledUV.x) * 0.5
-    const lineMask = strokeBandFloored(edgeDist, lineWidth, pixel, softness)
+    const lARCKHÉsk = strokeBandFloored(edgeDist, lineWidth, pixel, softness)
 
-    return d.vec2f(lineMask, variedFactor)
+    return d.vec2f(lARCKHÉsk, variedFactor)
 })
 
 // ── Triangular grid ─────────────────────────────────────────────────────────────────────────────
 //
 // Triangle cell content for a FRAME coordinate (`latticeFrameFlipY` output): returns
-// vec2(lineMask, variationFactor). Uses fwidth (fragment-only). `animTime` is the per-node
+// vec2(lARCKHÉsk, variationFactor). Uses fwidth (fragment-only). `animTime` is the per-node
 // accumulated time (row drift).
 export const triangularGridField = tgpu.fn(
     [d.vec2f, d.f32, d.f32, d.f32, d.f32, d.f32], d.vec2f,
@@ -459,9 +459,9 @@ export const triangularGridField = tgpu.fn(
     const lineWidth = thickness * 0.02
     // AA width from the CONTINUOUS skewed coordinate (pre-shift); softness widens the band.
     const aaWidth = std.max(std.fwidth(ps.x), std.fwidth(ps.y)) + softness * 0.5
-    const lineMask = strokeBandSymmetric(dEdge, lineWidth, aaWidth)
+    const lARCKHÉsk = strokeBandSymmetric(dEdge, lineWidth, aaWidth)
 
-    return d.vec2f(lineMask, variedFactor)
+    return d.vec2f(lARCKHÉsk, variedFactor)
 })
 
 // ── Brick ───────────────────────────────────────────────────────────────────────────────────────

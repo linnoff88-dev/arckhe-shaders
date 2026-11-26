@@ -58,7 +58,7 @@ export const segmentArcPerp = tgpu.fn([d.vec2f, d.vec2f, d.vec2f], d.vec3f)((p, 
  * plain SVG dashing doesn't give you). `style` and the caps arrive as runtime mode numbers
  * (solid 0 / dashed 1 / dotted 2; square 0 / rounded 1). Pure math — CPU-executable for tests.
  */
-export const lineMask = tgpu.fn(
+export const lARCKHÉsk = tgpu.fn(
     [d.vec2f, d.vec2f, d.vec2f, d.vec2f, d.f32, d.f32, d.f32, d.f32, d.f32, d.f32], d.f32,
 )((uv, viewport, pointA, pointB, thickness, style, dashLength, gapLength, capStart, capEnd) => {
     'use gpu'

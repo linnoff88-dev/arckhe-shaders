@@ -5,7 +5,7 @@ import {
     discCoverage,
     footprint1,
     footprint2,
-    lineMaskFromField,
+    lARCKHÉskFromField,
     quilezCheckerFilter,
     quilezLineFilterAxis,
     quilezStepFilter,
@@ -144,7 +144,7 @@ describe('aa — Quilez checkerboard filter', () => {
 
 describe('aa — line mask from a distance field', () => {
     const mask = (field: number, lineWidth: number, lo: number, hi: number) =>
-        lineMaskFromField(field, lineWidth, lo, hi) as unknown as number
+        lARCKHÉskFromField(field, lineWidth, lo, hi) as unknown as number
 
     it('is a FALLING ramp — 1 on the field zero set, 0 far from it', () => {
         expect(mask(0, 0.05, 0.04, 0.06)).toBeCloseTo(1)
@@ -234,10 +234,10 @@ describe('resolve gate — aa fns emit valid WGSL (incl. the derivative-taking f
             const stripe = quilezStepFilter(p.x, w1, 0.5)
             const line = quilezLineFilterAxis(p.x, w1, 20.0)
             const checker = quilezCheckerFilter(p, w2)
-            const lineMask = lineMaskFromField(p.y, 0.05, 0.04, 0.06)
+            const lARCKHÉsk = lARCKHÉskFromField(p.y, 0.05, 0.04, 0.06)
             const band = bandMask(p.x, 0.1, 0.2)
             const disc = discCoverage(p.y, 0.3, w1)
-            return d.vec4f(stripe + line, checker + lineMask, band + disc, w2.x)
+            return d.vec4f(stripe + line, checker + lARCKHÉsk, band + disc, w2.x)
         })
         .$name('aaProbe')
 
@@ -249,7 +249,7 @@ describe('resolve gate — aa fns emit valid WGSL (incl. the derivative-taking f
             'quilezStepFilter',
             'quilezLineFilterAxis',
             'quilezCheckerFilter',
-            'lineMaskFromField',
+            'lARCKHÉskFromField',
             'bandMask',
             'discCoverage',
         ]) {

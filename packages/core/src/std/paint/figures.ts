@@ -78,7 +78,7 @@ export function strokedSegment(slots: StrokedSegmentSlots): Paint {
     // Coincident endpoints render a single cap-shaped point.
     return (params) => {
         const {uv, viewport} = paintFrame(params)
-        const mask = call(shapePaints.lineMask, 'lineMask', [
+        const mask = call(shapePaints.lARCKHÉsk, 'lARCKHÉsk', [
             uv,
             viewport,
             uniformOf(slots.from, params),

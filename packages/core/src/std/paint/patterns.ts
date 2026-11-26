@@ -602,7 +602,7 @@ export function gridLines(slots: {
     variation: PropRef
 }): {lines: PatternPaint; shade: PatternPaint} {
     // Quilez axis integrals over the dpdx/dpdy footprint of the frame coordinate; the body
-    // returns vec2(lineMask, cellVariationFactor) and both readers share it.
+    // returns vec2(lARCKHÉsk, cellVariationFactor) and both readers share it.
     const field = shared<GpuFragmentParams>((params) => local(call(patternPaints.gridField, 'gridField', [
         slots.frame(params), uniformOf(slots.thickness, params), uniformOf(slots.softness, params), uniformOf(slots.variation, params),
     ]), 'gridField'))
@@ -630,7 +630,7 @@ export function hexLines(slots: {
     variation: PropRef
 }): {lines: PatternPaint; shade: PatternPaint} {
     // Pointy-top hex tiling (period √3 × 1) in the frame coordinate; returns
-    // vec2(lineMask, variationFactor), shared by both readers.
+    // vec2(lARCKHÉsk, variationFactor), shared by both readers.
     const field = shared<GpuFragmentParams>((params) => local(call(patternPaints.hexGridField, 'hexGridField', [
         slots.frame(params), uniformOf(slots.thickness, params), uniformOf(slots.softness, params), uniformOf(slots.variation, params),
     ]), 'hexField'))
@@ -660,7 +660,7 @@ export function triangleLines(slots: {
     speedVariance: PropRef
 }): {lines: PatternPaint; shade: PatternPaint} {
     // Skewed equilateral-triangle lattice with per-row animated drift (the node's accumulated
-    // time × per-row random speed); returns vec2(lineMask, variationFactor), shared.
+    // time × per-row random speed); returns vec2(lARCKHÉsk, variationFactor), shared.
     const field = shared<GpuFragmentParams>((params) => local(call(patternPaints.triangularGridField, 'triangularGridField', [
         slots.frame(params),
         uniformOf(slots.thickness, params),

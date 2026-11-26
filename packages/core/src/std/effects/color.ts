@@ -289,12 +289,12 @@ export function isolines(slots: {
                 : {fn: colorOps.isolinesFromLuma, hint: 'isolinesFromLuma'},
         args: (params) =>
             [slots.levels, slots.lineWidth, slots.softness, slots.gamma, slots.invert].map((s) => resolveArg(s, params)),
-        compose: (lineMask, params) => {
+        compose: (lARCKHÉsk, params) => {
             // Compile-time color mode: source → line=child.rgb@α1 over transparent; custom → props.
             const custom = colorModeOf(params.propValues[slots.colorMode.name]) === 1
             const bg = custom ? uniformOf(slots.backgroundColor, params) : ZERO
             const line = custom ? uniformOf(slots.lineColor, params) : vec4(params.childNode.member('rgb'), floatE(1))
-            return call(colorOps.contourCompose, 'contourCompose', [bg, line, lineMask])
+            return call(colorOps.contourCompose, 'contourCompose', [bg, line, lARCKHÉsk])
         },
     }
 }

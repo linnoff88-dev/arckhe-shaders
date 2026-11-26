@@ -654,12 +654,12 @@ per-pixel edge filters here.*
   it is why a receding checkerboard fades to flat gray instead of into moiré); do not "fix" it with a
   sharpening term.
 
-### aa.lineMaskFromField / bandMask / discCoverage
-- **Import:** `const {lineMaskFromField, bandMask, discCoverage} = aa`
-- **Signature:** body fns. `lineMaskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) → f32`;
+### aa.lARCKHÉskFromField / bandMask / discCoverage
+- **Import:** `const {lARCKHÉskFromField, bandMask, discCoverage} = aa`
+- **Signature:** body fns. `lARCKHÉskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) → f32`;
   `bandMask(x: f32, lo: f32, hi: f32) → f32` = `smoothstep(lo, hi, x) * smoothstep(lo, hi, 1 - x)`;
   `discCoverage(dist: f32, radius: f32, footprint: f32) → f32`.
-- **Use when:** ending any SDF-based grid (`lineMaskFromField`), drawing an inset band inside a unit cell
+- **Use when:** ending any SDF-based grid (`lARCKHÉskFromField`), drawing an inset band inside a unit cell
   (`bandMask` — 1 mid-cell, falling to 0 within `[lo, hi]` of both edges; multiply an X band by a Y band
   for an inset rectangle: a brick face, a woven thread's crossing), or an anti-aliased disc
   (`discCoverage`). **Do NOT hand-roll:**
@@ -667,7 +667,7 @@ per-pixel edge filters here.*
   ramp placement, which is the part people get wrong.
 - **Used by:** `Truchet`, `HexGrid`, `IsometricCubes`, `TriangularGrid` (line mask); `Weave`,
   `BrickPattern` (2 sites each, band); `DotGrid` (disc).
-- **Traps:** `lineMaskFromField` carries two details. (1) The smoothstep is INVERTED, not reversed —
+- **Traps:** `lARCKHÉskFromField` carries two details. (1) The smoothstep is INVERTED, not reversed —
   `smoothstep(hi, lo, x)` with `hi > lo` is undefined in WGSL, which requires `edge0 < edge1`. (2) The
   `step(1e-4, lineWidth)` factor is a **kill switch**, not a rounding guard: at `lineWidth = 0` the band
   collapses onto the field's zero set but does not vanish, so without it a "thickness 0" pattern still

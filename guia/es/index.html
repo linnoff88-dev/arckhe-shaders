@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<!-- Guía INEMA del espejo inematds/shaders (original: shader-effects-inc/shaders, MIT).
+<!-- Guía ARCKHÉ del espejo linnoff88-dev/shaders (original: shader-effects-inc/shaders, MIT).
      PT es la fuente; en/ y es/ son copias traducidas. -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shaders — efectos WebGPU para sitios web</title>
-<meta name="description" content="Guía INEMA de Shaders: más de 200 efectos visuales WebGPU gratis (MIT) como componentes para React, Vue, Svelte, Solid y JavaScript. Demo en vivo, paso a paso, qué es gratis y qué es Pro, y precauciones.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/shaders/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/shaders/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/shaders/guia/es/">
+<meta name="description" content="Guía ARCKHÉ de Shaders: más de 200 efectos visuales WebGPU gratis (MIT) como componentes para React, Vue, Svelte, Solid y JavaScript. Demo en vivo, paso a paso, qué es gratis y qué es Pro, y precauciones.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -42,8 +42,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -119,19 +119,19 @@
   <a class="brand" href="#top"><span class="emoji">✨</span> Shaders</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#demo">Demo</a>
     <a class="sec" href="#oque">Qué es</a>
     <a class="sec" href="#guia">Guía de uso</a>
-    <a class="sec" href="#inema">En INEMA</a>
+    <a class="sec" href="#ARCKHÉ">En ARCKHÉ</a>
     <a class="sec" href="#cuidados">Precauciones</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/shaders" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/shaders" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -172,7 +172,7 @@
 <section id="oque"><div class="wrap">
   <span class="chip">Qué es</span>
   <h2>Efectos de GPU que se arman como capas</h2>
-  <p class="sub">Es un paquete npm (<code>shaders</code>, versión 4.0.4 al 18/10/2026) mantenido por Shader Effects Inc. Este repositorio <code>inematds/shaders</code> es un espejo con esta guía; el proyecto original es <a href="https://github.com/shader-effects-inc/shaders" target="_blank" rel="noopener">shader-effects-inc/shaders</a>.</p>
+  <p class="sub">Es un paquete npm (<code>shaders</code>, versión 4.0.4 al 18/10/2026) mantenido por Shader Effects Inc. Este repositorio <code>linnoff88-dev/shaders</code> es un espejo con esta guía; el proyecto original es <a href="https://github.com/shader-effects-inc/shaders" target="_blank" rel="noopener">shader-effects-inc/shaders</a>.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Banner: componentes, editor visual, CLI, MCP para agentes, shader propio, gratis vs Pro" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧩 200+ componentes</h3><p>Degradados, ruidos, vidrio, metal, luz, distorsiones, transiciones, desenfoques y efectos de cursor. Un <code>&lt;Shader&gt;</code> dibuja el canvas y cada hijo es una capa.</p></div>
@@ -315,8 +315,8 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
   </div></div>
 </div></section>
 
-<section id="inema"><div class="wrap">
-  <span class="chip">En INEMA</span>
+<section id="ARCKHÉ"><div class="wrap">
+  <span class="chip">En ARCKHÉ</span>
   <h2>Dónde encaja esto en nuestros proyectos</h2>
   <p class="sub">La biblioteca brilla en páginas de sitios web. En video y en cursos, conviene ir con calma.</p>
   <div class="grid g2">
@@ -348,10 +348,10 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
 <footer>
   <div class="wrap">
     <div class="pill">WebGPU</div><div class="pill">TypeScript</div><div class="pill">MIT</div>
-    <p style="margin-top:18px">Shaders © Shader Effects, Inc. · espejo con guía INEMA ·
+    <p style="margin-top:18px">Shaders © Shader Effects, Inc. · espejo con guía ARCKHÉ ·
       <a href="https://github.com/shader-effects-inc/shaders">original</a> ·
-      <a href="https://github.com/inematds/shaders">inematds/shaders</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/shaders">linnoff88-dev/shaders</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

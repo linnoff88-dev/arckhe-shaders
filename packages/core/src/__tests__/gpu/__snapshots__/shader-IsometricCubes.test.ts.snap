@@ -24,12 +24,12 @@ fn cellHash(id: vec2f) -> f32 {
   return fract((q1.x * q1.y));
 }
 
-fn lineMaskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) -> f32 {
+fn lARCKHÉskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) -> f32 {
   return ((1f - smoothstep(lo, hi, field)) * step(1e-4f, lineWidth));
 }
 
 fn strokeBandSymmetric(field: f32, lineWidth: f32, aaWidth: f32) -> f32 {
-  return lineMaskFromField(field, lineWidth, (lineWidth - aaWidth), (lineWidth + aaWidth));
+  return lARCKHÉskFromField(field, lineWidth, (lineWidth - aaWidth), (lineWidth + aaWidth));
 }
 
 fn isoCubeField(scaledUV: vec2f, thickness: f32, softness: f32) -> vec3f {

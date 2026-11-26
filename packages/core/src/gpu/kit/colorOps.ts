@@ -293,7 +293,7 @@ export const filmGrain = tgpu.fn([d.vec4f, d.vec2f, d.vec2f, d.f32, d.f32, d.f32
  * ramp). `invert` is the runtime boolean uniform (1 true / -1 false). fwidth is fragment-only,
  * so it lives in this body.
  */
-export const contourLineMask = tgpu.fn([d.f32, d.f32, d.f32, d.f32, d.f32, d.f32], d.f32)(
+export const contourLARCKHÉsk = tgpu.fn([d.f32, d.f32, d.f32, d.f32, d.f32, d.f32], d.f32)(
     (sourceValue, levels, lineWidth, softness, gamma, invert) => {
         'use gpu'
         const invertedValue = std.select(sourceValue, 1.0 - sourceValue, invert > 0.5)
@@ -312,14 +312,14 @@ export const contourLineMask = tgpu.fn([d.f32, d.f32, d.f32, d.f32, d.f32, d.f32
 export const isolinesFromLuma = tgpu.fn([d.vec4f, d.f32, d.f32, d.f32, d.f32, d.f32], d.f32)(
     (color, levels, lineWidth, softness, gamma, invert) => {
         'use gpu'
-        return contourLineMask(luma709Dot(color.xyz), levels, lineWidth, softness, gamma, invert)
+        return contourLARCKHÉsk(luma709Dot(color.xyz), levels, lineWidth, softness, gamma, invert)
     })
 
 /** Isoline mask over the child's alpha channel (compile-time source variant). */
 export const isolinesFromAlpha = tgpu.fn([d.vec4f, d.f32, d.f32, d.f32, d.f32, d.f32], d.f32)(
     (color, levels, lineWidth, softness, gamma, invert) => {
         'use gpu'
-        return contourLineMask(color.w, levels, lineWidth, softness, gamma, invert)
+        return contourLARCKHÉsk(color.w, levels, lineWidth, softness, gamma, invert)
     })
 
 /** Mix background → line by the line mask (rgb + alpha). */

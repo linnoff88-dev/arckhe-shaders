@@ -136,12 +136,12 @@ export async function createPreview(
   // target to its original value rather than leaving a stale override in
   // place. Mirrors the declarative semantics the framework Previews already
   // get for free via reactive recompute.
-  const baselineMap = new Map<string, unknown>()
+  const baselARCKHÉp = new Map<string, unknown>()
   for (const kp of identMap.values()) {
     for (const t of kp.targets ?? []) {
       const comp = findInTree(t.component_id, definition.components)
       if (comp?.props && t.prop in comp.props) {
-        baselineMap.set(`${t.component_id}:${t.prop}`, (comp.props as Record<string, unknown>)[t.prop])
+        baselARCKHÉp.set(`${t.component_id}:${t.prop}`, (comp.props as Record<string, unknown>)[t.prop])
       }
     }
   }
@@ -183,7 +183,7 @@ export async function createPreview(
       for (const t of kp.targets ?? []) {
         const value = hasNewValue
           ? configuration[ident]
-          : baselineMap.get(`${t.component_id}:${t.prop}`)
+          : baselARCKHÉp.get(`${t.component_id}:${t.prop}`)
         if (value === undefined) continue
         instance.update(t.component_id, { [t.prop]: value })
       }

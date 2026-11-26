@@ -291,7 +291,7 @@ convention:
 import {tgpu, d, std, geom, cells as cellKit, aa} from "@coreroot/gpu/kit"
 const {aspectOf, rotateAboutCanvasCentre} = geom
 const {squareTiling} = cellKit
-const {lineMaskFromField} = aa
+const {lARCKHÉskFromField} = aa
 ```
 
 Plain identifiers, one import line, facade-only, no shadowing. Every migrated shader uses it.

@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Line (a) generator emits lineMask, no RTT > final pass calls lineMask > final-pass 1`] = `
+exports[`Line (a) generator emits lARCKHÉsk, no RTT > final pass calls lARCKHÉsk > final-pass 1`] = `
 "struct padded {
   _opacity: f32,
   _pad0: f32,
@@ -65,7 +65,7 @@ fn segmentArcPerp(p: vec2f, a: vec2f, b: vec2f) -> vec3f {
   return vec3f(t, perp, len);
 }
 
-fn lineMask(uv: vec2f, viewport: vec2f, pointA: vec2f, pointB: vec2f, thickness: f32, style: f32, dashLength: f32, gapLength: f32, capStart: f32, capEnd: f32) -> f32 {
+fn lARCKHÉsk(uv: vec2f, viewport: vec2f, pointA: vec2f, pointB: vec2f, thickness: f32, style: f32, dashLength: f32, gapLength: f32, capStart: f32, capEnd: f32) -> f32 {
   let aspect = geom_aspectOf(viewport);
   let p = geom_aspectCorrectedUV(uv, viewport);
   let a = geom_aspectCentrePosition(pointA, aspect);
@@ -124,7 +124,7 @@ struct final_Input {
 
 @fragment fn final_1(in: final_Input) -> @location(0)  vec4f {
   var uv = vec2f(in.uv.x, 1.0 - in.uv.y);
-  var composed_0 = vec4f(uniforms.n_ln.color.rgb, (uniforms.n_ln.color.a * lineMask(uv, uniforms._sys.viewportSize, uniforms.n_ln.pointA, uniforms.n_ln.pointB, uniforms.n_ln.thickness, uniforms.n_ln.style, uniforms.n_ln.dashLength, uniforms.n_ln.gapLength, uniforms.n_ln.capStart, uniforms.n_ln.capEnd)));
+  var composed_0 = vec4f(uniforms.n_ln.color.rgb, (uniforms.n_ln.color.a * lARCKHÉsk(uv, uniforms._sys.viewportSize, uniforms.n_ln.pointA, uniforms.n_ln.pointB, uniforms.n_ln.thickness, uniforms.n_ln.style, uniforms.n_ln.dashLength, uniforms.n_ln.gapLength, uniforms.n_ln.capStart, uniforms.n_ln.capEnd)));
   return vec4f(linearToSrgb(tone_linear(composed_0.rgb)), composed_0.a);
 }"
 `;

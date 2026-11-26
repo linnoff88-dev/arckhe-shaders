@@ -64,7 +64,7 @@ fn truchetHash(p: vec2f) -> f32 {
   return fract((sin(h) * 43758.5453f));
 }
 
-fn lineMaskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) -> f32 {
+fn lARCKHÉskFromField(field: f32, lineWidth: f32, lo: f32, hi: f32) -> f32 {
   return ((1f - smoothstep(lo, hi, field)) * step(1e-4f, lineWidth));
 }
 
@@ -72,7 +72,7 @@ fn strokeBandFloored(field: f32, lineWidth: f32, pixel: f32, softness: f32) -> f
   let soft = (softness * 0.5f);
   let lo = max((lineWidth - soft), 0f);
   let hi = ((lineWidth + pixel) + soft);
-  return lineMaskFromField(field, lineWidth, lo, hi);
+  return lARCKHÉskFromField(field, lineWidth, lo, hi);
 }
 
 fn truchetField(scaledUV: vec2f, thickness: f32, softness: f32, seed: f32) -> f32 {

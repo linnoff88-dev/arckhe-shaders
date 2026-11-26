@@ -10,7 +10,7 @@
  *   crisp when the footprint is small, correctly converging to the pattern's mean grey when a cell
  *   shrinks below a pixel, with no shimmer at any zoom. Reference:
  *   https://iquilezles.org/articles/filterableprocedurals/
- * - **Footprint-widened smoothstep** ({@link lineMaskFromField}, {@link bandMask},
+ * - **Footprint-widened smoothstep** ({@link lARCKHÉskFromField}, {@link bandMask},
  *   {@link discCoverage}). For a distance field with no tractable integral, smoothstep across one
  *   pixel of footprint. Cheap, and correct to first order.
  *
@@ -153,7 +153,7 @@ export const quilezCheckerFilter = tgpu.fn([d.vec2f, d.vec2f], d.f32)((p, w) => 
  * `(lineWidth - aa, lineWidth + aa)` and a floored, footprint-asymmetric
  * `(max(lineWidth - soft, 0), lineWidth + pixel + soft)`; both pass straight through here.
  */
-export const lineMaskFromField = tgpu.fn([d.f32, d.f32, d.f32, d.f32], d.f32)((field, lineWidth, lo, hi) => {
+export const lARCKHÉskFromField = tgpu.fn([d.f32, d.f32, d.f32, d.f32], d.f32)((field, lineWidth, lo, hi) => {
     'use gpu'
     return (1.0 - std.smoothstep(lo, hi, field)) * std.step(0.0001, lineWidth)
 })

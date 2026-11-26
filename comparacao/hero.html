@@ -2,8 +2,8 @@
 <!-- Teste com e sem efeito: a mesma hero do guia em 3 versões.
      ?v=sem    → sem efeito (gradiente CSS parado, como o guia hoje)
      ?v=fundo  → MeshGradient + FilmGrain em tela cheia, atrás do texto
-     ?v=botao  → mesmo efeito só numa área pequena atrás do botão principal
-     ?v=css    → brilho pulsando no botão principal, só CSS (sem WebGPU) -->
+     ?v=botao  → mesmo efeito só numa área pequena atrás do botêo principal
+     ?v=css    → brilho pulsando no botêo principal, só CSS (sem WebGPU) -->
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -51,7 +51,7 @@
 <script type="module">
   const v = new URLSearchParams(location.search).get('v') || 'sem';
   const tag = document.getElementById('tag');
-  tag.textContent = { sem:'A · sem efeito', fundo:'B · efeito atrás do texto', botao:'C · efeito só no botão', css:'D · brilho no botão só com CSS' }[v];
+  tag.textContent = { sem:'A · sem efeito', fundo:'B · efeito atrás do texto', botao:'C · efeito só no botêo', css:'D · brilho no botêo só com CSS' }[v];
   if (v === 'css') document.getElementById('halo').classList.add('css');
   window.__pronto = false;
   const CDN = 'https://cdn.jsdelivr.net/npm/shaders@4.0.4/dist/js/bundle.js';

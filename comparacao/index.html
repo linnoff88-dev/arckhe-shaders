@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Efeito ajuda ou atrapalha? — teste com e sem efeito</title>
-<meta name="description" content="A mesma abertura de site em 4 versões: sem efeito, efeito atrás do texto, efeito só no botão e brilho em CSS. Contraste do texto no pior quadro e consumo de CPU medidos.">
+<meta name="description" content="A mesma abertura de site em 4 versões: sem efeito, efeito atrás do texto, efeito só no botêo e brilho em CSS. Contraste do texto no pior quadro e consumo de CPU medidos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -52,19 +52,19 @@
   <div class="wrap">
     <span class="chip">Teste · guia Shaders · 19/10/2026</span>
     <h1>O efeito ajuda ou atrapalha?</h1>
-    <p>Pegamos a mesma abertura de site e mudamos só uma coisa: onde fica o efeito. Medimos se o texto continua legível no pior quadro da animação e quanto o efeito gasta do computador.</p>
+    <p>Pegamos a mesma abertura de site e mudamos só uma coisa: onde fica o efeito. Medimos se o texto continua legível no pior quadro da animaçêo e quanto o efeito gasta do computador.</p>
   </div>
 </header>
 
 <section>
   <div class="wrap">
     <h2>Resultado em uma frase</h2>
-    <p class="t">Efeito atrás do texto deixou a abertura mais vistosa e o parágrafo ilegível. Efeito no botão manteve o texto igual à versão sem efeito e chamou o olho para o clique, mas o WebGPU gasta tanto quanto a tela cheia. O mesmo destaque feito só com CSS custa menos.</p>
+    <p class="t">Efeito atrás do texto deixou a abertura mais vistosa e o parágrafo ilegível. Efeito no botêo manteve o texto igual à versêo sem efeito e chamou o olho para o clique, mas o WebGPU gasta tanto quanto a tela cheia. O mesmo destaque feito só com CSS custa menos.</p>
     <div class="veredito">
-      <div class="v"><span class="r ok">Bom para ler</span><h3>A · sem efeito</h3><p>Texto com folga de contraste e quase nenhum gasto de CPU. Nada aponta o próximo passo além da cor do botão.</p></div>
-      <div class="v"><span class="r bad">Reprovado</span><h3>B · efeito atrás do texto</h3><p>Em algum momento da animação, 100% do fundo do parágrafo fica abaixo do contraste mínimo (4,5:1). No pior quadro, o cinza do texto e o amarelo do fundo quase se igualam (1,0:1).</p></div>
-      <div class="v"><span class="r mid">Funciona, mas caro</span><h3>C · efeito só no botão</h3><p>O texto fica igual ao da versão A e o brilho leva o olho ao "Começar o guia". Só que, para iluminar um botão, o WebGPU gastou tanto quanto na tela cheia.</p></div>
-      <div class="v"><span class="r ok">Melhor equilíbrio</span><h3>D · brilho no botão em CSS</h3><p>Mesmo destaque no botão, com o texto igual ao da versão A, sem baixar 2,5 MB de biblioteca e com metade da CPU da C no computador comum e no fraco.</p></div>
+      <div class="v"><span class="r ok">Bom para ler</span><h3>A · sem efeito</h3><p>Texto com folga de contraste e quase nenhum gasto de CPU. Nada aponta o próximo passo além da cor do botêo.</p></div>
+      <div class="v"><span class="r bad">Reprovado</span><h3>B · efeito atrás do texto</h3><p>Em algum momento da animaçêo, 100% do fundo do parágrafo fica abaixo do contraste mínimo (4,5:1). No pior quadro, o cinza do texto e o amarelo do fundo quase se igualam (1,0:1).</p></div>
+      <div class="v"><span class="r mid">Funciona, mas caro</span><h3>C · efeito só no botêo</h3><p>O texto fica igual ao da versêo A e o brilho leva o olho ao "Começar o guia". Só que, para iluminar um botêo, o WebGPU gastou tanto quanto na tela cheia.</p></div>
+      <div class="v"><span class="r ok">Melhor equilíbrio</span><h3>D · brilho no botêo em CSS</h3><p>Mesmo destaque no botêo, com o texto igual ao da versêo A, sem baixar 2,5 MB de biblioteca e com metade da CPU da C no computador comum e no fraco.</p></div>
     </div>
   </div>
 </section>
@@ -72,12 +72,12 @@
 <section>
   <div class="wrap">
     <h2>As 4 versões no computador</h2>
-    <p class="t">Tela 1440×900. O print é um quadro da animação; nas versões B e C o fundo se mexe o tempo todo.</p>
+    <p class="t">Tela 1440×900. O print é um quadro da animaçêo; nas versões B e C o fundo se mexe o tempo todo.</p>
     <div class="grade">
-      <figure><img src="prints/desktop-sem.jpg" alt="Versão A: fundo escuro parado, texto legível, botão amarelo" loading="lazy"><figcaption><b>A · sem efeito.</b> O brilho é um gradiente CSS parado, como no guia hoje.</figcaption></figure>
-      <figure><img src="prints/desktop-fundo.jpg" alt="Versão B: malha amarela animada atrás do texto; o parágrafo cinza some sobre o amarelo" loading="lazy"><figcaption><b>B · efeito atrás do texto.</b> MeshGradient + FilmGrain em tela cheia. O parágrafo some sobre o amarelo.</figcaption></figure>
-      <figure><img src="prints/desktop-botao.jpg" alt="Versão C: fundo escuro, com uma mancha de luz amarela animada atrás do botão principal" loading="lazy"><figcaption><b>C · efeito só no botão.</b> O mesmo shader numa área pequena atrás do botão principal.</figcaption></figure>
-      <figure><img src="prints/desktop-css.jpg" alt="Versão D: fundo escuro, botão principal com brilho amarelo em volta" loading="lazy"><figcaption><b>D · brilho em CSS.</b> Sombra amarela pulsando a cada 2,4 s, sem WebGPU.</figcaption></figure>
+      <figure><img src="prints/desktop-sem.jpg" alt="Versêo A: fundo escuro parado, texto legível, botêo amarelo" loading="lazy"><figcaption><b>A · sem efeito.</b> O brilho é um gradiente CSS parado, como no guia hoje.</figcaption></figure>
+      <figure><img src="prints/desktop-fundo.jpg" alt="Versêo B: malha amarela animada atrás do texto; o parágrafo cinza some sobre o amarelo" loading="lazy"><figcaption><b>B · efeito atrás do texto.</b> MeshGradient + FilmGrain em tela cheia. O parágrafo some sobre o amarelo.</figcaption></figure>
+      <figure><img src="prints/desktop-botao.jpg" alt="Versêo C: fundo escuro, com uma mancha de luz amarela animada atrás do botêo principal" loading="lazy"><figcaption><b>C · efeito só no botêo.</b> O mesmo shader numa área pequena atrás do botêo principal.</figcaption></figure>
+      <figure><img src="prints/desktop-css.jpg" alt="Versêo D: fundo escuro, botêo principal com brilho amarelo em volta" loading="lazy"><figcaption><b>D · brilho em CSS.</b> Sombra amarela pulsando a cada 2,4 s, sem WebGPU.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -85,12 +85,12 @@
 <section>
   <div class="wrap">
     <h2>No celular</h2>
-    <p class="t">Tela 390×844, a do iPhone 14. Aqui o texto ocupa mais da tela, e na versão B o parágrafo continua sumindo no amarelo.</p>
+    <p class="t">Tela 390×844, a do iPhone 14. Aqui o texto ocupa mais da tela, e na versêo B o parágrafo continua sumindo no amarelo.</p>
     <div class="grade cel">
-      <figure><img src="prints/celular-sem.jpg" alt="Celular, versão A" loading="lazy"><figcaption><b>A</b> · sem efeito</figcaption></figure>
-      <figure><img src="prints/celular-fundo.jpg" alt="Celular, versão B: fundo amarelo animado atrás do parágrafo" loading="lazy"><figcaption><b>B</b> · atrás do texto</figcaption></figure>
-      <figure><img src="prints/celular-botao.jpg" alt="Celular, versão C" loading="lazy"><figcaption><b>C</b> · só no botão</figcaption></figure>
-      <figure><img src="prints/celular-css.jpg" alt="Celular, versão D" loading="lazy"><figcaption><b>D</b> · brilho CSS</figcaption></figure>
+      <figure><img src="prints/celular-sem.jpg" alt="Celular, versêo A" loading="lazy"><figcaption><b>A</b> · sem efeito</figcaption></figure>
+      <figure><img src="prints/celular-fundo.jpg" alt="Celular, versêo B: fundo amarelo animado atrás do parágrafo" loading="lazy"><figcaption><b>B</b> · atrás do texto</figcaption></figure>
+      <figure><img src="prints/celular-botao.jpg" alt="Celular, versêo C" loading="lazy"><figcaption><b>C</b> · só no botêo</figcaption></figure>
+      <figure><img src="prints/celular-css.jpg" alt="Celular, versêo D" loading="lazy"><figcaption><b>D</b> · brilho CSS</figcaption></figure>
     </div>
   </div>
 </section>
@@ -98,10 +98,10 @@
 <section>
   <div class="wrap">
     <h2>Os números</h2>
-    <p class="t"><b>Contraste no pior quadro:</b> escondemos o texto, fotografamos o fundo atrás dele em 10 momentos da animação e calculamos o contraste de cada pixel com a cor do texto. A tabela mostra o pior valor encontrado. O mínimo recomendado (WCAG AA) é 4,5:1 para o parágrafo e 3:1 para o título grande.</p>
+    <p class="t"><b>Contraste no pior quadro:</b> escondemos o texto, fotografamos o fundo atrás dele em 10 momentos da animaçêo e calculamos o contraste de cada pixel com a cor do texto. A tabela mostra o pior valor encontrado. O mínimo recomendado (WCAG AA) é 4,5:1 para o parágrafo e 3:1 para o título grande.</p>
     <p class="t"><b>CPU:</b> tempo que a página ocupou o processador durante 5 s. Todas as versões ficaram em 60 quadros por segundo nesta máquina.</p>
     <div class="tabela"><table id="tab">
-      <thead><tr><th>Aparelho</th><th>Versão</th><th>Título (pior)</th><th>Parágrafo (pior)</th><th>Parágrafo abaixo de 4,5:1</th><th>CPU</th><th>Quadros/s</th></tr></thead>
+      <thead><tr><th>Aparelho</th><th>Versêo</th><th>Título (pior)</th><th>Parágrafo (pior)</th><th>Parágrafo abaixo de 4,5:1</th><th>CPU</th><th>Quadros/s</th></tr></thead>
       <tbody></tbody>
     </table></div>
   </div>
@@ -110,8 +110,8 @@
 <section>
   <div class="wrap">
     <h2>O que isso responde</h2>
-    <p class="t"><b>"O efeito ajuda a perceber a próxima ação ou compete com o texto?"</b> Depende de onde ele fica. Atrás do texto, ele compete e perde: o parágrafo fica ilegível em parte da animação. Perto do botão, ele indica a ação sem tocar na leitura.</p>
-    <p class="t"><b>"Algum exemplo melhora compreensão e aparência ao mesmo tempo?"</b> Nesta abertura, o destaque no botão (C ou D) melhora as duas coisas: a página fica mais viva e mostra onde clicar, com o texto tão legível quanto na versão sem efeito. Como o destaque é pequeno, o CSS resolve; o WebGPU vale a pena quando o efeito é o próprio assunto, como na demo ao vivo do guia.</p>
+    <p class="t"><b>"O efeito ajuda a perceber a próxima açêo ou compete com o texto?"</b> Depende de onde ele fica. Atrás do texto, ele compete e perde: o parágrafo fica ilegível em parte da animaçêo. Perto do botêo, ele indica a açêo sem tocar na leitura.</p>
+    <p class="t"><b>"Algum exemplo melhora compreensêo e aparência ao mesmo tempo?"</b> Nesta abertura, o destaque no botêo (C ou D) melhora as duas coisas: a página fica mais viva e mostra onde clicar, com o texto têo legível quanto na versêo sem efeito. Como o destaque é pequeno, o CSS resolve; o WebGPU vale a pena quando o efeito é o próprio assunto, como na demo ao vivo do guia.</p>
     <p class="t"><b>Regra prática:</b> nada animado atrás de parágrafo. Se o efeito precisar ficar atrás do texto, ponha uma camada escura entre os dois e meça o pior quadro de novo.</p>
   </div>
 </section>
@@ -120,9 +120,9 @@
   <div class="wrap">
     <h2>Limites do teste</h2>
     <ul class="lim">
-      <li><b>"Notebook fraco" e "celular" são simulação.</b> Só o processador foi freado 4 vezes; a placa de vídeo continua a desta máquina, que é forte. Num aparelho real, as versões B e C devem pesar mais do que mostra a tabela.</li>
-      <li><b>A CPU varia entre rodadas.</b> Rodamos duas vezes, e o mesmo caso mudou alguns pontos. Leve em conta a ordem (A gasta menos, depois D, e B e C ficam no topo), não o número exato. O gasto da placa de vídeo não foi medido.</li>
-      <li><b>Não houve teste com pessoas.</b> "Leva o olho ao botão" é leitura do print, não mapa de calor nem rastreio de olhar. Para isso, falta um teste rápido com 5 a 10 pessoas.</li>
+      <li><b>"Notebook fraco" e "celular" sêo simulaçêo.</b> Só o processador foi freado 4 vezes; a placa de vídeo continua a desta máquina, que é forte. Num aparelho real, as versões B e C devem pesar mais do que mostra a tabela.</li>
+      <li><b>A CPU varia entre rodadas.</b> Rodamos duas vezes, e o mesmo caso mudou alguns pontos. Leve em conta a ordem (A gasta menos, depois D, e B e C ficam no topo), nêo o número exato. O gasto da placa de vídeo nêo foi medido.</li>
+      <li><b>Nêo houve teste com pessoas.</b> "Leva o olho ao botêo" é leitura do print, nêo mapa de calor nem rastreio de olhar. Para isso, falta um teste rápido com 5 a 10 pessoas.</li>
       <li><b>Uma abertura e um efeito.</b> Testamos o MeshGradient âmbar do guia. Um efeito mais escuro ou mais lento atrás do texto daria outros números.</li>
     </ul>
   </div>
@@ -134,7 +134,7 @@
   </div>
 </footer>
 <script>
-  const NOMES = { sem:'A · sem efeito', fundo:'B · atrás do texto', botao:'C · só no botão', css:'D · brilho CSS' };
+  const NOMES = { sem:'A · sem efeito', fundo:'B · atrás do texto', botao:'C · só no botêo', css:'D · brilho CSS' };
   const PERF = { desktop:'Computador', fraco:'Notebook fraco (simulado)', celular:'Celular (simulado)' };
   const f = n => n.toFixed(1).replace('.', ',');
   fetch('resultados.json').then(r => r.json()).then(rows => {

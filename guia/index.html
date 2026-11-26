@@ -153,26 +153,26 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>Shaders é uma biblioteca gratuita e de código aberto (licença MIT) com mais de 200 efeitos visuais para páginas web. Ela serve para quem faz sites, landing pages e apps e quer um fundo animado, um brilho ou uma distorção sem escrever código de placa de vídeo. Cada efeito é um componente: você empilha camadas e a placa de vídeo do visitante desenha tudo em tempo real, pela tecnologia WebGPU. Para usar, basta instalar o pacote <code>shaders</code> (React, Vue, Svelte, Solid ou JavaScript puro) e abrir num navegador com WebGPU.</p>
+  <p>Shaders é uma biblioteca gratuita e de código aberto (licença MIT) com mais de 200 efeitos visuais para páginas web. Ela serve para quem faz sites, landing pages e apps e quer um fundo animado, um brilho ou uma distorçêo sem escrever código de placa de vídeo. Cada efeito é um componente: você empilha camadas e a placa de vídeo do visitante desenha tudo em tempo real, pela tecnologia WebGPU. Para usar, basta instalar o pacote <code>shaders</code> (React, Vue, Svelte, Solid ou JavaScript puro) e abrir num navegador com WebGPU.</p>
 </div></section>
 
 <section id="demo"><div class="wrap">
   <span class="chip">Demo ao vivo</span>
   <h2>Isto aqui é a biblioteca rodando</h2>
-  <p class="sub">Três combinações feitas só com componentes grátis. Se o seu navegador não tiver WebGPU, você vê o fundo estático, que é exatamente o que o seu site deve mostrar nesse caso.</p>
-  <div class="stage" id="stage"><canvas id="cv" aria-label="Demonstração de efeito Shaders"></canvas><span class="tag" id="stageTag">Carregando…</span></div>
+  <p class="sub">Três combinações feitas só com componentes grátis. Se o seu navegador nêo tiver WebGPU, você vê o fundo estático, que é exatamente o que o seu site deve mostrar nesse caso.</p>
+  <div class="stage" id="stage"><canvas id="cv" aria-label="Demonstraçêo de efeito Shaders"></canvas><span class="tag" id="stageTag">Carregando…</span></div>
   <div class="presets" role="group" aria-label="Escolha o efeito">
     <button type="button" data-p="malha" aria-pressed="true">Malha âmbar</button>
     <button type="button" data-p="aurora" aria-pressed="false">Aurora</button>
     <button type="button" data-p="ondas" aria-pressed="false">Ondas no cursor</button>
   </div>
-  <p class="nota">A demo carrega o pacote oficial <code>shaders@4.0.4</code> pelo jsDelivr só quando você chega nesta seção e só se o navegador tiver WebGPU (são cerca de 2,5 MB). A telemetria está desligada (<code>disableTelemetry: true</code>) e a animação pausa quando sai da tela.</p>
+  <p class="nota">A demo carrega o pacote oficial <code>shaders@4.0.4</code> pelo jsDelivr só quando você chega nesta seçêo e só se o navegador tiver WebGPU (sêo cerca de 2,5 MB). A telemetria está desligada (<code>disableTelemetry: true</code>) e a animaçêo pausa quando sai da tela.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Efeitos de GPU que se montam como camadas</h2>
-  <p class="sub">É um pacote npm (<code>shaders</code>, versão 4.0.4 em 18/10/2026) mantido pela Shader Effects Inc. Este repositório <code>inematds/shaders</code> é um espelho com este guia; o projeto original é <a href="https://github.com/shader-effects-inc/shaders" target="_blank" rel="noopener">shader-effects-inc/shaders</a>.</p>
+  <p class="sub">É um pacote npm (<code>shaders</code>, versêo 4.0.4 em 18/10/2026) mantido pela Shader Effects Inc. Este repositório <code>inematds/shaders</code> é um espelho com este guia; o projeto original é <a href="https://github.com/shader-effects-inc/shaders" target="_blank" rel="noopener">shader-effects-inc/shaders</a>.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Banner: componentes, editor visual, CLI, MCP para agentes, shader próprio, grátis x Pro" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧩 200+ componentes</h3><p>Gradientes, ruídos, vidro, metal, luz, distorções, transições, desfoques e efeitos de cursor. Um <code>&lt;Shader&gt;</code> desenha o canvas e cada filho é uma camada.</p></div>
@@ -192,12 +192,12 @@
 <section id="fluxo"><div class="wrap">
   <span class="chip">Como funciona</span>
   <h2>Uma tela, várias camadas, a GPU mistura</h2>
-  <p class="sub">A ordem importa: a primeira camada fica no fundo e a última por cima. Efeitos que transformam imagem (desfoque, grão, vinheta, ondas) agem sobre o que veio antes deles.</p>
+  <p class="sub">A ordem importa: a primeira camada fica no fundo e a última por cima. Efeitos que transformam imagem (desfoque, grêo, vinheta, ondas) agem sobre o que veio antes deles.</p>
   <div class="flow">
     <span>&lt;Shader&gt; cria o canvas</span><span class="arr">→</span>
     <span>Gerador (ex.: MeshGradient)</span><span class="arr">→</span>
     <span>Efeito (ex.: FilmGrain)</span><span class="arr">→</span>
-    <span>Interação (ex.: CursorRipples)</span><span class="arr">→</span>
+    <span>Interaçêo (ex.: CursorRipples)</span><span class="arr">→</span>
     <span>GPU desenha a cada quadro</span>
   </div>
 </div></section>
@@ -209,7 +209,7 @@
   <div class="grid g3">
     <div class="card"><h3>Node e npm</h3><p>Para instalar o pacote num projeto React, Vue, Svelte ou Solid.</p><pre><span class="c"># conferir</span>
 <span class="k">node</span> -v && <span class="k">npm</span> -v</pre></div>
-    <div class="card"><h3>Navegador com WebGPU</h3><p>Chrome e Edge recentes têm WebGPU. Nos outros, o suporte varia por versão e sistema: sempre prepare um fundo estático.</p><pre><span class="c">// no console do navegador</span>
+    <div class="card"><h3>Navegador com WebGPU</h3><p>Chrome e Edge recentes têm WebGPU. Nos outros, o suporte varia por versêo e sistema: sempre prepare um fundo estático.</p><pre><span class="c">// no console do navegador</span>
 <span class="k">!!</span>navigator.gpu</pre></div>
     <div class="card"><h3>Conta no shaders.com (opcional)</h3><p>Só para o editor visual, a CLI conectada e o MCP. O pacote npm funciona sem conta.</p><pre><span class="c"># sem conta, só o pacote</span>
 <span class="k">npm</span> install shaders</pre></div>
@@ -229,7 +229,7 @@
 
   <div class="step"><div class="b">2</div><div>
     <h3>Coloque o primeiro efeito (React)</h3>
-    <p>O tamanho vem do CSS do <code>&lt;Shader&gt;</code>. Os filhos são as camadas. Em Vue, Svelte e Solid é igual, trocando o import para <code>shaders/vue</code>, <code>shaders/svelte</code> ou <code>shaders/solid</code>.</p>
+    <p>O tamanho vem do CSS do <code>&lt;Shader&gt;</code>. Os filhos sêo as camadas. Em Vue, Svelte e Solid é igual, trocando o import para <code>shaders/vue</code>, <code>shaders/svelte</code> ou <code>shaders/solid</code>.</p>
 <pre><span class="k">import</span> { Shader, LinearGradient, CursorTrail } <span class="k">from</span> <span class="s">'shaders/react'</span>
 
 &lt;Shader className=<span class="s">"w-full h-64"</span>&gt;
@@ -271,7 +271,7 @@
 
   <div class="step"><div class="b">5</div><div>
     <h3>Desligue a telemetria</h3>
-    <p>Por padrão, a biblioteca envia dados de desempenho para <code>shaders.com/api/telemetry</code> em cerca de 5% das visitas (ela respeita o "Do Not Track" do navegador). Para não enviar nada, use a opção abaixo.</p>
+    <p>Por padrêo, a biblioteca envia dados de desempenho para <code>shaders.com/api/telemetry</code> em cerca de 5% das visitas (ela respeita o "Do Not Track" do navegador). Para nêo enviar nada, use a opçêo abaixo.</p>
 <pre><span class="c">// JavaScript</span>
 createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
 <span class="c">// React / Vue / Svelte / Solid</span>
@@ -280,7 +280,7 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
 
   <div class="step"><div class="b">6</div><div>
     <h3>Ensine o seu agente de código</h3>
-    <p>A skill oficial ensina ao Claude Code (ou outro agente) os componentes, a regra das camadas e a CLI. A busca de presets por descrição é grátis e não pede login.</p>
+    <p>A skill oficial ensina ao Claude Code (ou outro agente) os componentes, a regra das camadas e a CLI. A busca de presets por descriçêo é grátis e nêo pede login.</p>
 <pre><span class="k">npx</span> skills add shader-effects-inc/shaders   <span class="c"># instala a skill no agente</span>
 <span class="k">npx</span> shaders search <span class="s">"liquid chrome hero background"</span> --json   <span class="c"># busca presets</span>
 <span class="k">npx</span> shaders preview &lt;nome&gt;   <span class="c"># abre o preset rodando no shaders.com</span></pre>
@@ -327,9 +327,9 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
       <li><strong>Efeito da marca:</strong> um brilho âmbar próprio com <code>defineShader</code>, reaproveitado em tudo.</li>
     </ul></div>
     <div class="card"><h3>⚠️ Testar antes</h3><ul>
-      <li><strong>Render de vídeo (HyperFrames):</strong> o navegador sem tela que gera o MP4 pode não ter WebGPU, e render de GPU no servidor já se mostrou mais lento que o medido.</li>
+      <li><strong>Render de vídeo (HyperFrames):</strong> o navegador sem tela que gera o MP4 pode nêo ter WebGPU, e render de GPU no servidor já se mostrou mais lento que o medido.</li>
       <li><strong>Cursos para iniciantes:</strong> efeito pesado atrapalha a leitura e esquenta notebook fraco. Se usar, só na abertura.</li>
-      <li><strong>Com e sem efeito:</strong> testamos a mesma abertura em 4 versões. Atrás do texto, o parágrafo fica ilegível; no botão, ajuda a achar o clique. <a href="../comparacao/">Ver o teste</a>.</li>
+      <li><strong>Com e sem efeito:</strong> testamos a mesma abertura em 4 versões. Atrás do texto, o parágrafo fica ilegível; no botêo, ajuda a achar o clique. <a href="../comparacao/">Ver o teste</a>.</li>
       <li><strong>Celular:</strong> medir CPU/GPU e bateria antes de pôr em página longa.</li>
     </ul></div>
   </div>
@@ -338,11 +338,11 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
 <section id="cuidados"><div class="wrap">
   <span class="chip">Cuidados</span>
   <h2>Antes de pôr no ar</h2>
-  <p class="sub">Quatro pontos que conferimos no código e na documentação do projeto.</p>
+  <p class="sub">Quatro pontos que conferimos no código e na documentaçêo do projeto.</p>
   <div class="phase"><div class="tag">Suporte</div><div class="d"><strong>Nem todo navegador tem WebGPU</strong><span>Sempre deixe um fundo estático no lugar (passo 4). Sem isso, a área fica vazia.</span></div></div>
-  <div class="phase"><div class="tag">Privacidade</div><div class="d"><strong>Telemetria ligada por padrão</strong><span>Cerca de 5% das visitas mandam dados de desempenho para o shaders.com. Use <code>disableTelemetry</code> (passo 5).</span></div></div>
-  <div class="phase"><div class="tag">Peso</div><div class="d"><strong>O bundle completo tem cerca de 2,5 MB</strong><span>Carregue só quando a seção aparecer na tela, ou use o pacote npm com o seu bundler, que leva só o que você importa.</span></div></div>
-  <div class="phase"><div class="tag">Conta</div><div class="d"><strong>Editor, CLI conectada e MCP falam com o shaders.com</strong><span>O pacote em si roda local. Os presets prontos e as seções de site são do plano Pro.</span></div></div>
+  <div class="phase"><div class="tag">Privacidade</div><div class="d"><strong>Telemetria ligada por padrêo</strong><span>Cerca de 5% das visitas mandam dados de desempenho para o shaders.com. Use <code>disableTelemetry</code> (passo 5).</span></div></div>
+  <div class="phase"><div class="tag">Peso</div><div class="d"><strong>O bundle completo tem cerca de 2,5 MB</strong><span>Carregue só quando a seçêo aparecer na tela, ou use o pacote npm com o seu bundler, que leva só o que você importa.</span></div></div>
+  <div class="phase"><div class="tag">Conta</div><div class="d"><strong>Editor, CLI conectada e MCP falam com o shaders.com</strong><span>O pacote em si roda local. Os presets prontos e as seções de site sêo do plano Pro.</span></div></div>
 </div></section>
 
 <footer>
@@ -368,8 +368,8 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
   })();
 </script>
 <script type="module">
-  // Demo: só carrega com WebGPU e quando a seção aparece; pausa fora da tela.
-  const TXT = { load:'Carregando…', none:'Sem WebGPU neste navegador: fundo estático', err:'Não deu para iniciar o WebGPU: fundo estático', still:'Movimento reduzido: efeito parado' };
+  // Demo: só carrega com WebGPU e quando a seçêo aparece; pausa fora da tela.
+  const TXT = { load:'Carregando…', none:'Sem WebGPU neste navegador: fundo estático', err:'Nêo deu para iniciar o WebGPU: fundo estático', still:'Movimento reduzido: efeito parado' };
   const CDN = 'https://cdn.jsdelivr.net/npm/shaders@4.0.4/dist/js/bundle.js';
   const PRESETS = {
     malha:  [{ type:'MeshGradient', props:{ stops:[{color:'#0c0c10',position:0},{color:'#3a2710',position:0.4},{color:'#E2A23B',position:0.75},{color:'#f0c070',position:1}] } }, { type:'FilmGrain' }, { type:'Vignette' }],

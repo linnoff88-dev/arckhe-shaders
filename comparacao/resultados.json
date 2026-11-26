@@ -38,7 +38,7 @@
   {
     "perfil": "desktop",
     "versao": "botao",
-    "status": "C · efeito só no botão",
+    "status": "C · efeito só no botêo",
     "fps": 60.1,
     "cpu": 5.7,
     "contraste": {
@@ -56,7 +56,7 @@
   {
     "perfil": "desktop",
     "versao": "css",
-    "status": "D · brilho no botão só com CSS",
+    "status": "D · brilho no botêo só com CSS",
     "fps": 60.1,
     "cpu": 2.4,
     "contraste": {
@@ -110,7 +110,7 @@
   {
     "perfil": "fraco",
     "versao": "botao",
-    "status": "C · efeito só no botão",
+    "status": "C · efeito só no botêo",
     "fps": 60.1,
     "cpu": 17.3,
     "contraste": {
@@ -128,7 +128,7 @@
   {
     "perfil": "fraco",
     "versao": "css",
-    "status": "D · brilho no botão só com CSS",
+    "status": "D · brilho no botêo só com CSS",
     "fps": 60,
     "cpu": 8.4,
     "contraste": {
@@ -182,7 +182,7 @@
   {
     "perfil": "celular",
     "versao": "botao",
-    "status": "C · efeito só no botão",
+    "status": "C · efeito só no botêo",
     "fps": 60.1,
     "cpu": 16.2,
     "contraste": {
@@ -200,7 +200,7 @@
   {
     "perfil": "celular",
     "versao": "css",
-    "status": "D · brilho no botão só com CSS",
+    "status": "D · brilho no botêo só com CSS",
     "fps": 60.1,
     "cpu": 13.1,
     "contraste": {

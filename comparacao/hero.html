@@ -6,12 +6,13 @@
      ?v=css    → brilho pulsando no botêo principal, só CSS (sem WebGPU) -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teste de efeito — hero</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{ --bg:#0c0c10; --bg2:#14141b; --line:#272730; --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; color-scheme:dark; }
+  :root{ --bg:#0a0a14; --bg2:#14141f; --line:#26263a; --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; color-scheme:dark; }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1{font-family:Sora,sans-serif;line-height:1.1;margin:0;font-size:clamp(2.1rem,5.4vw,3.8rem);letter-spacing:-.03em;font-weight:800}
@@ -23,7 +24,7 @@
   .wrap{position:relative;max-width:1160px;margin:0 auto;padding:60px 22px;width:100%}
   .lead{color:var(--mut);font-size:1.12rem;max-width:62ch;margin:18px 0 28px}
   .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-  .btn{position:relative;display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.75em 1.2em;border-radius:10px;font-family:Sora;text-decoration:none;z-index:1}
+  .btn{position:relative;display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.75em 1.2em;border-radius:10px;font-family:Sora;text-decoration:none;z-index:1}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   .halo{position:relative;display:inline-block}
   .halo canvas{position:absolute;left:-28px;top:-22px;width:calc(100% + 56px);height:calc(100% + 44px);border-radius:22px;
@@ -56,7 +57,7 @@
   window.__pronto = false;
   const CDN = 'https://cdn.jsdelivr.net/npm/shaders@4.0.4/dist/js/bundle.js';
   const MALHA = [
-    { type:'MeshGradient', props:{ stops:[{color:'#0c0c10',position:0},{color:'#3a2710',position:0.4},{color:'#E2A23B',position:0.75},{color:'#f0c070',position:1}] } },
+    { type:'MeshGradient', props:{ stops:[{color:'#0a0a14',position:0},{color:'#3a2710',position:0.4},{color:'#6C67BD',position:0.75},{color:'#aa85b1',position:1}] } },
     { type:'FilmGrain' }
   ];
   async function iniciar(cv){

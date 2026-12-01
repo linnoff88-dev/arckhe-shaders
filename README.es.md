@@ -1,6 +1,6 @@
 # Shaders — efectos WebGPU para sitios web (espejo + guía ARCKHÉ)
 
-[![Sitios con Shaders](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Sitios con Shaders](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-shaders/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Shaders es una biblioteca gratuita y de código abierto (licencia MIT) con más 
 
 ## 📖 Guía de uso
 
-Guía completa (demo en vivo + paso a paso + cuidados): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (demo en vivo + paso a paso + cuidados): **https://linnoff88-dev.github.io/arckhe-shaders/guia/es/**
 
 ## Inicio rápido
 
@@ -22,7 +22,7 @@ npm install shaders
 import { Shader, LinearGradient, CursorTrail } from 'arckhe-shaders/react'
 
 <Shader className="w-full h-64" disableTelemetry>
-  <LinearGradient colorA="#0c0c10" colorB="#E2A23B" />
+  <LinearGradient colorA="#0a0a14" colorB="#6C67BD" />
   <CursorTrail />
 </Shader>
 ```

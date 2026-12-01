@@ -3,25 +3,26 @@
      PT is the source; en/ and es/ are translated copies. -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shaders — WebGPU effects for websites</title>
 <meta name="description" content="ARCKHÉ guide to Shaders: more than 200 free (MIT) WebGPU visual effects as components for React, Vue, Svelte, Solid and JavaScript. Live demo, step by step, what is free and what is Pro, and things to watch out for.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-shaders/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-shaders/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-shaders/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -53,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:860px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -87,7 +88,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -99,7 +100,7 @@
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
   /* live demo */
   .stage{position:relative;height:380px;border-radius:16px;overflow:hidden;border:1px solid var(--line);
-    background:radial-gradient(120% 90% at 20% 20%,rgba(226,162,59,.55),transparent 55%),radial-gradient(90% 80% at 85% 80%,rgba(240,192,112,.35),transparent 60%),#0c0c10}
+    background:radial-gradient(120% 90% at 20% 20%,rgba(226,162,59,.55),transparent 55%),radial-gradient(90% 80% at 85% 80%,rgba(240,192,112,.35),transparent 60%),#0a0a14}
   .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
   .stage .tag{position:absolute;left:16px;bottom:14px;z-index:2;font:600 .78rem Sora;color:#f3f3f6;background:rgba(0,0,0,.45);padding:.35em .7em;border-radius:8px}
   .presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
@@ -131,7 +132,7 @@
     <a class="sec" href="#cuidados">Cautions</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/shaders" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-shaders" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -147,7 +148,7 @@
         <a class="btn ghost" href="#demo">See the live demo</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Sites with Shaders, 200+ free WebGPU effects for your site"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Sites with Shaders, 200+ free WebGPU effects for your site"></figure>
   </div>
 </header>
 
@@ -173,7 +174,7 @@
   <span class="chip">What it is</span>
   <h2>GPU effects you assemble as layers</h2>
   <p class="sub">It is an npm package (<code>shaders</code>, version 4.0.4 on Oct 18, 2026) maintained by Shader Effects Inc. This repository, <code>linnoff88-dev/shaders</code>, is a mirror with this guide; the original project is <a href="https://github.com/shader-effects-inc/shaders" target="_blank" rel="noopener">shader-effects-inc/shaders</a>.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner: components, visual editor, CLI, MCP for agents, your own shader, free vs Pro" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner: components, visual editor, CLI, MCP for agents, your own shader, free vs Pro" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧩 200+ components</h3><p>Gradients, noise, glass, metal, light, distortions, transitions, blurs and cursor effects. One <code>&lt;Shader&gt;</code> draws the canvas and each child is a layer.</p></div>
     <div class="card"><h3>🖌️ Visual editor</h3><p>On shaders.com you build the effect on an infinite canvas, tweak every value and export ready-made code for your framework (free, with an account).</p></div>
@@ -233,7 +234,7 @@
 <pre><span class="k">import</span> { Shader, LinearGradient, CursorTrail } <span class="k">from</span> <span class="s">'arckhe-shaders/react'</span>
 
 &lt;Shader className=<span class="s">"w-full h-64"</span>&gt;
-  &lt;LinearGradient colorA=<span class="s">"#0c0c10"</span> colorB=<span class="s">"#E2A23B"</span> /&gt;
+  &lt;LinearGradient colorA=<span class="s">"#0a0a14"</span> colorB=<span class="s">"#6C67BD"</span> /&gt;
   &lt;CursorTrail /&gt;
 &lt;/Shader&gt;</pre>
   </div></div>
@@ -248,9 +249,9 @@
 <span class="k">await</span> createShader(document.getElementById(<span class="s">'fx'</span>), {
   components: [
     { type: <span class="s">'MeshGradient'</span>, props: { stops: [
-      { color: <span class="s">'#0c0c10'</span>, position: 0 },
-      { color: <span class="s">'#E2A23B'</span>, position: 0.7 },
-      { color: <span class="s">'#f0c070'</span>, position: 1 },
+      { color: <span class="s">'#0a0a14'</span>, position: 0 },
+      { color: <span class="s">'#6C67BD'</span>, position: 0.7 },
+      { color: <span class="s">'#aa85b1'</span>, position: 1 },
     ] } },
     { type: <span class="s">'FilmGrain'</span> },
   ],
@@ -261,7 +262,7 @@
   <div class="step"><div class="b">4</div><div>
     <h3>Prepare plan B (no WebGPU)</h3>
     <p>Give the container a CSS background that looks like the effect, and only load the library if the browser supports it. That way nobody sees an empty area.</p>
-<pre>.hero-fx { background: radial-gradient(circle at 20% 20%, #E2A23B88, transparent 60%), #0c0c10; }
+<pre>.hero-fx { background: radial-gradient(circle at 20% 20%, #6C67BD88, transparent 60%), #0a0a14; }
 
 <span class="k">if</span> (navigator.gpu) {
   <span class="k">const</span> { createShader } = <span class="k">await</span> import(<span class="s">'https://cdn.jsdelivr.net/npm/shaders@4.0.4/dist/js/bundle.js'</span>)
@@ -303,7 +304,7 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
 <span class="k">export const</span> Halo = defineShader({
   name: <span class="s">'Halo'</span>,
   props: {
-    color: { default: <span class="s">'#E2A23B'</span>, transform: transformColor },
+    color: { default: <span class="s">'#6C67BD'</span>, transform: transformColor },
     center: { default: { x: 0.5, y: 0.5 }, transform: transformPosition },
     radius: { default: 0.6 },
   },
@@ -350,7 +351,7 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
     <div class="pill">WebGPU</div><div class="pill">TypeScript</div><div class="pill">MIT</div>
     <p style="margin-top:18px">Shaders © Shader Effects, Inc. · mirror with ARCKHÉ guide ·
       <a href="https://github.com/shader-effects-inc/shaders">original</a> ·
-      <a href="https://github.com/linnoff88-dev/shaders">linnoff88-dev/shaders</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-shaders">linnoff88-dev/shaders</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
@@ -372,9 +373,9 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
   const TXT = { load:'Loading…', none:'No WebGPU in this browser: static background', err:'Could not start WebGPU: static background', still:'Reduced motion: effect paused' };
   const CDN = 'https://cdn.jsdelivr.net/npm/shaders@4.0.4/dist/js/bundle.js';
   const PRESETS = {
-    malha:  [{ type:'MeshGradient', props:{ stops:[{color:'#0c0c10',position:0},{color:'#3a2710',position:0.4},{color:'#E2A23B',position:0.75},{color:'#f0c070',position:1}] } }, { type:'FilmGrain' }, { type:'Vignette' }],
+    malha:  [{ type:'MeshGradient', props:{ stops:[{color:'#0a0a14',position:0},{color:'#3a2710',position:0.4},{color:'#6C67BD',position:0.75},{color:'#aa85b1',position:1}] } }, { type:'FilmGrain' }, { type:'Vignette' }],
     aurora: [{ type:'Aurora' }, { type:'FilmGrain' }],
-    ondas:  [{ type:'MeshGradient', props:{ stops:[{color:'#0c0c10',position:0},{color:'#14141b',position:0.45},{color:'#7a5418',position:0.8},{color:'#f0c070',position:1}] } }, { type:'CursorRipples' }],
+    ondas:  [{ type:'MeshGradient', props:{ stops:[{color:'#0a0a14',position:0},{color:'#14141f',position:0.45},{color:'#7a5418',position:0.8},{color:'#aa85b1',position:1}] } }, { type:'CursorRipples' }],
   };
   const NAMES = { malha:'MeshGradient + FilmGrain + Vignette', aurora:'Aurora + FilmGrain', ondas:'MeshGradient + CursorRipples (hover)' };
   const stage = document.getElementById('stage'), cv = document.getElementById('cv'), tag = document.getElementById('stageTag');

@@ -77,7 +77,7 @@ in `paint:`. The halftone and dither words are filters over the layer inside the
 ## Example
 
 ```ts
-import {defineShader, p, patterns, transformColor, transformColorSpace, transformAngle, colorSpaceOptions} from 'shaders/std'
+import {defineShader, p, patterns, transformColor, transformColorSpace, transformAngle, colorSpaceOptions} from 'arckhe-shaders/std'
 
 const {cellFrame, hexLines, strokeOver, vary} = patterns
 

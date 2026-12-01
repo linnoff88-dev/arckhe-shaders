@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorOps} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Exposure from '@coreroot/shaders/Exposure/index'
+import Exposure from '@coreroot/arckhe-shaders/Exposure/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 const {exposure} = colorOps

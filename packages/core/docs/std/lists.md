@@ -27,7 +27,7 @@ it is emitted once before the loop.
 ## Example
 
 ```ts
-import {defineShader, p, listPropConfig, paintFrame, uniformOf, listOf, accumulate, math, transformColor} from 'shaders/std'
+import {defineShader, p, listPropConfig, paintFrame, uniformOf, listOf, accumulate, math, transformColor} from 'arckhe-shaders/std'
 
 const {sub, mul, add, div, vec2, vec4, length, clamp, splat3, local} = math
 

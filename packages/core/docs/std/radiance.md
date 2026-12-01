@@ -33,7 +33,7 @@ behind it, then mix in the body by `silhouette`.
 ## Example
 
 ```ts
-import {defineShader, listPropConfig, materials, radiance, compose, math, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, listPropConfig, materials, radiance, compose, math, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {shapedSurface, surfaceField, silhouette, exposureTone} = materials
 const {irradianceField} = radiance

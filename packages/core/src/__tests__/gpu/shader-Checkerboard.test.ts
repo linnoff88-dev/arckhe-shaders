@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Checkerboard from '@coreroot/shaders/Checkerboard/index'
+import Checkerboard from '@coreroot/arckhe-shaders/Checkerboard/index'
 import {aspectCorrectedUVFlipY} from '@coreroot/gpu/kit/geom'
 import {quilezCheckerFilter} from '@coreroot/gpu/kit/aa'
 

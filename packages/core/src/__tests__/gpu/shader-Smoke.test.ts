@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Smoke, {splatKernel, jacobiKernel, outputKernel} from '@coreroot/shaders/Smoke/index'
+import Smoke, {splatKernel, jacobiKernel, outputKernel} from '@coreroot/arckhe-shaders/Smoke/index'
 
 /**
  * Smoke port gate (W7-B) — a full Stable-Fluids sim (6 persistent state buffers, 11 kernels) run as

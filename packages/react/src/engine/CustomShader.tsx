@@ -20,7 +20,7 @@ import { ShaderContext } from './Shader';
 /**
  * `<CustomShader src={definition} …props />`
  *
- * Mounts a user-defined shader (a `defineShader` result from `shaders/std`) as a node in the
+ * Mounts a user-defined shader (a `defineShader` result from `arckhe-shaders/std`) as a node in the
  * shader tree — the same registration, uniform bridge, metadata and child slot the generated
  * library components use, with the definition supplied at runtime instead of imported at
  * build time. Shader props are typed from the definition (`src={Halo}` → `radius`, `inner`, …).

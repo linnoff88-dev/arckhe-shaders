@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ContourLines from '@coreroot/shaders/ContourLines/index'
+import ContourLines from '@coreroot/arckhe-shaders/ContourLines/index'
 import {colorOps, tone} from '@coreroot/gpu/kit'
 
 const {contourCompose} = colorOps

@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorOps} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Solarize from '@coreroot/shaders/Solarize/index'
+import Solarize from '@coreroot/arckhe-shaders/Solarize/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 const {solarize} = colorOps

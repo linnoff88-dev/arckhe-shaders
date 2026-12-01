@@ -17,7 +17,7 @@ import ParticleFlow, {
     particleFlowResolveKernel,
     makeParticleFlowSplatKernel,
     makeParticleFlowResolveKernel,
-} from '@coreroot/shaders/ParticleFlow/index'
+} from '@coreroot/arckhe-shaders/ParticleFlow/index'
 
 /**
  * ParticleFlow gate — "dust in the wind": InkFlow's dye-less Stable-Fluids velocity solver (cursor

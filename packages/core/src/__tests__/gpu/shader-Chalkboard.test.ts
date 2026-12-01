@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Chalkboard from '@coreroot/shaders/Chalkboard/index'
+import Chalkboard from '@coreroot/arckhe-shaders/Chalkboard/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

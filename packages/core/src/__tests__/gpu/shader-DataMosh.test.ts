@@ -1,7 +1,7 @@
 import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import DataMosh, {moshKernel} from '@coreroot/shaders/DataMosh/index'
+import DataMosh, {moshKernel} from '@coreroot/arckhe-shaders/DataMosh/index'
 import {buildComputeRegistry, childTree, composeNodeTree, withGpu, FRAME} from './helpers/computeRegistry'
 
 /**

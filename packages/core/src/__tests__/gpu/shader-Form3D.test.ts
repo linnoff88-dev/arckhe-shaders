@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Form3D from '@coreroot/shaders/Form3D/index'
+import Form3D from '@coreroot/arckhe-shaders/Form3D/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

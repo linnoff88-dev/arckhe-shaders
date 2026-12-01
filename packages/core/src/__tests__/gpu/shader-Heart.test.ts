@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Heart from '@coreroot/shaders/Heart/index'
+import Heart from '@coreroot/arckhe-shaders/Heart/index'
 
 /**
  * Heart gate. Resolve+snapshot the generator; assert the distance algebra lowers through

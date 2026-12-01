@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Circle from '@coreroot/shaders/Circle/index'
+import Circle from '@coreroot/arckhe-shaders/Circle/index'
 
 /**
  * Circle port gate (Phase D1-B — the batch that validates kit/sdf). GPU-free: the uniform store's

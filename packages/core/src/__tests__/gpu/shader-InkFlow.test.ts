@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import InkFlow, {splatKernel, vorticityKernel, jacobiKernel, advectDyeKernel, outputKernel} from '@coreroot/shaders/InkFlow/index'
+import InkFlow, {splatKernel, vorticityKernel, jacobiKernel, advectDyeKernel, outputKernel} from '@coreroot/arckhe-shaders/InkFlow/index'
 
 /** InkFlow gate — RGB-dye Stable-Fluids (Pavel-Dobryakov style): splats + vorticity + auto-splats. */
 

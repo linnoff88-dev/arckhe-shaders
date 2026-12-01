@@ -32,7 +32,7 @@ are fractions of the canvas, layout angles are in degrees, and the per-copy `rot
 ## Example
 
 ```ts
-import {defineShader, p, effects, crosses, transformBoolean} from 'shaders/std'
+import {defineShader, p, effects, crosses, transformBoolean} from 'arckhe-shaders/std'
 
 const {repeatInstances, radial} = effects.instances
 

@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ConicGradient from '@coreroot/shaders/ConicGradient/index'
+import ConicGradient from '@coreroot/arckhe-shaders/ConicGradient/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {conicSweep, repeatWrap} = gradientPaints

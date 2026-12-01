@@ -28,7 +28,7 @@ resolves which block each pixel sees, anti-aliases the edges and clips to the si
 ## Example
 
 ```ts
-import {defineShader, p, materials, voxels, math, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, materials, voxels, math, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {lambert} = materials
 const {voxelSurface} = voxels

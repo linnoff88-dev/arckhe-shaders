@@ -32,7 +32,7 @@ computing once the field has settled, and both give a displacement in uv.
 ## Example
 
 ```ts
-import {defineShader, p, effects, sim, warps, recompileWhen, transformEdges} from 'shaders/std'
+import {defineShader, p, effects, sim, warps, recompileWhen, transformEdges} from 'arckhe-shaders/std'
 
 const {pointerSplatField, clampSplatGridSize} = effects.pointerFields
 

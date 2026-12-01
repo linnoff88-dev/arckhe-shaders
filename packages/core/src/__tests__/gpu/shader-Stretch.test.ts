@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Stretch from '@coreroot/shaders/Stretch/index'
+import Stretch from '@coreroot/arckhe-shaders/Stretch/index'
 import {stretchUV} from '@coreroot/gpu/kit/warpMaps'
 
 /**

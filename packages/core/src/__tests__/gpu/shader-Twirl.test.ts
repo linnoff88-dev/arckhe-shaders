@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Twirl from '@coreroot/shaders/Twirl/index'
+import Twirl from '@coreroot/arckhe-shaders/Twirl/index'
 import {twirlUV} from '@coreroot/gpu/kit/warpMaps'
 
 /**

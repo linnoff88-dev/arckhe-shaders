@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorOps} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Saturation from '@coreroot/shaders/Saturation/index'
+import Saturation from '@coreroot/arckhe-shaders/Saturation/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 const {saturate} = colorOps

@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import LinearGradient from '@coreroot/shaders/LinearGradient/index'
+import LinearGradient from '@coreroot/arckhe-shaders/LinearGradient/index'
 import {gradientPaints, colorStops} from '@coreroot/gpu/kit'
 
 const {gradientRawT} = gradientPaints

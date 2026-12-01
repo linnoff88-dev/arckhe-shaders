@@ -27,7 +27,7 @@ Colors are color props.
 ## Example
 
 ```ts
-import {defineShader, p, effects, transformColor, transformBoolean} from 'shaders/std'
+import {defineShader, p, effects, transformColor, transformBoolean} from 'arckhe-shaders/std'
 
 const {detectionOverlay} = effects.overlay
 

@@ -6,8 +6,8 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Group from '@coreroot/shaders/Group/index'
-import Circle from '@coreroot/shaders/Circle/index'
+import Group from '@coreroot/arckhe-shaders/Group/index'
+import Circle from '@coreroot/arckhe-shaders/Circle/index'
 
 /**
  * Group port gate (D2-E). A Group is an image-like viewport over its composited children. With an

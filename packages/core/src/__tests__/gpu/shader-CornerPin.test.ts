@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import CornerPin from '@coreroot/shaders/CornerPin/index'
+import CornerPin from '@coreroot/arckhe-shaders/CornerPin/index'
 import {cornerPinSample, cornerSideOf} from '@coreroot/gpu/kit/warpMaps'
 
 /**

@@ -1,7 +1,7 @@
 # Shader primitives catalog
 
 An index of the reusable building blocks available when authoring a shader in
-`packages/core/src/shaders/`. It is organized by **the question you're asking** ("I need a mask from
+`packages/core/src/arckhe-shaders/`. It is organized by **the question you're asking** ("I need a mask from
 a distance field", "my shader is a wipe"), not by kit file.
 
 **The rule: check here before writing inline math.** If a primitive covers what you're about to

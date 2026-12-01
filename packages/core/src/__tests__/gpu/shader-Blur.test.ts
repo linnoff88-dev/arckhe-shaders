@@ -7,7 +7,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Blur from '@coreroot/shaders/Blur/index'
+import Blur from '@coreroot/arckhe-shaders/Blur/index'
 import {intensityToRadius, INTENSITY_TO_RADIUS, buildFillBlurMapGraph, type BlurMapChannel} from '@coreroot/gpu/kit/blur'
 
 /**

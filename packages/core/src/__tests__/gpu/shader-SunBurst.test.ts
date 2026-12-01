@@ -6,7 +6,7 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import SunBurst from '@coreroot/shaders/SunBurst/index'
+import SunBurst from '@coreroot/arckhe-shaders/SunBurst/index'
 import {lightfields} from '@coreroot/gpu/kit'
 
 

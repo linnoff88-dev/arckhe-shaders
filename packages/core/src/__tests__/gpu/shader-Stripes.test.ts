@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Stripes from '@coreroot/shaders/Stripes/index'
+import Stripes from '@coreroot/arckhe-shaders/Stripes/index'
 import {stripeCoordP} from '@coreroot/gpu/kit/patternPaints'
 import {quilezStepFilter} from '@coreroot/gpu/kit/aa'
 

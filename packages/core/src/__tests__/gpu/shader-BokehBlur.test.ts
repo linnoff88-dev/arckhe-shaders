@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import BokehBlur from '@coreroot/shaders/BokehBlur/index'
+import BokehBlur from '@coreroot/arckhe-shaders/BokehBlur/index'
 import {
     bokehRadiusToPixels as radiusToPixels,
     BOKEH_RADIUS_SCALE as RADIUS_SCALE,

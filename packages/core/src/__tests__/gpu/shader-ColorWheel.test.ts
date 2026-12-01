@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import ColorWheel from '@coreroot/shaders/ColorWheel/index'
+import ColorWheel from '@coreroot/arckhe-shaders/ColorWheel/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {colorWheelT, colorWheelRainbow} = gradientPaints

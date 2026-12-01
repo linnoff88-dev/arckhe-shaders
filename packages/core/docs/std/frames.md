@@ -36,7 +36,7 @@ palette, a `light` word or `compose` to make the pixel's color. `direction` and
 ## Example
 
 ```ts
-import {defineShader, p, frames, math, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, frames, math, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {surfaceOf, segmentFrame} = frames
 const {div, exp, mul, neg, smoothstep, sub, vec4} = math

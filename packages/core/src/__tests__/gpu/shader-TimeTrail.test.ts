@@ -7,7 +7,7 @@ import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
 import {blend} from '@coreroot/gpu/kit'
-import TimeTrail, {timeTrailKernel} from '@coreroot/shaders/TimeTrail/index'
+import TimeTrail, {timeTrailKernel} from '@coreroot/arckhe-shaders/TimeTrail/index'
 import {frameDiffMask, hueRotateTurns} from '@coreroot/gpu/scaffolds/gridKernels'
 
 /**

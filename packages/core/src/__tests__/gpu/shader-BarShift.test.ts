@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import BarShift from '@coreroot/shaders/BarShift/index'
+import BarShift from '@coreroot/arckhe-shaders/BarShift/index'
 import {barSampleUV} from '@coreroot/gpu/kit/warpMaps'
 
 /**

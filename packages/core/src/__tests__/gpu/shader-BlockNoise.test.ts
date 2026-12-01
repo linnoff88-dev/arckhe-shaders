@@ -4,7 +4,7 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import BlockNoise from '@coreroot/shaders/BlockNoise/index'
+import BlockNoise from '@coreroot/arckhe-shaders/BlockNoise/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /** BlockNoise port gate (D1-C) — animated 3D value-noise generator. GPU-free resolve + snapshot. */

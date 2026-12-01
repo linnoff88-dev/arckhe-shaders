@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import ZoomBlur from '@coreroot/shaders/ZoomBlur/index'
+import ZoomBlur from '@coreroot/arckhe-shaders/ZoomBlur/index'
 import {
     zoomBlurTapCoord, zoomBlurSpiralTapCoord, MOTION_BLUR_WEIGHTS, MOTION_BLUR_TAP_COUNT,
     MOTION_BLUR_SPECTRUM, MOTION_BLUR_SPECTRUM_REVERSED, MOTION_BLUR_SPIRAL_TWIST, spectrumRgb,

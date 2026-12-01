@@ -213,7 +213,7 @@ async function generateIndex(
 
   // WebGPU availability helpers. Shaders is WebGPU-only, so every framework entry point
   // must let an app ask "can this browser run me?" and render its own fallback instead —
-  // without reaching for `shaders/core`.
+  // without reaching for `arckhe-shaders/core`.
   const supportExports = [
     `export { isWebGPUSupported, getWebGPUSupport, setShadersDebug, isShadersDebug } from 'shaders-core';`,
     `export type { GpuFailureReason, WebGPUSupportInfo } from 'shaders-core';`,

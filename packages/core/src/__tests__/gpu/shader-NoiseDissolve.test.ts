@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import NoiseDissolve from '@coreroot/shaders/NoiseDissolve/index'
+import NoiseDissolve from '@coreroot/arckhe-shaders/NoiseDissolve/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

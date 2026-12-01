@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorOps} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Tint from '@coreroot/shaders/Tint/index'
+import Tint from '@coreroot/arckhe-shaders/Tint/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 const {tintPlain, tintPreserveLuma} = colorOps

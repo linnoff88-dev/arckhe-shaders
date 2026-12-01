@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Halftone from '@coreroot/shaders/Halftone/index'
+import Halftone from '@coreroot/arckhe-shaders/Halftone/index'
 import {halftoneChannelK, halftoneChannelC, halftoneTransmission, halftoneClassic} from '@coreroot/gpu/kit/patternPaints'
 
 /**

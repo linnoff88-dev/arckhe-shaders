@@ -41,7 +41,7 @@ your definition.
 ## Example
 
 ```ts
-import {defineShader, p, uniformOf, animatedTime, math, motion, transformColor} from 'shaders/std'
+import {defineShader, p, uniformOf, animatedTime, math, motion, transformColor} from 'arckhe-shaders/std'
 
 const {sub, mul, mix, splat3, vec4} = math
 

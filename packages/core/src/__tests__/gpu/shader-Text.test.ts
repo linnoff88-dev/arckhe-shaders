@@ -6,7 +6,7 @@ import {composeNodeTree, type ComposeOptions} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Text from '@coreroot/shaders/Text/index'
+import Text from '@coreroot/arckhe-shaders/Text/index'
 import {orientedBoxField} from '@coreroot/std/effects/stylize'
 
 /**

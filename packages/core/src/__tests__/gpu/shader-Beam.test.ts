@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorMixing} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Beam from '@coreroot/shaders/Beam/index'
+import Beam from '@coreroot/arckhe-shaders/Beam/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {beamField} = gradientPaints

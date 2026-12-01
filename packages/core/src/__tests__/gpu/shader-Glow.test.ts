@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Glow from '@coreroot/shaders/Glow/index'
+import Glow from '@coreroot/arckhe-shaders/Glow/index'
 import {buildGlowPrepassGraph, buildGlowPrepassMapGraph, glowCompose} from '@coreroot/gpu/kit/blur'
 
 /**

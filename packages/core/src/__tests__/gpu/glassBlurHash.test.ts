@@ -1,7 +1,7 @@
 import {describe, it, expect} from 'vitest'
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
-import Glass from '@coreroot/shaders/Glass/index'
+import Glass from '@coreroot/arckhe-shaders/Glass/index'
 import type {GpuShaderDefinition, GpuUniformsMap} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
 

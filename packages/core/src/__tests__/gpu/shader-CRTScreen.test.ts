@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import CRTScreen from '@coreroot/shaders/CRTScreen/index'
+import CRTScreen from '@coreroot/arckhe-shaders/CRTScreen/index'
 import {crtSampleUV} from '@coreroot/gpu/kit/motionBlur'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

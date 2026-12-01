@@ -5,7 +5,7 @@ import {shaderRendererGPU} from '@coreroot/gpu/index'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import MeshGradient from '@coreroot/shaders/MeshGradient/index'
+import MeshGradient from '@coreroot/arckhe-shaders/MeshGradient/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /**

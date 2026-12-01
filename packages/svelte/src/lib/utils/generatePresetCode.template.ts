@@ -289,8 +289,8 @@ export function generatePresetCode(preset: PresetConfig, colorSpace?: 'p3-linear
   const allImports = ['Shader', ...sortedTypes]
 
   const importStatement = allImports.length > 3
-    ? `import {\n    ${allImports.join(',\n    ')},\n  } from 'shaders/svelte'`
-    : `import { ${allImports.join(', ')} } from 'shaders/svelte'`
+    ? `import {\n    ${allImports.join(',\n    ')},\n  } from 'arckhe-shaders/svelte'`
+    : `import { ${allImports.join(', ')} } from 'arckhe-shaders/svelte'`
 
   return `<script>
   ${importStatement}

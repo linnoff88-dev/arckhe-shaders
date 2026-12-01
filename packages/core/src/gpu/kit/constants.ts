@@ -52,7 +52,7 @@ export const SQRT3 = Math.sqrt(3)
  * The golden angle in radians (`π · (3 − √5)` ≈ 2.39996322972865332). Used to give each octave /
  * particle / sample an incommensurate direction so successive items never line up.
  *
- * DIVERGENCE (Gate C when adopted): `shaders/FractalNoise/index.ts` inlines a truncated
+ * DIVERGENCE (Gate C when adopted): `arckhe-shaders/FractalNoise/index.ts` inlines a truncated
  * `2.39996`. Swapping it for this constant is a real (if tiny) pixel change to the octave drift
  * directions, so it belongs on the Gate C visual-review list rather than in a Gate A migration.
  */

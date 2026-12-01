@@ -43,7 +43,7 @@ as a new color word. Combine the results with the `math` words and return a `vec
 ## Example
 
 ```ts
-import {defineShader, p, paintFrame, uniformOf, animatedTime, math, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, paintFrame, uniformOf, animatedTime, math, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {sub, mul, add, vec2, vec4, length, smoothstep, mix, sin} = math
 

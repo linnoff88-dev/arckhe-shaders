@@ -6,8 +6,8 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Repeater from '@coreroot/shaders/Repeater/index'
-import Circle from '@coreroot/shaders/Circle/index'
+import Repeater from '@coreroot/arckhe-shaders/Repeater/index'
+import Circle from '@coreroot/arckhe-shaders/Circle/index'
 
 /**
  * Repeater port gate (D2-E). The only `wantsBoundsParams` shader. Grid/radial/linear layouts sampling

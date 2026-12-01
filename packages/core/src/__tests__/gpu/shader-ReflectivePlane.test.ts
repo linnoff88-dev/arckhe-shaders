@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ReflectivePlane from '@coreroot/shaders/ReflectivePlane/index'
+import ReflectivePlane from '@coreroot/arckhe-shaders/ReflectivePlane/index'
 import {buildDepthRampFillGraph, mirrorRowUV, planarReflectionCompose} from '@coreroot/std/effects/blurs'
 
 /**

@@ -51,7 +51,7 @@ doing nothing. The looks that pick a code path from a select or checkbox (`tint`
 ## Example
 
 ```ts
-import {defineShader, p, effects, isZero, transformColor, transformColorSpace, colorSpaceOptions} from 'shaders/std'
+import {defineShader, p, effects, isZero, transformColor, transformColorSpace, colorSpaceOptions} from 'arckhe-shaders/std'
 
 const {duotone} = effects.color
 

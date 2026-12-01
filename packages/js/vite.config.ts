@@ -5,7 +5,7 @@ import { resolve } from 'path'
 import fs from 'fs'
 
 function getPackageVersion(): string {
-  const shadersPkgPath = resolve(__dirname, '../shaders/package.json')
+  const shadersPkgPath = resolve(__dirname, '../arckhe-shaders/package.json')
   const frameworkPkgPath = resolve(__dirname, 'package.json')
   if (fs.existsSync(shadersPkgPath)) {
     try {
@@ -43,7 +43,7 @@ export default defineConfig({
         )
         content = content.replace(
           /from ['"]shaders-core\/([^'"]+)['"]/g,
-          `from '${relativePath}/shaders/$1'`
+          `from '${relativePath}/arckhe-shaders/$1'`
         )
         content = content.replace(
           /from ['"]shaders-core['"]/g,
@@ -59,7 +59,7 @@ export default defineConfig({
         )
         content = content.replace(
           /import\(['"]shaders-core\/([^'"]+)['"]\)/g,
-          `import('${relativePath}/shaders/$1')`
+          `import('${relativePath}/arckhe-shaders/$1')`
         )
         content = content.replace(
           /import\(['"]shaders-core['"]\)/g,

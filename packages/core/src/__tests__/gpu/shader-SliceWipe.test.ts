@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import SliceWipe from '@coreroot/shaders/SliceWipe/index'
+import SliceWipe from '@coreroot/arckhe-shaders/SliceWipe/index'
 import {sliceWipeUV} from '@coreroot/gpu/kit/warpMaps'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

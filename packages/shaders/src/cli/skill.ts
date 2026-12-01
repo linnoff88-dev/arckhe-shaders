@@ -2,7 +2,7 @@
 //
 // Thin wrapper around the `skills` CLI (https://skills.sh), which owns the per-agent
 // skill directories, symlinking and updates, so `npx skills update` keeps the skill
-// current. The skill itself lives in this repo at skills/shaders/SKILL.md and is
+// current. The skill itself lives in this repo at skills/arckhe-shaders/SKILL.md and is
 // fetched from GitHub at install time.
 import { spawn } from 'node:child_process'
 

@@ -8,7 +8,7 @@ import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import {transformColorGpu} from '@coreroot/gpu/transforms'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import SolidColor from '@coreroot/shaders/SolidColor/index'
+import SolidColor from '@coreroot/arckhe-shaders/SolidColor/index'
 
 /**
  * SolidColor port gate (Phase D1-A). GPU-free: mocked store root, real composer, resolve+snapshot

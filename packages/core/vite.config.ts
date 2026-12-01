@@ -19,13 +19,13 @@ function getShaderEntries() {
         'registry': resolve(__dirname, 'src/registry.ts'),
         'telemetry/index': resolve(__dirname, 'src/telemetry/index.ts'),
         'utilities/transformations/index': resolve(utilsDir, 'transformations.ts'),
-        // The public authoring surface (`shaders/std`): defineShader, wgsl, the vocabulary.
+        // The public authoring surface (`arckhe-shaders/std`): defineShader, wgsl, the vocabulary.
         'std/index': resolve(__dirname, 'src/std/index.ts'),
     }
     shaderDirs.forEach(dir => {
         const shaderPath = resolve(shaderDir, dir.name, 'index.ts')
         if (fs.existsSync(shaderPath)) {
-            entries[`shaders/${dir.name}/index`] = shaderPath
+            entries[`arckhe-shaders/${dir.name}/index`] = shaderPath
         }
     })
     return entries
@@ -85,9 +85,9 @@ function generateExports() {
         const shaderPath = resolve(shaderDir, dir.name, 'index.ts')
         if (fs.existsSync(shaderPath)) {
             const entry = {
-                types: `./dist/shaders/${dir.name}/index.d.ts`,
-                import: `./dist/shaders/${dir.name}/index.js`,
-                require: `./dist/shaders/${dir.name}/index.js`,
+                types: `./dist/arckhe-shaders/${dir.name}/index.d.ts`,
+                import: `./dist/arckhe-shaders/${dir.name}/index.js`,
+                require: `./dist/arckhe-shaders/${dir.name}/index.js`,
             }
             exports[`./${dir.name}`] = entry
             for (const oldName of readDeprecatedNames(shaderPath)) {
@@ -126,7 +126,7 @@ function generateShaderRegistry() {
 
     // Generate imports
     const imports = shaderDirs.map(dir => 
-        `import { componentDefinition as ${dir.name} } from './shaders/${dir.name}/index'`
+        `import { componentDefinition as ${dir.name} } from './arckhe-shaders/${dir.name}/index'`
     ).join('\n')
 
     // Generate shader definitions object
@@ -235,7 +235,7 @@ export function getShaderCategories(): string[] {
  * Falls back to core package for standalone builds
  */
 function getPackageVersion(): string {
-  const shadersPkgPath = resolve(__dirname, '../shaders/package.json')
+  const shadersPkgPath = resolve(__dirname, '../arckhe-shaders/package.json')
   const corePkgPath = resolve(__dirname, 'package.json')
 
   // Try shaders package first (source of truth for published version)

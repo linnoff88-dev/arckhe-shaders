@@ -11,7 +11,7 @@ import ParticleField, {
     particleFieldResolveKernel,
     makeParticleFieldSimKernel,
     makeParticleFieldSplatKernel,
-} from '@coreroot/shaders/ParticleField/index'
+} from '@coreroot/arckhe-shaders/ParticleField/index'
 
 /**
  * ParticleField gate — a STYLIZE effect (requiresRTT + requiresChild) over child content. A

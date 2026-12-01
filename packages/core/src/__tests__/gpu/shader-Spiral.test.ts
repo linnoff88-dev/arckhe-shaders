@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Spiral from '@coreroot/shaders/Spiral/index'
+import Spiral from '@coreroot/arckhe-shaders/Spiral/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {spiralOffset} = gradientPaints

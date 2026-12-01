@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Perspective from '@coreroot/shaders/Perspective/index'
+import Perspective from '@coreroot/arckhe-shaders/Perspective/index'
 import {perspectiveUV} from '@coreroot/gpu/kit/warpMaps'
 
 /**

@@ -6,7 +6,7 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ChromaFlow from '@coreroot/shaders/ChromaFlow/index'
+import ChromaFlow from '@coreroot/arckhe-shaders/ChromaFlow/index'
 import {flowDirectionColor} from '@coreroot/gpu/scaffolds/gridKernels'
 
 /**

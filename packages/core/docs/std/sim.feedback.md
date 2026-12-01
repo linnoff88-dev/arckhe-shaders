@@ -32,7 +32,7 @@ without GPU code; for a rule that runs many iterations per frame, see `sim.grids
 ## Example
 
 ```ts
-import {defineShader, sim} from 'shaders/std'
+import {defineShader, sim} from 'arckhe-shaders/std'
 import {buildMacroblockAdvectKernel, call, mixExpr, ZERO} from '@coreroot/gpu/porters'
 import type {GpuFragmentParams, KitTexture, Expr} from '@coreroot/gpu/porters'
 import {blend} from '@coreroot/gpu/kit'

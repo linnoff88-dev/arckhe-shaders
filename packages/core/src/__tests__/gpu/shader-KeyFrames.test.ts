@@ -1,7 +1,7 @@
 import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import KeyFrames from '@coreroot/shaders/KeyFrames/index'
+import KeyFrames from '@coreroot/arckhe-shaders/KeyFrames/index'
 import {buildPursuitKernel as buildTrackKernel, trackHash} from '@coreroot/gpu/kit/trackerSim'
 import {buildComputeRegistry, childTree, composeNodeTree, withGpu, FRAME} from './helpers/computeRegistry'
 

@@ -4,7 +4,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import PerlinNoise from '@coreroot/shaders/PerlinNoise/index'
+import PerlinNoise from '@coreroot/arckhe-shaders/PerlinNoise/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /**

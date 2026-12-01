@@ -6,10 +6,10 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import FilmStock from '@coreroot/shaders/FilmStock/index'
+import FilmStock from '@coreroot/arckhe-shaders/FilmStock/index'
 import {lutAtlasFnsFor} from '@coreroot/std/effects/color'
 import {tintedScreenGlow, swayUV} from '@coreroot/std/effects/blurs'
-import {LUT_SIZE, STOCK_OPTIONS, decodeStockLut} from '@coreroot/shaders/FilmStock/stockLuts'
+import {LUT_SIZE, STOCK_OPTIONS, decodeStockLut} from '@coreroot/arckhe-shaders/FilmStock/stockLuts'
 
 /**
  * FilmStock v2 gate — stripped to stock color (real measured film-emulation LUTs from the

@@ -4,7 +4,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import WaveletNoise from '@coreroot/shaders/WaveletNoise/index'
+import WaveletNoise from '@coreroot/arckhe-shaders/WaveletNoise/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /**

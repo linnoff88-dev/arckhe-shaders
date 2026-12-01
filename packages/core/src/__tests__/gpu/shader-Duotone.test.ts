@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorOps} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Duotone from '@coreroot/shaders/Duotone/index'
+import Duotone from '@coreroot/arckhe-shaders/Duotone/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 const {duotoneT} = colorOps

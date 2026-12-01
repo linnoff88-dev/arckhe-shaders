@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import {updateFieldValue, type FieldHandle} from '@coreroot/gpu/uniformStore'
-import ReactionDiffusion, {reactionKernel, reactionKernelChild, seedKernel, outputKernel} from '@coreroot/shaders/ReactionDiffusion/index'
+import ReactionDiffusion, {reactionKernel, reactionKernelChild, seedKernel, outputKernel} from '@coreroot/arckhe-shaders/ReactionDiffusion/index'
 import {buildComputeRegistry, childTree, RootContainer, composeNodeTree, withGpu, FRAME, type NodeSpec} from './helpers/computeRegistry'
 
 /**

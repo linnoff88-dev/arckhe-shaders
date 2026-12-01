@@ -1,7 +1,7 @@
 import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Parallelogram from '@coreroot/shaders/Parallelogram/index'
+import Parallelogram from '@coreroot/arckhe-shaders/Parallelogram/index'
 import {composeShape, resolveShapeWgsl, structuralHashInputs} from './helpers/shapeRegistry'
 
 /**

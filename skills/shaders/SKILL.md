@@ -43,7 +43,7 @@ The MCP server (`npx shaders install-mcp`) gives you tools to search presets, re
 `<Shader>` renders one `<canvas>`. Components inside it are **layers**, drawn in order: first child at the bottom, last on top.
 
 ```jsx
-import { Shader, LinearGradient, CursorTrail } from 'shaders/react'
+import { Shader, LinearGradient, CursorTrail } from 'arckhe-shaders/react'
 
 <Shader className="w-full h-64">
   <LinearGradient colorA="#0f172a" colorB="#7c3aed" angle={45} colorSpace="oklch" />
@@ -79,11 +79,11 @@ Pass an object with a `type` in place of a number or `{x, y}` value. No animatio
 
 | Framework | Import | Notes |
 |---|---|---|
-| React | `shaders/react` | `className`; add `'use client'` in Next.js files that render `<Shader>` |
-| Vue | `shaders/vue` | kebab-case attributes, `:` for non-strings (`:angle="45"`); wrap in `<ClientOnly>` in Nuxt |
-| Svelte | `shaders/svelte` | plain props; SvelteKit needs nothing extra, `<Shader>` renders nothing on the server |
-| Solid | `shaders/solid` | pass accessor values (`angle={angle()}`); load with `clientOnly` in SolidStart |
-| Vanilla | `shaders/js` | `createShader(canvas, { components: [{ type: 'Circle', props: {...}, children: [] }] })` |
+| React | `arckhe-shaders/react` | `className`; add `'use client'` in Next.js files that render `<Shader>` |
+| Vue | `arckhe-shaders/vue` | kebab-case attributes, `:` for non-strings (`:angle="45"`); wrap in `<ClientOnly>` in Nuxt |
+| Svelte | `arckhe-shaders/svelte` | plain props; SvelteKit needs nothing extra, `<Shader>` renders nothing on the server |
+| Solid | `arckhe-shaders/solid` | pass accessor values (`angle={angle()}`); load with `clientOnly` in SolidStart |
+| Vanilla | `arckhe-shaders/js` | `createShader(canvas, { components: [{ type: 'Circle', props: {...}, children: [] }] })` |
 
 Shaders needs a browser with WebGPU. It can't render on the server, so keep `<Shader>` client-only in meta-frameworks.
 
@@ -180,7 +180,7 @@ When the look takes more than a couple of components, search the library before 
 
 ## Writing a component that doesn't exist
 
-If no component or preset produces the look, write one. A component is a plain object passed to `defineShader` from `shaders/std`: a name, its props, and what to draw at each pixel, built from the same primitives the library uses, or a raw WGSL body. Mount it with `<CustomShader src={MyShader}>` in any framework, no build step. Read https://shaders.com/docs/guide/custom-shaders first and the primitives reference at https://shaders.com/docs/primitives (or https://shaders.com/std/llms.txt as one document).
+If no component or preset produces the look, write one. A component is a plain object passed to `defineShader` from `arckhe-shaders/std`: a name, its props, and what to draw at each pixel, built from the same primitives the library uses, or a raw WGSL body. Mount it with `<CustomShader src={MyShader}>` in any framework, no build step. Read https://shaders.com/docs/guide/custom-shaders first and the primitives reference at https://shaders.com/docs/primitives (or https://shaders.com/std/llms.txt as one document).
 
 ## Keeping effects fast
 

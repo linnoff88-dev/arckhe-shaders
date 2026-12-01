@@ -23,7 +23,7 @@ goes in the definition's `paint:` field.
 ## Example
 
 ```ts
-import {defineShader, p, figures, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, figures, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 // A dashed line with round ends. The style select maps its labels to the numbers the word takes.
 export const DashedLine = defineShader({

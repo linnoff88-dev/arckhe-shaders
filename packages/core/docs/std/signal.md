@@ -6,7 +6,7 @@ splat step of a grid simulation, and the engine tracks the pointer, measures its
 uv per second, and feeds both in. `pointer` carries one choice, the teleport guard, which
 stops a cursor that jumps into the canvas from slamming the field. `pointerSpeed` caps the
 speed so a fast flick cannot overdrive it. Both are also exported at the top level of
-`shaders/std`.
+`arckhe-shaders/std`.
 
 `cpuHash01` is the odd one out: a stable random number from a seed, worked out once in
 JavaScript, for constants a paint needs per item rather than per pixel.
@@ -29,7 +29,7 @@ JavaScript, for constants a paint needs per item rather than per pixel.
 ## Example
 
 ```ts
-import {defineShader, p, simulate, op, signal, displaceBy, transformEdges} from 'shaders/std'
+import {defineShader, p, simulate, op, signal, displaceBy, transformEdges} from 'arckhe-shaders/std'
 
 // A height field stirred at the pointer, harder the faster it moves, that settles when left alone.
 const waves = simulate.grid({

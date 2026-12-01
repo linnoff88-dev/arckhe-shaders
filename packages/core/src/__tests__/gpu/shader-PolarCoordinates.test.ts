@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import PolarCoordinates from '@coreroot/shaders/PolarCoordinates/index'
+import PolarCoordinates from '@coreroot/arckhe-shaders/PolarCoordinates/index'
 import {polarCoordsUV} from '@coreroot/gpu/kit/warpMaps'
 
 /**

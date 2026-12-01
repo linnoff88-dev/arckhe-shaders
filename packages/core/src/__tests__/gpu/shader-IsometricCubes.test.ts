@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import IsometricCubes from '@coreroot/shaders/IsometricCubes/index'
+import IsometricCubes from '@coreroot/arckhe-shaders/IsometricCubes/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /** IsometricCubes port gate (D1-F). Rhombille tiling; fwidth AA + per-cube color → resolve + smoke. */

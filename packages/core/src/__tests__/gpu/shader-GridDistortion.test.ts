@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import GridDistortion from '@coreroot/shaders/GridDistortion/index'
+import GridDistortion from '@coreroot/arckhe-shaders/GridDistortion/index'
 import {makeSplatUpdateKernel, makeSplatOutputKernel} from '@coreroot/std/effects/pointerFields'
 import {gridCellSnap, gridDistortOffsetUV} from '@coreroot/gpu/kit/warpMaps'
 

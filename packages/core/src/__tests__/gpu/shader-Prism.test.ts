@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Prism from '@coreroot/shaders/Prism/index'
+import Prism from '@coreroot/arckhe-shaders/Prism/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

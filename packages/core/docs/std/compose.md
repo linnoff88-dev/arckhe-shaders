@@ -29,7 +29,7 @@ them last: stack with `layers`, close with `emissiveAlpha`, then `dithered`.
 ## Example
 
 ```ts
-import {defineShader, p, light, compose, math, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, light, compose, math, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {radialFrame, withFrame, glowPoint} = light
 const {layers, emissiveAlpha, dithered} = compose

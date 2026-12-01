@@ -79,7 +79,7 @@ it embosses the layer inside instead of painting.
 ## Example
 
 ```ts
-import {defineShader, p, noise, paint, transformColor, transformColorSpace, colorSpaceOptions} from 'shaders/std'
+import {defineShader, p, noise, paint, transformColor, transformColorSpace, colorSpaceOptions} from 'arckhe-shaders/std'
 
 const {seededPlane, gaborGrains, unitized, noiseTone} = noise
 const {rampOver, stops} = paint

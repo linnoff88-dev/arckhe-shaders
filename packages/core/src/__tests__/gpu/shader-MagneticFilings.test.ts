@@ -13,7 +13,7 @@ import MagneticFilings, {
     filingsUpdateKernel,
     makeFilingsSplatKernel,
     makeFilingsResolveKernel,
-} from '@coreroot/shaders/MagneticFilings/index'
+} from '@coreroot/arckhe-shaders/MagneticFilings/index'
 
 /**
  * MagneticFilings gate — iron filings on paper: per-filing (offset/θ/ω) storage, each filing reads only

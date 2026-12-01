@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Hologram from '@coreroot/shaders/Hologram/index'
+import Hologram from '@coreroot/arckhe-shaders/Hologram/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

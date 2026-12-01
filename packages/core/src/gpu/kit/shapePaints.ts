@@ -5,7 +5,7 @@
  * Each body here is pure math over a composed UV + viewport: the paint nouns in
  * `std/paint/figures.ts` wire uniforms/time into them and own the color tail
  * (`vec4(color.rgb, color.a * mask)`). Blob's former bodies were dissolved into
- * `shaders/Blob/index.ts` as std Expr algebra (2026-09-01) — looks don't live in the kit.
+ * `arckhe-shaders/Blob/index.ts` as std Expr algebra (2026-09-01) — looks don't live in the kit.
  */
 import {d, std, tgpu} from './index'
 import {DEG_TO_RAD, TAU} from './constants'

@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import TriangularGrid from '@coreroot/shaders/TriangularGrid/index'
+import TriangularGrid from '@coreroot/arckhe-shaders/TriangularGrid/index'
 
 /**
  * TriangularGrid port gate (Phase W6-B). Animated two-color tiling generator. A sin-fract hash +

@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import CompressionArtifacts, {buildCompressionGraph, jpegBlockRgb} from '@coreroot/shaders/CompressionArtifacts/index'
+import CompressionArtifacts, {buildCompressionGraph, jpegBlockRgb} from '@coreroot/arckhe-shaders/CompressionArtifacts/index'
 
 /**
  * CompressionArtifacts port gate (W6-D) — a per-cell compute JPEG-block emulator. GPU-free: a mock

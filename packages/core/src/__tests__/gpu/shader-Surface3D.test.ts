@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Surface3D from '@coreroot/shaders/Surface3D/index'
+import Surface3D from '@coreroot/arckhe-shaders/Surface3D/index'
 
 /**
  * Surface3D gate (W7-B → std sweep) — THE UV-context provider (`providesUVContextViaCompute`). The

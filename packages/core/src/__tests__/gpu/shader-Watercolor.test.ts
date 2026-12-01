@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Watercolor from '@coreroot/shaders/Watercolor/index'
+import Watercolor from '@coreroot/arckhe-shaders/Watercolor/index'
 import {watercolorTapUV, watercolorCompose} from '@coreroot/gpu/kit/stylizePaints'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

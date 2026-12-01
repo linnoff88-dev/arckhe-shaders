@@ -229,8 +229,8 @@
 
   <div class="step"><div class="b">2</div><div>
     <h3>Pon el primer efecto (React)</h3>
-    <p>El tamaño viene del CSS del <code>&lt;Shader&gt;</code>. Los hijos son las capas. En Vue, Svelte y Solid es igual, cambiando el import por <code>shaders/vue</code>, <code>shaders/svelte</code> o <code>shaders/solid</code>.</p>
-<pre><span class="k">import</span> { Shader, LinearGradient, CursorTrail } <span class="k">from</span> <span class="s">'shaders/react'</span>
+    <p>El tamaño viene del CSS del <code>&lt;Shader&gt;</code>. Los hijos son las capas. En Vue, Svelte y Solid es igual, cambiando el import por <code>arckhe-shaders/vue</code>, <code>arckhe-shaders/svelte</code> o <code>arckhe-shaders/solid</code>.</p>
+<pre><span class="k">import</span> { Shader, LinearGradient, CursorTrail } <span class="k">from</span> <span class="s">'arckhe-shaders/react'</span>
 
 &lt;Shader className=<span class="s">"w-full h-64"</span>&gt;
   &lt;LinearGradient colorA=<span class="s">"#0c0c10"</span> colorB=<span class="s">"#E2A23B"</span> /&gt;
@@ -298,7 +298,7 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
   <div class="step"><div class="b">8</div><div>
     <h3>Crea un efecto propio</h3>
     <p>Un componente nuevo es un objeto con nombre, props y lo que se dibuja en cada píxel (en el lenguaje WGSL). Después lo usas con <code>&lt;CustomShader&gt;</code>.</p>
-<pre><span class="k">import</span> { defineShader, wgsl, transformColor, transformPosition } <span class="k">from</span> <span class="s">'shaders/std'</span>
+<pre><span class="k">import</span> { defineShader, wgsl, transformColor, transformPosition } <span class="k">from</span> <span class="s">'arckhe-shaders/std'</span>
 
 <span class="k">export const</span> Halo = defineShader({
   name: <span class="s">'Halo'</span>,
@@ -321,7 +321,7 @@ createShader(canvas, preset, { disableTelemetry: <span class="k">true</span> })
   <p class="sub">La biblioteca brilla en páginas de sitios web. En video y en cursos, conviene ir con calma.</p>
   <div class="grid g2">
     <div class="card"><h3>✅ Buen encaje</h3><ul>
-      <li><strong>Portal (Next.js / React):</strong> fondo animado en el hero y en los banners, directo con <code>shaders/react</code>.</li>
+      <li><strong>Portal (Next.js / React):</strong> fondo animado en el hero y en los banners, directo con <code>arckhe-shaders/react</code>.</li>
       <li><strong>Guías de proyecto:</strong> un fondo discreto en el hero vía CDN, manteniendo la página en un solo archivo.</li>
       <li><strong>Sitios con movimiento</strong> (site-movimento, filmarca, Motion Lab): efectos de vidrio, luz y cursor.</li>
       <li><strong>Efecto de la marca:</strong> un brillo ámbar propio con <code>defineShader</code>, reutilizado en todo.</li>

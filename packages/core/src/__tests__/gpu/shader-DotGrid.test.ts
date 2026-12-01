@@ -7,7 +7,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import DotGrid from '@coreroot/shaders/DotGrid/index'
+import DotGrid from '@coreroot/arckhe-shaders/DotGrid/index'
 import {cellCentreUV} from '@coreroot/gpu/kit/cells'
 
 /**

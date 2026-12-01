@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import ChromaticAberration from '@coreroot/shaders/ChromaticAberration/index'
+import ChromaticAberration from '@coreroot/arckhe-shaders/ChromaticAberration/index'
 import {chromaticOffsetUV} from '@coreroot/std/effects/lens'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

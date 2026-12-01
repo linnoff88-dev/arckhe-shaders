@@ -313,8 +313,8 @@ export function generatePresetCode(preset: PresetConfig, colorSpace?: 'p3-linear
     : uniqueImports.join(', ')
 
   const importStatement = uniqueImports.length > 3
-    ? `import {\n  ${imports}\n} from 'shaders/vue'`
-    : `import { ${imports} } from 'shaders/vue'`
+    ? `import {\n  ${imports}\n} from 'arckhe-shaders/vue'`
+    : `import { ${imports} } from 'arckhe-shaders/vue'`
 
   // Build full Vue SFC
   const lines = [

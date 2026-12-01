@@ -8,12 +8,12 @@ import {gaussianBrushSq, gaussianBrushShiftedSq, gaussianBrushFnSq} from '@corer
 import {createPointerVelocityTracker, createIdleGate, decayFadeSeconds, pathStampRibbon} from '@coreroot/gpu/kit/host/pointer'
 import type {ComputeStep} from '@coreroot/gpu/porters'
 
-import * as Fog from '@coreroot/shaders/Fog/index'
-import * as Smoke from '@coreroot/shaders/Smoke/index'
-import * as SmokeFlow from '@coreroot/shaders/SmokeFlow/index'
-import * as InkFlow from '@coreroot/shaders/InkFlow/index'
-import * as ParticleFlow from '@coreroot/shaders/ParticleFlow/index'
-import * as SmokeFill from '@coreroot/shaders/SmokeFill/index'
+import * as Fog from '@coreroot/arckhe-shaders/Fog/index'
+import * as Smoke from '@coreroot/arckhe-shaders/Smoke/index'
+import * as SmokeFlow from '@coreroot/arckhe-shaders/SmokeFlow/index'
+import * as InkFlow from '@coreroot/arckhe-shaders/InkFlow/index'
+import * as ParticleFlow from '@coreroot/arckhe-shaders/ParticleFlow/index'
+import * as SmokeFill from '@coreroot/arckhe-shaders/SmokeFill/index'
 
 /**
  * Phase 9.1 gate — the Stable-Fluids solver extracted from six shaders.

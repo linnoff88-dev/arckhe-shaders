@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, type ComposeOptions} from 
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ImageTexture from '@coreroot/shaders/ImageTexture/index'
+import ImageTexture from '@coreroot/arckhe-shaders/ImageTexture/index'
 
 /**
  * ImageTexture port gate (Phase D4-A — the FIRST media (createMediaTexture) shader). GPU-free: the

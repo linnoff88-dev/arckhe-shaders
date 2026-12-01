@@ -1,5 +1,5 @@
 /**
- * `shaders/std` — the authoring layer for shader definitions.
+ * `arckhe-shaders/std` — the authoring layer for shader definitions.
  *
  * A definition is a plain object handed to `defineShader`: a name, its props, and one field
  * that says what it draws (`paint:`, `effect:`, `map:` or `shape:`), written either from the
@@ -53,7 +53,7 @@ export type {PointerSignal, PointerSpeedSignal} from './signal'
 
 // ── Vocabulary namespaces (public alpha) ────────────────────────────────────────────────
 // The words a definition composes with. Grouped so an author can browse them from one import:
-// `import {math, paint, shape} from 'shaders/std'`.
+// `import {math, paint, shape} from 'arckhe-shaders/std'`.
 export * as math from './math'
 export * as shape from './shape'
 export * as paint from './paint/fields'

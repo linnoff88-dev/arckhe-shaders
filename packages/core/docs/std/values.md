@@ -28,7 +28,7 @@ shader is built. In a hand-written builder you do that yourself with `uniformOf`
 ## Example
 
 ```ts
-import {defineShader, p, tintToward, radialMask, crosses, isZero, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, tintToward, radialMask, crosses, isZero, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 // A vignette: tint the layer inside toward a color, strongest past a radius from a point.
 export const Vignette = defineShader({

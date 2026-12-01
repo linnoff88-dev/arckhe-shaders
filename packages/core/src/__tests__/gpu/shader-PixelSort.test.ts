@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import PixelSort, {makePixelSortKernels} from '@coreroot/shaders/PixelSort/index'
+import PixelSort, {makePixelSortKernels} from '@coreroot/arckhe-shaders/PixelSort/index'
 import {makeAspectBrushWeight} from '@coreroot/gpu/scaffolds/gridKernels'
 
 /**

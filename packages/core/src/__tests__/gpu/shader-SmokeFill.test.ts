@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import SmokeFill, {makeMaskKernel, svgMaskKernel, vfMaskKernel, splatKernel, jacobiKernel, outputKernel} from '@coreroot/shaders/SmokeFill/index'
+import SmokeFill, {makeMaskKernel, svgMaskKernel, vfMaskKernel, splatKernel, jacobiKernel, outputKernel} from '@coreroot/arckhe-shaders/SmokeFill/index'
 
 /**
  * SmokeFill port gate (W7-B) — Stable-Fluids CONFINED to a shape. A mask kernel fills a per-cell

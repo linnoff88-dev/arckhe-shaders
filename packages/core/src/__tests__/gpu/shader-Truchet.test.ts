@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Truchet from '@coreroot/shaders/Truchet/index'
+import Truchet from '@coreroot/arckhe-shaders/Truchet/index'
 
 /**
  * Truchet port gate (Phase W6-B). Static two-color tiling generator (quarter-circle arc tiles). A

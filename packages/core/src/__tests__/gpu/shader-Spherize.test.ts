@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Spherize from '@coreroot/shaders/Spherize/index'
+import Spherize from '@coreroot/arckhe-shaders/Spherize/index'
 import {sphereBulge, rimLight, rimComposite} from '@coreroot/gpu/kit/warpMaps'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

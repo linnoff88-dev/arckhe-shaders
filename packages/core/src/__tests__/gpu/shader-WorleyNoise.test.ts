@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, noisePaints} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import WorleyNoise from '@coreroot/shaders/WorleyNoise/index'
+import WorleyNoise from '@coreroot/arckhe-shaders/WorleyNoise/index'
 
 const {worleyTone} = noisePaints
 import {buildRegistry, RootContainer} from './_patternHarness'

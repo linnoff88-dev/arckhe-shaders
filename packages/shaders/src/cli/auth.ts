@@ -1,7 +1,7 @@
 // Sign-in for the CLI. Reuses the browser + poll flow built for the Framer
 // plugin (/api/plugin-auth/*): we ask the server for a Clerk authorize URL,
 // open it in the user's browser, and poll until the redirect handler has
-// stored the tokens. Tokens are then kept in ~/.shaders/credentials.json so
+// stored the tokens. Tokens are then kept in ~/.arckhe-shaders/credentials.json so
 // subsequent commands don't prompt again.
 import { spawn } from 'node:child_process'
 import { chmod, mkdir, readFile, rm, writeFile } from 'node:fs/promises'

@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ObjectTracker from '@coreroot/shaders/ObjectTracker/index'
+import ObjectTracker from '@coreroot/arckhe-shaders/ObjectTracker/index'
 
 /**
  * ObjectTracker port gate (W7-C) — a CV-style detection overlay: each pixel walks a spatial partition

@@ -7,7 +7,7 @@ import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
 import {waves, displace} from '@coreroot/gpu/kit'
-import CursorRipples from '@coreroot/shaders/CursorRipples/index'
+import CursorRipples from '@coreroot/arckhe-shaders/CursorRipples/index'
 
 /**
  * CursorRipples gate — the std Phase-0 simulation tracer. A GPU wave-equation sim over two

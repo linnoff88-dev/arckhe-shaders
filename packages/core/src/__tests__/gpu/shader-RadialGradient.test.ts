@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import RadialGradient from '@coreroot/shaders/RadialGradient/index'
+import RadialGradient from '@coreroot/arckhe-shaders/RadialGradient/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {radialDist, repeatRings} = gradientPaints

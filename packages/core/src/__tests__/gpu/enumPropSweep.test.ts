@@ -40,7 +40,7 @@ describe('enum-prop sweep — no unmapped raw string reaches a consumed numeric 
         for (const entry of shaders) {
             const def = entry.definition as {name: string; props?: Record<string, {ui?: unknown; transform?: unknown}>}
             if (!def?.props) continue
-            const srcPath = path.resolve(process.cwd(), `src/shaders/${def.name}/index.ts`)
+            const srcPath = path.resolve(process.cwd(), `src/arckhe-shaders/${def.name}/index.ts`)
             let src = ''
             try {
                 src = stripComments(fs.readFileSync(srcPath, 'utf8'))

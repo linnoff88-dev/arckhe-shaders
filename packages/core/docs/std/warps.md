@@ -62,7 +62,7 @@ One word is not a map: `displaceByLayer` reads a second layer, so it goes in `ef
 ## Example
 
 ```ts
-import {defineShader, p, warps, transformPosition, transformEdges} from 'shaders/std'
+import {defineShader, p, warps, transformPosition, transformEdges} from 'arckhe-shaders/std'
 
 // Twirl: twist the child around a draggable center, more the farther from it.
 export const Twirl = defineShader({

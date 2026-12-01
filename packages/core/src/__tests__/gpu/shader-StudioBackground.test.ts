@@ -6,7 +6,7 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import StudioBackground from '@coreroot/shaders/StudioBackground/index'
+import StudioBackground from '@coreroot/arckhe-shaders/StudioBackground/index'
 
 /**
  * StudioBackground port gate (Phase W6-B). Animated multi-light generator; scalars packed into vec4

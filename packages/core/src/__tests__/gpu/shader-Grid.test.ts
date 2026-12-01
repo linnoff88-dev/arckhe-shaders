@@ -7,7 +7,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Grid from '@coreroot/shaders/Grid/index'
+import Grid from '@coreroot/arckhe-shaders/Grid/index'
 import {gridCellCenterUV} from '@coreroot/gpu/kit/patternPaints'
 
 /**

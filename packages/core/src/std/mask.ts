@@ -118,7 +118,7 @@ export function crispStroke(opts: {distance: Expr; width: Expr | number; footpri
  * ```ts
  * effect: tintToward(p('color'), {amount: radialMask({center: p('center'), radius: p('radius'), falloff: p('falloff')}).times(p('intensity'))})
  * ```
- * @tip Also exported at the top level of `shaders/std`, so `radialMask` works without the `mask.` prefix.
+ * @tip Also exported at the top level of `arckhe-shaders/std`, so `radialMask` works without the `mask.` prefix.
  * @see softDisc
  */
 export function radialMask(slots: {center: PropRef; radius: PropRef; falloff: PropRef}): Scalar {

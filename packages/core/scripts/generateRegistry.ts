@@ -45,9 +45,9 @@ function updatePackageJson() {
         const shaderPath = resolve(shaderDir, dir.name, 'index.ts')
         if (fs.existsSync(shaderPath)) {
             const entry = {
-                types: `./dist/shaders/${dir.name}/index.d.ts`,
-                import: `./dist/shaders/${dir.name}/index.js`,
-                require: `./dist/shaders/${dir.name}/index.js`,
+                types: `./dist/arckhe-shaders/${dir.name}/index.d.ts`,
+                import: `./dist/arckhe-shaders/${dir.name}/index.js`,
+                require: `./dist/arckhe-shaders/${dir.name}/index.js`,
             }
             exports[`./${dir.name}`] = entry
             for (const oldName of readDeprecatedNames(shaderPath)) {
@@ -79,7 +79,7 @@ function generateShaderRegistry() {
 
     // Generate imports
     const imports = shaderDirs.map(dir =>
-        `import { componentDefinition as ${dir.name} } from './shaders/${dir.name}/index'`
+        `import { componentDefinition as ${dir.name} } from './arckhe-shaders/${dir.name}/index'`
     ).join('\n')
 
     // Generate shader definitions object

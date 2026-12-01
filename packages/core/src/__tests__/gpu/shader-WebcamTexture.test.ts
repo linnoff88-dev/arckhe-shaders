@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import WebcamTexture from '@coreroot/shaders/WebcamTexture/index'
+import WebcamTexture from '@coreroot/arckhe-shaders/WebcamTexture/index'
 import {applyMirror} from '@coreroot/gpu/kit/media'
 
 /**

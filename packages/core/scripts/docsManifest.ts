@@ -13,7 +13,7 @@
  *      by heading (see `parseCuration`).
  *
  * Plus two derived facts: "used by" (which library shaders import each word) and the import
- * path a word is reached through on `shaders/std` (a namespace member or a top-level export).
+ * path a word is reached through on `arckhe-shaders/std` (a namespace member or a top-level export).
  *
  * `buildDocsManifest` is pure and GPU-free: the core build writes it to `dist/docs-manifest.json`,
  * the coverage test asserts on it, and dotcom's generator calls it against the submodule.
@@ -55,7 +55,7 @@ export interface DocsCategory {
     group: string
     /** Source module, relative to `packages/core/src`. */
     module: string
-    /** How the category is reached from `shaders/std`: a namespace (`paint`) or top-level names. */
+    /** How the category is reached from `arckhe-shaders/std`: a namespace (`paint`) or top-level names. */
     access: {kind: 'namespace'; name: string} | {kind: 'top-level'}
     /** Curated (from the category's markdown file); absent when nobody has written it yet. */
     intro?: string
@@ -97,7 +97,7 @@ export interface DocsWord {
     /** Related word ids (from `@see`, resolved by name where possible). */
     see: string[]
     deprecated?: string
-    /** How to import and call it from `shaders/std`. */
+    /** How to import and call it from `arckhe-shaders/std`. */
     import: {statement: string; usage: string}
     /** Library shaders that use this word (by shader name). */
     usedBy: string[]
@@ -300,12 +300,12 @@ function listFiles(dir: string, pattern: RegExp): string[] {
     return out.sort()
 }
 
-// ── How `shaders/std` exposes each module ───────────────────────────────────────────────
+// ── How `arckhe-shaders/std` exposes each module ───────────────────────────────────────────────
 
 interface IndexAccess {
     /** module (relative to src, e.g. `std/paint/fields.ts`) → namespace name it is exported under. */
     namespaces: Map<string, string>
-    /** module → the names re-exported at the top level of `shaders/std`. */
+    /** module → the names re-exported at the top level of `arckhe-shaders/std`. */
     topLevel: Map<string, Set<string>>
     /** Nested namespace indexes (`std/effects/index.ts`) → their own namespace map. */
     nested: Map<string, Map<string, string>>
@@ -353,7 +353,7 @@ function accessForModule(module: string, access: IndexAccess): DocsCategory['acc
     return ns ? {kind: 'namespace', name: ns} : {kind: 'top-level'}
 }
 
-/** The names of `module` that are reachable from `shaders/std`; `null` = every export (a namespace). */
+/** The names of `module` that are reachable from `arckhe-shaders/std`; `null` = every export (a namespace). */
 function exportedNamesOf(module: string, access: IndexAccess): Set<string> | null {
     if (access.namespaces.has(module)) return null
     return access.topLevel.get(module) ?? new Set()
@@ -626,8 +626,8 @@ function baseWord(
     const ns = access.namespaces.get(module)
     const root = qualified.split('.')[0]
     const importInfo = ns
-        ? {statement: `import {${ns.split('.')[0]}} from 'shaders/std'`, usage: `${ns}.${qualified}`}
-        : {statement: `import {${root}} from 'shaders/std'`, usage: qualified}
+        ? {statement: `import {${ns.split('.')[0]}} from 'arckhe-shaders/std'`, usage: `${ns}.${qualified}`}
+        : {statement: `import {${root}} from 'arckhe-shaders/std'`, usage: qualified}
     return {
         id,
         name,
@@ -952,7 +952,7 @@ function resolveSee(words: Record<string, DocsWord>): void {
 // ── Version ─────────────────────────────────────────────────────────────────────────────
 
 function readEngineVersion(coreDir: string): string {
-    for (const candidate of [path.join(coreDir, '../shaders/package.json'), path.join(coreDir, 'package.json')]) {
+    for (const candidate of [path.join(coreDir, '../arckhe-shaders/package.json'), path.join(coreDir, 'package.json')]) {
         try {
             return JSON.parse(fs.readFileSync(candidate, 'utf8')).version
         } catch {
@@ -970,7 +970,7 @@ export function renderLlmsText(manifest: DocsManifest, options: {baseUrl?: strin
     const lines: string[] = [
         `# Shaders std vocabulary (engine ${manifest.engineVersion})`,
         '',
-        'Compose shaders from these words with `defineShader` from `shaders/std`. Every word is a plain TypeScript',
+        'Compose shaders from these words with `defineShader` from `arckhe-shaders/std`. Every word is a plain TypeScript',
         'function; the engine lowers the composition to WGSL at runtime. A `wgsl` body is the escape hatch.',
         '',
     ]
@@ -979,7 +979,7 @@ export function renderLlmsText(manifest: DocsManifest, options: {baseUrl?: strin
         for (const cid of group.categories) {
             const c = manifest.categories[cid]
             if (!c) continue
-            const accessText = c.access.kind === 'namespace' ? `\`import {${c.access.name.split('.')[0]}} from 'shaders/std'\`` : '`shaders/std` top level'
+            const accessText = c.access.kind === 'namespace' ? `\`import {${c.access.name.split('.')[0]}} from 'arckhe-shaders/std'\`` : '`arckhe-shaders/std` top level'
             lines.push(`### ${c.title} (${accessText})${base ? ` — ${base}/docs/primitives/${c.id}` : ''}`)
             if (c.intro) lines.push('', c.intro.split('\n\n')[0])
             lines.push('')
@@ -1000,8 +1000,8 @@ export function renderCategoryMarkdown(manifest: DocsManifest, categoryId: strin
     if (!c) throw new Error(`docs manifest: unknown category ${categoryId}`)
     const out: string[] = [`# ${c.title}`, '']
     const importLine = c.access.kind === 'namespace'
-        ? `import {${c.access.name.split('.')[0]}} from 'shaders/std'`
-        : `import {${c.words.slice(0, 3).map((id) => manifest.words[id]?.name).filter(Boolean).join(', ')}${c.words.length > 3 ? ', …' : ''}} from 'shaders/std'`
+        ? `import {${c.access.name.split('.')[0]}} from 'arckhe-shaders/std'`
+        : `import {${c.words.slice(0, 3).map((id) => manifest.words[id]?.name).filter(Boolean).join(', ')}${c.words.length > 3 ? ', …' : ''}} from 'arckhe-shaders/std'`
     out.push('```ts', importLine, '```', '')
     if (c.intro) out.push(c.intro, '')
     if (c.reach?.length) {

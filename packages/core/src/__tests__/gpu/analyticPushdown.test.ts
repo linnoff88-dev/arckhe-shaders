@@ -18,9 +18,9 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Bulge from '@coreroot/shaders/Bulge/index'
-import GroupDef from '@coreroot/shaders/Group/index'
-import Twirl from '@coreroot/shaders/Twirl/index'
+import Bulge from '@coreroot/arckhe-shaders/Bulge/index'
+import GroupDef from '@coreroot/arckhe-shaders/Group/index'
+import Twirl from '@coreroot/arckhe-shaders/Twirl/index'
 
 function mockRoot() {
     const buffer = {

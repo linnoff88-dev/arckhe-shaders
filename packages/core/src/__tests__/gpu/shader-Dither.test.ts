@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Dither from '@coreroot/shaders/Dither/index'
+import Dither from '@coreroot/arckhe-shaders/Dither/index'
 import {ditherBayerQuad, ditherPeriodic, ditherOrderedResult, ditherFloydSteinberg, ditherComposeCustom, ditherComposeSource, ditherLuma} from '@coreroot/gpu/kit/patternPaints'
 
 /**

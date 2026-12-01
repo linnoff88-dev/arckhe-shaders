@@ -14,7 +14,7 @@ import Particles, {
     makeParticleSplatKernel,
     makeParticleUpdateKernel,
     makeParticleResolveKernel,
-} from '@coreroot/shaders/Particles/index'
+} from '@coreroot/arckhe-shaders/Particles/index'
 
 /**
  * Particles gate — a TRUE 3D particle simulation (per-particle position/velocity state buffers):

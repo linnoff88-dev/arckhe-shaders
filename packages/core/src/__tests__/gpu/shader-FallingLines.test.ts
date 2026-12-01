@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import FallingLines from '@coreroot/shaders/FallingLines/index'
+import FallingLines from '@coreroot/arckhe-shaders/FallingLines/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

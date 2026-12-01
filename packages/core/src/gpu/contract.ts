@@ -533,7 +533,7 @@ export interface GpuShaderDefinition<T extends ComponentProps = ComponentProps> 
     /**
      * Former public names of this shader (a rename's back-compat surface). Each old name keeps
      * working everywhere a name is currency — framework named exports (alias re-exports of the
-     * SAME component, no duplication), `shaders/core/<OldName>` deep imports, JS-package `type`
+     * SAME component, no duplication), `arckhe-shaders/core/<OldName>` deep imports, JS-package `type`
      * strings, registry lookups (`getShaderByName`), and saved presets (dotcom migrates the type
      * to the canonical name at load) — but is never listed in UI surfaces (component picker,
      * docs, metadata), which enumerate canonical names only. Wired through the registry +

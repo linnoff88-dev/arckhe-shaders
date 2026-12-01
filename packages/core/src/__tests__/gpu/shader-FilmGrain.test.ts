@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import FilmGrain from '@coreroot/shaders/FilmGrain/index'
+import FilmGrain from '@coreroot/arckhe-shaders/FilmGrain/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

@@ -28,7 +28,7 @@ phrase failures in your own words.
 ## Example
 
 ```ts
-import {defineShader, p, media} from 'shaders/std'
+import {defineShader, p, media} from 'arckhe-shaders/std'
 
 // An image from a URL, fitted like CSS object-fit. The fit prop is a plain string.
 export const Photo = defineShader({

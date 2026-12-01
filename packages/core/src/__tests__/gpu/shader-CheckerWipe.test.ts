@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import CheckerWipe from '@coreroot/shaders/CheckerWipe/index'
+import CheckerWipe from '@coreroot/arckhe-shaders/CheckerWipe/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

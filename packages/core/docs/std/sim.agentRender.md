@@ -45,7 +45,7 @@ the agents; a resolve dispatches over every texel of the canvas, because it also
 ## Example
 
 ```ts
-import {defineShader, sim, transformColor} from 'shaders/std'
+import {defineShader, sim, transformColor} from 'arckhe-shaders/std'
 import {tgpu, d, agents} from '@coreroot/gpu/kit'
 import {makeCpuValueGetter, readAgentFrame, resolveRenderRes, SIZE_REF_RES} from '@coreroot/gpu/porters'
 

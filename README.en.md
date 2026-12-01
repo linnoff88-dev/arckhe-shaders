@@ -19,7 +19,7 @@ npm install shaders
 ```
 
 ```jsx
-import { Shader, LinearGradient, CursorTrail } from 'shaders/react'
+import { Shader, LinearGradient, CursorTrail } from 'arckhe-shaders/react'
 
 <Shader className="w-full h-64" disableTelemetry>
   <LinearGradient colorA="#0c0c10" colorB="#E2A23B" />

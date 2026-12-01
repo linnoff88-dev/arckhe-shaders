@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import DropShadow from '@coreroot/shaders/DropShadow/index'
+import DropShadow from '@coreroot/arckhe-shaders/DropShadow/index'
 import {dropShadowComposite} from '@coreroot/gpu/kit/motionBlur'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

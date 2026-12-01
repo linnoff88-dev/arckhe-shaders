@@ -2,11 +2,11 @@ import {describe, it, expect} from 'vitest'
 import * as std from '@coreroot/std'
 
 /**
- * The public authoring surface (`shaders/std`). Every vocabulary module under `src/std` must be
+ * The public authoring surface (`arckhe-shaders/std`). Every vocabulary module under `src/std` must be
  * reachable from the one entry an application can import — a word that exists in the repo but
  * not here is a word custom components cannot use. Add a line when a module is added.
  */
-describe('shaders/std exposes the whole vocabulary', () => {
+describe('arckhe-shaders/std exposes the whole vocabulary', () => {
     it('definition + wgsl + registry', () => {
         for (const name of ['defineShader', 'defineStd', 'wgsl', 'p', 'ctx', 'schema', 'registerShader', 'getRegisteredShader', 'animatedTime', 'colorStopsPropConfig', 'listPropConfig', 'listOf', 'accumulate', 'uniformOf', 'resolveArg', 'paintFrame']) {
             expect(typeof (std as Record<string, unknown>)[name], name).not.toBe('undefined')

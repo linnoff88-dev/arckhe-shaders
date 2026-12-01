@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import RectangularCoordinates from '@coreroot/shaders/RectangularCoordinates/index'
+import RectangularCoordinates from '@coreroot/arckhe-shaders/RectangularCoordinates/index'
 import {rectCoordsUV} from '@coreroot/gpu/kit/warpMaps'
 
 /**

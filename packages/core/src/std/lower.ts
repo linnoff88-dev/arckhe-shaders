@@ -484,7 +484,7 @@ function lowerStd<T extends ComponentProps>(definition: StdDefinition<T>): GpuSh
  *
  * @example
  * ```ts
- * import {defineShader, wgsl, transformColor, transformPosition} from 'shaders/std'
+ * import {defineShader, wgsl, transformColor, transformPosition} from 'arckhe-shaders/std'
  *
  * export const Halo = defineShader({
  *   name: 'Halo',

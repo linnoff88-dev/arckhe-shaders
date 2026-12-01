@@ -13,7 +13,7 @@ import Boids, {
     boidsUpdateKernel,
     makeBoidsSplatKernel,
     makeBoidsResolveKernel,
-} from '@coreroot/shaders/Boids/index'
+} from '@coreroot/arckhe-shaders/Boids/index'
 
 /**
  * Boids gate — a brute-force Reynolds flocking sim on a per-agent (pos/vel) storage buffer: an

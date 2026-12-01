@@ -33,7 +33,7 @@ on its own, since its value then varies across the canvas.
 ## Example
 
 ```ts
-import {defineShader, p, crosses, isValue, effects} from 'shaders/std'
+import {defineShader, p, crosses, isValue, effects} from 'arckhe-shaders/std'
 
 // Saturation: free while intensity sits at 1, rebuilt only when it leaves or returns.
 export const Saturation = defineShader({

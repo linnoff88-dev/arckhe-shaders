@@ -43,7 +43,7 @@ export const flooredMod1 = tgpu.fn([d.f32, d.f32], d.f32)((x, m) => {
 
 /**
  * Per-component floored modulo of a vec2 — the tiling primitive. Body is the exact math from
- * `shaders/HexGrid/index.ts`'s local copy (component-wise, not vector ops) so adopting it emits
+ * `arckhe-shaders/HexGrid/index.ts`'s local copy (component-wise, not vector ops) so adopting it emits
  * an identical body.
  */
 export const flooredMod2 = tgpu.fn([d.vec2f, d.vec2f], d.vec2f)((p, m) => {

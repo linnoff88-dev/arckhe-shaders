@@ -52,7 +52,7 @@ few lines. Shapes also combine with `math`: `mix` two distances to morph between
 ## Example
 
 ```ts
-import {defineShader, shape, math} from 'shaders/std'
+import {defineShader, shape, math} from 'arckhe-shaders/std'
 
 const {polygon, circle} = shape
 

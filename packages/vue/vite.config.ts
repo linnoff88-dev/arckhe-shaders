@@ -6,7 +6,7 @@ import { resolve } from 'path';
 import fs from 'fs';
 
 function getPackageVersion(): string {
-  const shadersPkgPath = resolve(__dirname, '../shaders/package.json')
+  const shadersPkgPath = resolve(__dirname, '../arckhe-shaders/package.json')
   const frameworkPkgPath = resolve(__dirname, 'package.json')
   if (fs.existsSync(shadersPkgPath)) {
     try {
@@ -48,7 +48,7 @@ export default defineConfig({
                 const relativePath = '../' + '../'.repeat(depth) + 'core'
 
                 // Rewrite shaders-core imports to relative paths
-                // Note: shaders-core/ShaderName maps to dist/shaders/ShaderName in core package
+                // Note: shaders-core/ShaderName maps to dist/arckhe-shaders/ShaderName in core package
                 // but shaders-core and shaders-core/telemetry map directly to dist/
                 content = content.replace(
                     /from ['"]shaders-core\/telemetry['"]/g,
@@ -60,7 +60,7 @@ export default defineConfig({
                 )
                 content = content.replace(
                     /from ['"]shaders-core\/([^'"]+)['"]/g,
-                    `from '${relativePath}/shaders/$1'`
+                    `from '${relativePath}/arckhe-shaders/$1'`
                 )
                 content = content.replace(
                     /from ['"]shaders-core['"]/g,
@@ -76,7 +76,7 @@ export default defineConfig({
                 )
                 content = content.replace(
                     /import\(['"]shaders-core\/([^'"]+)['"]\)/g,
-                    `import('${relativePath}/shaders/$1')`
+                    `import('${relativePath}/arckhe-shaders/$1')`
                 )
                 content = content.replace(
                     /import\(['"]shaders-core['"]\)/g,

@@ -41,7 +41,7 @@ GPU code.
 ## Example
 
 ```ts
-import {defineShader, p, sim, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, sim, transformColor, transformPosition} from 'arckhe-shaders/std'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {buildStableFluidsKernels, buildEmitterSplatKernel, buildFluidOutputKernel, mixExpr, vec4, ZERO} from '@coreroot/gpu/porters'
 import type {GpuFragmentParams, KitTexture, Expr} from '@coreroot/gpu/porters'

@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ConcentricSpin from '@coreroot/shaders/ConcentricSpin/index'
+import ConcentricSpin from '@coreroot/arckhe-shaders/ConcentricSpin/index'
 import {csRotateUV} from '@coreroot/gpu/kit/warpMaps'
 
 /**

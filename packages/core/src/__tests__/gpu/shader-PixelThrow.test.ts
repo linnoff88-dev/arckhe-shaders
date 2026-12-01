@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import PixelThrow from '@coreroot/shaders/PixelThrow/index'
+import PixelThrow from '@coreroot/arckhe-shaders/PixelThrow/index'
 
 /**
  * PixelThrow port gate (W7-C) — an RTT filter that drags the child along a per-frame CPU throw-field

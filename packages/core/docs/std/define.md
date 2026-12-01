@@ -5,7 +5,7 @@ draws. Hand it to `defineShader` and it becomes a component you can mount, nest,
 and animate like any shader in the library.
 
 ```ts
-import {defineShader, transformColor, transformPosition, wgsl} from 'shaders/std'
+import {defineShader, transformColor, transformPosition, wgsl} from 'arckhe-shaders/std'
 
 export const Halo = defineShader({
   name: 'Halo',                      // what the editor and preset JSON call it
@@ -58,7 +58,7 @@ Svelte or Solid. Call `registerShader(Halo)` when preset JSON should be able to 
 `type: 'Halo'`.
 
 ```tsx
-import {Shader, CustomShader, Blur} from 'shaders/react' // or shaders/vue, shaders/svelte, shaders/solid
+import {Shader, CustomShader, Blur} from 'arckhe-shaders/react' // or arckhe-shaders/vue, arckhe-shaders/svelte, arckhe-shaders/solid
 import {Halo} from './halo'
 
 <Shader>
@@ -95,7 +95,7 @@ import {Halo} from './halo'
 ## Example
 
 ```ts
-import {defineShader, wgsl, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, wgsl, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 // A generator: concentric color bands radiating from a draggable point, on its own clock.
 export const Halo = defineShader({

@@ -11,7 +11,7 @@ const CONFIG_FILENAMES = ['shaders.config.ts', 'shaders.config.mts', 'shaders.co
 const FRAMEWORKS: ShadersFramework[] = ['react', 'vue', 'svelte', 'solid']
 
 const FIELD_COMMENTS: Record<'framework' | 'project' | 'outDir', (value: string) => string> = {
-  framework: value => `Components are imported from 'shaders/${value}'`,
+  framework: value => `Components are imported from 'arckhe-shaders/${value}'`,
   project: () => 'Shaders project this codebase is connected to',
   outDir: () => 'Where `npx shaders install` writes component files'
 }
@@ -52,7 +52,7 @@ export async function readConfig(file: string): Promise<ConfigValues> {
 
 export function renderConfig(config: ShadersConfig): string {
   const lines = [
-    `import { defineConfig } from 'shaders/config'`,
+    `import { defineConfig } from 'arckhe-shaders/config'`,
     ``,
     `export default defineConfig({`
   ]

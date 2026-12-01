@@ -79,7 +79,7 @@ color from `paint:`. Wrap anything you read twice in `local` so it is computed o
 ## Example
 
 ```ts
-import {defineShader, p, uniformOf, animatedTime, math, frames, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, uniformOf, animatedTime, math, frames, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {add, sub, mul, sin, smoothstep, mix, splat3, local, vec4} = math
 

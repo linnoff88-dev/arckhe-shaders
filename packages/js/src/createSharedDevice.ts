@@ -20,7 +20,7 @@ import { debugWarn } from 'shaders-core'
  *
  * @example
  * ```js
- * import { createShader, createSharedDevice } from 'shaders/js'
+ * import { createShader, createSharedDevice } from 'arckhe-shaders/js'
  *
  * const gpu = await createSharedDevice()
  *

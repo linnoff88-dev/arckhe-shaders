@@ -1,7 +1,7 @@
 /**
  * `definePointwiseFilter` — the POINTWISE color-FILTER scaffold.
  *
- * This encodes the recipe that used to live as a prose comment in `shaders/Invert/index.ts`:
+ * This encodes the recipe that used to live as a prose comment in `arckhe-shaders/Invert/index.ts`:
  *
  * A pointwise adjustment filter is `requiresChild` but NOT `requiresRTT`. It operates on the
  * composed child color INLINE (`childNode.rgb` math) and never samples a texture — the composer

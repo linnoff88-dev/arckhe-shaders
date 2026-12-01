@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Marble from '@coreroot/shaders/Marble/index'
+import Marble from '@coreroot/arckhe-shaders/Marble/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /**

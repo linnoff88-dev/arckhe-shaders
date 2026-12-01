@@ -2,7 +2,7 @@ export type { PresetConfig, ComponentConfig } from 'shaders-core'
 
 export interface ShaderOptions {
   /**
-   * User-defined components (`defineShader(...)` results from `shaders/std`) this preset may
+   * User-defined components (`defineShader(...)` results from `arckhe-shaders/std`) this preset may
    * reference by `type`. Components registered globally with `registerShader` are found too.
    */
   components?: import('shaders-core').GpuShaderDefinition[]

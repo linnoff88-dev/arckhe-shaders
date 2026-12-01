@@ -12,7 +12,7 @@ import FloatingParticles, {
     floatingParticlesSplatKernel,
     floatingParticlesResolveKernel,
     makeFloatingParticlesSplatKernel,
-} from '@coreroot/shaders/FloatingParticles/index'
+} from '@coreroot/arckhe-shaders/FloatingParticles/index'
 
 /**
  * FloatingParticles v2 gate — the old procedural Voronoi field ported onto the shared agent sim

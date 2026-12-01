@@ -3,7 +3,7 @@ import {createRendererFromJSON} from '@coreroot/presetRenderer'
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import GaborNoise from '@coreroot/shaders/GaborNoise/index'
+import GaborNoise from '@coreroot/arckhe-shaders/GaborNoise/index'
 import {RootContainer} from './noiseHarness'
 
 /**

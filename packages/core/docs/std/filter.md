@@ -32,7 +32,7 @@ categories after this one and drop into the same `effect:` field.
 ## Example
 
 ```ts
-import {defineShader, p, tintToward, radialMask, isZero, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, tintToward, radialMask, isZero, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 // Vignette: tint the frame toward a color, more toward the edges, nothing at the center.
 export const Vignette = defineShader({

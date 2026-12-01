@@ -207,7 +207,7 @@ export function generatePresetCode(preset: PresetConfig, colorSpace?: 'p3-linear
     ? `, {\n${optionsLines.join('\n')}\n}`
     : ''
 
-  return `import { createShader } from 'shaders/js'
+  return `import { createShader } from 'arckhe-shaders/js'
 
 const shader = await createShader(document.getElementById("canvas"), {
   components: [

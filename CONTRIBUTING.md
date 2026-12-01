@@ -31,12 +31,12 @@ pnpm test        # the engine's test suite
 
 | Path | What it is |
 |---|---|
-| `packages/core` | The engine: the TypeGPU renderer (`src/gpu`), the std vocabulary (`src/std`), and one folder per component under `src/shaders/<Name>/index.ts` |
+| `packages/core` | The engine: the TypeGPU renderer (`src/gpu`), the std vocabulary (`src/std`), and one folder per component under `src/arckhe-shaders/<Name>/index.ts` |
 | `packages/shaders` | The `shaders` npm package: the build that generates every framework entry point from core |
 | `packages/vue`, `react`, `svelte`, `solid`, `js` | The framework bindings. Their component files are generated; edit the shader definition in core, not these |
 | `packages/core/docs/std` | The primitives reference source, and `STYLE.md`, the guide for writing doc comments |
 
-A component is a definition in core. The build reads every folder under `src/shaders/`, registers it, and generates the Vue, React, Svelte, Solid and JavaScript components from it. There's nothing to register by hand.
+A component is a definition in core. The build reads every folder under `src/arckhe-shaders/`, registers it, and generates the Vue, React, Svelte, Solid and JavaScript components from it. There's nothing to register by hand.
 
 ## Making a change
 

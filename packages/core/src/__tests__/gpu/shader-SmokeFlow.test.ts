@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import SmokeFlow, {splatKernel, jacobiKernel, outputKernel} from '@coreroot/shaders/SmokeFlow/index'
+import SmokeFlow, {splatKernel, jacobiKernel, outputKernel} from '@coreroot/arckhe-shaders/SmokeFlow/index'
 
 /** SmokeFlow port gate (W7-B) — cursor-driven Stable-Fluids (Smoke variant, no shape mask). */
 

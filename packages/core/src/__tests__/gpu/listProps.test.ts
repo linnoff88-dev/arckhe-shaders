@@ -5,7 +5,7 @@ import {
     listPropConfig, listSpecOf, resolveListItems, packList, listFieldName, listCountName,
     listDriverPath, parseListDriverPath, listHasDrivers, listPropTransform,
 } from '@coreroot/utilities/listProps'
-import Irradiance from '@coreroot/shaders/Irradiance/index'
+import Irradiance from '@coreroot/arckhe-shaders/Irradiance/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 
 /**

@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Neon from '@coreroot/shaders/Neon/index'
+import Neon from '@coreroot/arckhe-shaders/Neon/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

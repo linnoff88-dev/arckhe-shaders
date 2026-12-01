@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Ascii from '@coreroot/shaders/Ascii/index'
+import Ascii from '@coreroot/arckhe-shaders/Ascii/index'
 import {asciiGrid, asciiAtlasUV, asciiCompose} from '@coreroot/gpu/kit/stylizePaints'
 
 /**

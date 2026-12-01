@@ -6,9 +6,9 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr, RegistryView, RegistryNode} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Godrays from '@coreroot/shaders/Godrays/index'
-import LensFlare from '@coreroot/shaders/LensFlare/index'
-import FlutedGlass from '@coreroot/shaders/FlutedGlass/index'
+import Godrays from '@coreroot/arckhe-shaders/Godrays/index'
+import LensFlare from '@coreroot/arckhe-shaders/LensFlare/index'
+import FlutedGlass from '@coreroot/arckhe-shaders/FlutedGlass/index'
 
 /**
  * D2-E misc generators/filters gate. Godrays + LensFlare are animated procedural generators

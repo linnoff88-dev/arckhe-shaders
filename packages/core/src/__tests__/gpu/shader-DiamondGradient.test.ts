@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import DiamondGradient from '@coreroot/shaders/DiamondGradient/index'
+import DiamondGradient from '@coreroot/arckhe-shaders/DiamondGradient/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {diamondDist, repeatRings} = gradientPaints

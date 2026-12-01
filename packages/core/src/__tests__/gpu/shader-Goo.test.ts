@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Goo from '@coreroot/shaders/Goo/index'
+import Goo from '@coreroot/arckhe-shaders/Goo/index'
 
 /**
  * Goo gate (W7-B → std sweep) — a wet-liquid shape-effect GENERATOR: a volumetric SDF field

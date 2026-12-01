@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Bend from '@coreroot/shaders/Bend/index'
+import Bend from '@coreroot/arckhe-shaders/Bend/index'
 import {bendRemap} from '@coreroot/gpu/kit/warpMaps'
 
 /**

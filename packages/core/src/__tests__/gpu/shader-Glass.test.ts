@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Glass from '@coreroot/shaders/Glass/index'
+import Glass from '@coreroot/arckhe-shaders/Glass/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

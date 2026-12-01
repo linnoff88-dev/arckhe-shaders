@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import VideoTexture from '@coreroot/shaders/VideoTexture/index'
+import VideoTexture from '@coreroot/arckhe-shaders/VideoTexture/index'
 
 /**
  * VideoTexture port gate (Phase D4 — the first media shader + the external-texture path). GPU-free:

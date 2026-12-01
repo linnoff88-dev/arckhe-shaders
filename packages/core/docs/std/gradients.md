@@ -29,7 +29,7 @@ made with `transformPosition`. The result goes in the definition's `paint:` fiel
 ## Example
 
 ```ts
-import {defineShader, p, gradients, transformColor, transformPosition, transformColorSpace, colorSpaceOptions} from 'shaders/std'
+import {defineShader, p, gradients, transformColor, transformPosition, transformColorSpace, colorSpaceOptions} from 'arckhe-shaders/std'
 
 // A tapered beam: wide and soft at the start, tight at the end, red core fading to blue.
 export const Beam = defineShader({

@@ -39,7 +39,7 @@ engraving replaces the layer, so its definition sets `blendWithChildren: false`.
 ## Example
 
 ```ts
-import {defineShader, p, effects, crosses, transformColor} from 'shaders/std'
+import {defineShader, p, effects, crosses, transformColor} from 'arckhe-shaders/std'
 
 const {bleedWarp, kuwahara, paperGrain, wash} = effects.stylize
 

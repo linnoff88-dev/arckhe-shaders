@@ -94,7 +94,7 @@ export function usageHint(ctx: ProjectContext, entry: LockEntry): string {
 
 export async function fetchCode(credentials: Credentials, id: string, framework: ShadersFramework): Promise<CodeResponse> {
   try {
-    return await api<CodeResponse>(`/api/plugin/shaders/${encodeURIComponent(id)}/code`, {
+    return await api<CodeResponse>(`/api/plugin/arckhe-shaders/${encodeURIComponent(id)}/code`, {
       token: credentials.accessToken,
       query: { format: framework }
     })

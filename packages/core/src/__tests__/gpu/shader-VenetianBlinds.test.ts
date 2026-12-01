@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import VenetianBlinds from '@coreroot/shaders/VenetianBlinds/index'
+import VenetianBlinds from '@coreroot/arckhe-shaders/VenetianBlinds/index'
 import * as reveal from '@coreroot/gpu/kit/reveal'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

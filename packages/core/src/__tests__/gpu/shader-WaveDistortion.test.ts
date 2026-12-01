@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import WaveDistortion from '@coreroot/shaders/WaveDistortion/index'
+import WaveDistortion from '@coreroot/arckhe-shaders/WaveDistortion/index'
 import {waveDistortSine, waveDistortTriangle} from '@coreroot/gpu/kit/warpMaps'
 
 /**

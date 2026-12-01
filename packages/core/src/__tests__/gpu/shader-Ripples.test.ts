@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Ripples from '@coreroot/shaders/Ripples/index'
+import Ripples from '@coreroot/arckhe-shaders/Ripples/index'
 import {ripplesMask} from '@coreroot/gpu/kit/patternPaints'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

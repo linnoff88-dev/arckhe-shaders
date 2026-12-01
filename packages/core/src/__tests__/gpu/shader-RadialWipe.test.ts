@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import RadialWipe from '@coreroot/shaders/RadialWipe/index'
+import RadialWipe from '@coreroot/arckhe-shaders/RadialWipe/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

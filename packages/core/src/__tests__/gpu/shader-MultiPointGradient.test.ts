@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import MultiPointGradient from '@coreroot/shaders/MultiPointGradient/index'
+import MultiPointGradient from '@coreroot/arckhe-shaders/MultiPointGradient/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {mpgFactors} = gradientPaints

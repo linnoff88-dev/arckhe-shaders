@@ -75,7 +75,7 @@ light drawn over transparency closes with `emissiveAlpha` from `compose`.
 ## Example
 
 ```ts
-import {defineShader, p, light, compose, math, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, light, compose, math, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {radialFrame, withFrame, modulate, glowPoint, softRayLobes, featherMask} = light
 

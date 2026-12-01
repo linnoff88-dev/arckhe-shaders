@@ -55,7 +55,7 @@ displacement are all you need, declare them with `simulate.grid` instead.
 ## Example
 
 ```ts
-import {defineShader, p, sim, effects, warps, transformEdges} from 'shaders/std'
+import {defineShader, p, sim, effects, warps, transformEdges} from 'arckhe-shaders/std'
 
 const {gridSim} = sim.grids
 const {springLatticeField} = effects.pointerFields

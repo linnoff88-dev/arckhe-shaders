@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorOps} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Invert from '@coreroot/shaders/Invert/index'
+import Invert from '@coreroot/arckhe-shaders/Invert/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 const {invert} = colorOps

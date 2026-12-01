@@ -30,7 +30,7 @@ effects: 0 at a center, 1 past a radius, plugged straight into an effect's amoun
 ## Example
 
 ```ts
-import {defineShader, p, uniformOf, math, mask, frames, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, p, uniformOf, math, mask, frames, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {add, sub, mul, div, clamp, local, vec4} = math
 

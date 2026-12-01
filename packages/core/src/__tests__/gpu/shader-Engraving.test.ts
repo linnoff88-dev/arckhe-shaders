@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Engraving from '@coreroot/shaders/Engraving/index'
+import Engraving from '@coreroot/arckhe-shaders/Engraving/index'
 import {hatchPlate, spiralPlate} from '@coreroot/std/effects/stylize'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

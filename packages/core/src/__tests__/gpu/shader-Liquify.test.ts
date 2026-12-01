@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Liquify from '@coreroot/shaders/Liquify/index'
+import Liquify from '@coreroot/arckhe-shaders/Liquify/index'
 import {springLatticeKernel, springLatticeOutputKernel} from '@coreroot/std/effects/pointerFields'
 import {liquifyOffsetUV} from '@coreroot/gpu/kit/warpMaps'
 

@@ -25,7 +25,7 @@ Angles are in degrees and go through `transformAngle`. Strengths are 0–1.
 ## Example
 
 ```ts
-import {defineShader, p, effects, transformAngle} from 'shaders/std'
+import {defineShader, p, effects, transformAngle} from 'arckhe-shaders/std'
 
 const {chromaticFan} = effects.lens
 const {gatherStack} = effects.blurs

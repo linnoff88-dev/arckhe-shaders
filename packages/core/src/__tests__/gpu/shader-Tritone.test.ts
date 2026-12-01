@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, colorOps} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Tritone from '@coreroot/shaders/Tritone/index'
+import Tritone from '@coreroot/arckhe-shaders/Tritone/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 const {tritoneFactors} = colorOps

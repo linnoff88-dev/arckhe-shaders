@@ -191,7 +191,7 @@ export function renderPreviewFile(framework: ShadersFramework, component: string
     case 'react':
     case 'solid':
       return [
-        `import { Preview } from 'shaders/${framework}'`,
+        `import { Preview } from 'arckhe-shaders/${framework}'`,
         ``,
         ...note.map(l => `// ${l}`),
         `export default function ${component}() {`,
@@ -203,7 +203,7 @@ export function renderPreviewFile(framework: ShadersFramework, component: string
       return [
         `<script setup lang="ts">`,
         ...note.map(l => `// ${l}`),
-        `import { Preview } from 'shaders/vue'`,
+        `import { Preview } from 'arckhe-shaders/vue'`,
         `</script>`,
         ``,
         `<template>`,
@@ -215,7 +215,7 @@ export function renderPreviewFile(framework: ShadersFramework, component: string
       return [
         `<script lang="ts">`,
         ...note.map(l => `  // ${l}`),
-        `  import { Preview } from 'shaders/svelte'`,
+        `  import { Preview } from 'arckhe-shaders/svelte'`,
         `</script>`,
         ``,
         `<Preview presetId="${preset.id}" />`,

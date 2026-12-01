@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Swirl from '@coreroot/shaders/Swirl/index'
+import Swirl from '@coreroot/arckhe-shaders/Swirl/index'
 import {gradientPaints} from '@coreroot/gpu/kit'
 
 const {flowLayers, unitThreshold, shimmerPulse} = gradientPaints

@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Irradiance from '@coreroot/shaders/Irradiance/index'
+import Irradiance from '@coreroot/arckhe-shaders/Irradiance/index'
 import {
     buildIrradianceKernel, analyticField, svgField, volumetricField,
     irradianceAnalyticLayout, irradianceSvgLayout, irradianceFieldLayout, accumulateKernel, copyKernel,

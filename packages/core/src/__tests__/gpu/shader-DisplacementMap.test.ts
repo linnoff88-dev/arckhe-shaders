@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import DisplacementMap from '@coreroot/shaders/DisplacementMap/index'
+import DisplacementMap from '@coreroot/arckhe-shaders/DisplacementMap/index'
 
 /**
  * DisplacementMap port gate. The FIRST layer-prop consumer: `source` is a compileTime 'layer'-typed

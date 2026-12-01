@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Voronoi from '@coreroot/shaders/Voronoi/index'
+import Voronoi from '@coreroot/arckhe-shaders/Voronoi/index'
 
 /**
  * Voronoi port gate (Phase W6-B). Animated cellular generator with a 3×3 neighbour loop, a worley

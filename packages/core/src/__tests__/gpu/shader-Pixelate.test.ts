@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Pixelate from '@coreroot/shaders/Pixelate/index'
+import Pixelate from '@coreroot/arckhe-shaders/Pixelate/index'
 import {pixelateSample} from '@coreroot/gpu/kit/motionBlur'
 
 /**

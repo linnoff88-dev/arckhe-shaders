@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Mirror from '@coreroot/shaders/Mirror/index'
+import Mirror from '@coreroot/arckhe-shaders/Mirror/index'
 import {mirrorReflect} from '@coreroot/gpu/kit/warpMaps'
 
 /**

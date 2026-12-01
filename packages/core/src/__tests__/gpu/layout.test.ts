@@ -7,10 +7,10 @@
 import { describe, it, expect } from 'vitest'
 import { computeLayout, computeTreeLayout, resolveLayoutConfig, layoutBlockSize, computeGroupBlockRects, type LayoutNodeView } from '../../utilities/layout'
 import { registerNaturalSize } from '../../utilities/naturalSize'
-import { componentDefinition as Circle } from '../../shaders/Circle'
-import { componentDefinition as Saturation } from '../../shaders/Saturation'
-import { componentDefinition as ImageTexture } from '../../shaders/ImageTexture'
-import { componentDefinition as Group } from '../../shaders/Group'
+import { componentDefinition as Circle } from '../../arckhe-shaders/Circle'
+import { componentDefinition as Saturation } from '../../arckhe-shaders/Saturation'
+import { componentDefinition as ImageTexture } from '../../arckhe-shaders/ImageTexture'
+import { componentDefinition as Group } from '../../arckhe-shaders/Group'
 
 const CW = 1920
 const CH = 1080

@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import DiamondWipe from '@coreroot/shaders/DiamondWipe/index'
+import DiamondWipe from '@coreroot/arckhe-shaders/DiamondWipe/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

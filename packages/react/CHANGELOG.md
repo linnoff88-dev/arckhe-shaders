@@ -1,4 +1,4 @@
-# shaders/react
+# arckhe-shaders/react
 
 ## 1.7.0
 
@@ -9,7 +9,7 @@
 ### Patch Changes
 
 - Updated dependencies [19cc77d]
-  - shaders/core@1.7.0
+  - arckhe-shaders/core@1.7.0
 
 ## 1.6.4
 
@@ -17,7 +17,7 @@
 
 - 816377d: Attept at React 19
 - Updated dependencies [816377d]
-  - shaders/core@1.6.4
+  - arckhe-shaders/core@1.6.4
 
 ## 1.6.3
 
@@ -25,7 +25,7 @@
 
 - 7700c44: Fix UMD
 - Updated dependencies [7700c44]
-  - shaders/core@1.6.3
+  - arckhe-shaders/core@1.6.3
 
 ## 1.6.2
 
@@ -33,7 +33,7 @@
 
 - 4c3a25b: Fix: UMD
 - Updated dependencies [4c3a25b]
-  - shaders/core@1.6.2
+  - arckhe-shaders/core@1.6.2
 
 ## 1.6.1
 
@@ -41,7 +41,7 @@
 
 - 0e9e489: Addt pearl shaders
 - Updated dependencies [0e9e489]
-  - shaders/core@1.6.1
+  - arckhe-shaders/core@1.6.1
 
 ## 1.6.0
 
@@ -52,18 +52,18 @@
 ### Patch Changes
 
 - Updated dependencies [484d91c]
-  - shaders/core@1.6.0
+  - arckhe-shaders/core@1.6.0
 
 ## 1.5.0
 
 ### Minor Changes
 
-- 0580996: Added support for declarative JS with shaders/js
+- 0580996: Added support for declarative JS with arckhe-shaders/js
 
 ### Patch Changes
 
 - Updated dependencies [0580996]
-  - shaders/core@1.5.0
+  - arckhe-shaders/core@1.5.0
 
 ## 1.4.0
 
@@ -74,7 +74,7 @@
 ### Patch Changes
 
 - Updated dependencies [096e8e7]
-  - shaders/core@1.4.0
+  - arckhe-shaders/core@1.4.0
 
 ## 1.3.1
 
@@ -82,7 +82,7 @@
 
 - 0014571: fix: svelte 5 reactivity
 - Updated dependencies [0014571]
-  - shaders/core@1.3.1
+  - arckhe-shaders/core@1.3.1
 
 ## 1.3.0
 
@@ -93,7 +93,7 @@
 ### Patch Changes
 
 - Updated dependencies [5dc9a27]
-  - shaders/core@1.3.0
+  - arckhe-shaders/core@1.3.0
 
 ## 1.2.0
 
@@ -104,7 +104,7 @@
 ### Patch Changes
 
 - Updated dependencies [73ac836]
-  - shaders/core@1.2.0
+  - arckhe-shaders/core@1.2.0
 
 ## 1.1.15
 
@@ -112,7 +112,7 @@
 
 - a9523e8: added satin shaders
 - Updated dependencies [a9523e8]
-  - shaders/core@1.1.15
+  - arckhe-shaders/core@1.1.15
 
 ## 1.1.14
 
@@ -120,7 +120,7 @@
 
 - 989456c: addt synthesis shaders
 - Updated dependencies [989456c]
-  - shaders/core@1.1.14
+  - arckhe-shaders/core@1.1.14
 
 ## 1.1.13
 
@@ -128,7 +128,7 @@
 
 - 92abf75: multiple synthesis shaders
 - Updated dependencies [92abf75]
-  - shaders/core@1.1.13
+  - arckhe-shaders/core@1.1.13
 
 ## 1.1.12
 
@@ -136,7 +136,7 @@
 
 - 5f47dbb: Added synthesis2
 - Updated dependencies [5f47dbb]
-  - shaders/core@1.1.12
+  - arckhe-shaders/core@1.1.12
 
 ## 1.1.11
 
@@ -144,7 +144,7 @@
 
 - d3ecde9: starting point for synthesis collection
 - Updated dependencies [d3ecde9]
-  - shaders/core@1.1.11
+  - arckhe-shaders/core@1.1.11
 
 ## 1.1.10
 
@@ -152,7 +152,7 @@
 
 - 2c47e55: more license key work
 - Updated dependencies [2c47e55]
-  - shaders/core@1.1.10
+  - arckhe-shaders/core@1.1.10
 
 ## 1.1.9
 
@@ -160,7 +160,7 @@
 
 - 9bfe456: license key check
 - Updated dependencies [9bfe456]
-  - shaders/core@1.1.9
+  - arckhe-shaders/core@1.1.9
 
 ## 1.1.8
 
@@ -168,7 +168,7 @@
 
 - 422b98a: Added license files
 - Updated dependencies [422b98a]
-  - shaders/core@1.1.8
+  - arckhe-shaders/core@1.1.8
 
 ## 1.1.7
 

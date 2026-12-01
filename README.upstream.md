@@ -42,7 +42,7 @@ Every effect is a component. `<Shader>` renders the canvas; its children are lay
 ### React
 
 ```jsx
-import { Shader, LinearGradient, CursorTrail } from 'shaders/react'
+import { Shader, LinearGradient, CursorTrail } from 'arckhe-shaders/react'
 
 <Shader className="w-full h-64">
   <LinearGradient colorA="#0f172a" colorB="#7c3aed" />
@@ -56,7 +56,7 @@ Get started with [Shaders for React](https://shaders.com/react).
 
 ```html
 <script setup>
-import { Shader, LinearGradient, CursorTrail } from 'shaders/vue'
+import { Shader, LinearGradient, CursorTrail } from 'arckhe-shaders/vue'
 </script>
 
 <template>
@@ -73,7 +73,7 @@ Get started with [Shaders for Vue](https://shaders.com/vue).
 
 ```svelte
 <script>
-  import { Shader, LinearGradient, CursorTrail } from 'shaders/svelte'
+  import { Shader, LinearGradient, CursorTrail } from 'arckhe-shaders/svelte'
 </script>
 
 <Shader class="w-full h-64">
@@ -87,7 +87,7 @@ Get started with [Shaders for Svelte](https://shaders.com/svelte).
 ### Solid
 
 ```tsx
-import { Shader, LinearGradient, CursorTrail } from 'shaders/solid'
+import { Shader, LinearGradient, CursorTrail } from 'arckhe-shaders/solid'
 
 <Shader class="w-full h-64">
   <LinearGradient colorA="#0f172a" colorB="#7c3aed" />
@@ -100,7 +100,7 @@ Get started with [Shaders for Solid](https://shaders.com/solid).
 ### JavaScript
 
 ```javascript
-import { createShader } from 'shaders/js'
+import { createShader } from 'arckhe-shaders/js'
 
 await createShader(document.getElementById('my-shader'), {
   components: [
@@ -145,7 +145,7 @@ Read the [CLI guide](https://shaders.com/docs/guide/cli).
 
 Give your coding agent the same tools you have:
 
--   **Agent skill:** `npx shaders skill` (or `npx skills add shader-effects-inc/shaders`) installs a [skill](skills/shaders/SKILL.md) that teaches your agent the component library, how layers compose, and the CLI workflow. `npx shaders connect` adds it for you. [Skill guide](https://shaders.com/docs/guide/agent-skill).
+-   **Agent skill:** `npx shaders skill` (or `npx skills add shader-effects-inc/shaders`) installs a [skill](skills/arckhe-shaders/SKILL.md) that teaches your agent the component library, how layers compose, and the CLI workflow. `npx shaders connect` adds it for you. [Skill guide](https://shaders.com/docs/guide/agent-skill).
 -   **MCP server:** `npx shaders@latest install-mcp` configures Claude Code, Cursor, Codex, Windsurf, Copilot and others. Your agent can find, install and edit the shaders you design. Works on any account, free included. [MCP guide](https://shaders.com/docs/guide/mcp).
 -   **llms.txt:** [shaders.com/llms.txt](https://shaders.com/llms.txt) indexes every docs page, and [shaders.com/llms-full.txt](https://shaders.com/llms-full.txt) carries the full component reference with props, defaults and ranges.
 
@@ -168,7 +168,7 @@ Everything above is free. [Pro](https://shaders.com/pricing) adds the library an
 If you need a brand new component, you can write one. A component is a plain object passed to `defineShader`: a name, its props, and what to draw at each pixel. Mount it with `<CustomShader>` like any other component.
 
 ```ts
-import { defineShader, wgsl, transformColor, transformPosition } from 'shaders/std'
+import { defineShader, wgsl, transformColor, transformPosition } from 'arckhe-shaders/std'
 
 export const Halo = defineShader({
   name: 'Halo',
@@ -195,7 +195,7 @@ The guide covers both ways to write the pixel part: composing it from the std pr
 
 Issues and pull requests are welcome. View the [contributing guide](./CONTRIBUTING.md) before starting, and for anything more than a bug fix, open an issue to discuss it before the PR.
 
-The engine lives in `packages/core`, with one folder per component under `src/shaders/`. The framework packages are generated from it.
+The engine lives in `packages/core`, with one folder per component under `src/arckhe-shaders/`. The framework packages are generated from it.
 
 ```bash
 pnpm install

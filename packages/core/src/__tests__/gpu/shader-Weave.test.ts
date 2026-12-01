@@ -6,7 +6,7 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Weave from '@coreroot/shaders/Weave/index'
+import Weave from '@coreroot/arckhe-shaders/Weave/index'
 
 /**
  * Weave port gate (Phase W6-B). Static tiling generator. fwidth AA → GPU-only (resolve+snapshot, no

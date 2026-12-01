@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import BrushedMetal from '@coreroot/shaders/BrushedMetal/index'
+import BrushedMetal from '@coreroot/arckhe-shaders/BrushedMetal/index'
 import {materialParts} from '@coreroot/gpu/kit'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

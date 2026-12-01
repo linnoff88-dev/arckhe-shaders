@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d, fields, colorMixing} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Vignette from '@coreroot/shaders/Vignette/index'
+import Vignette from '@coreroot/arckhe-shaders/Vignette/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

@@ -33,7 +33,7 @@ shape stay cheap.
 ## Example
 
 ```ts
-import {defineShader, animatedTime, materials, volume, math, transformColor, transformPosition} from 'shaders/std'
+import {defineShader, animatedTime, materials, volume, math, transformColor, transformPosition} from 'arckhe-shaders/std'
 
 const {shapedSurface, surfaceField, viewRay, hashNoise, silhouette, guarded, insideShape} = materials
 const {interiorRay, turbulentMedium, volumeMarch} = volume

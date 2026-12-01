@@ -4,7 +4,7 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Scratches from '@coreroot/shaders/Scratches/index'
+import Scratches from '@coreroot/arckhe-shaders/Scratches/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /**

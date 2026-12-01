@@ -1,11 +1,11 @@
-// Public `shaders/config` entry point — the typed helper used by the
+// Public `arckhe-shaders/config` entry point — the typed helper used by the
 // `shaders.config.ts` file that `npx shaders connect` writes into a project.
 // Kept dependency-free: it's imported by tooling, never by app code.
 
 export type ShadersFramework = 'react' | 'vue' | 'svelte' | 'solid'
 
 export interface ShadersConfig {
-  /** UI framework the installed components target (`shaders/<framework>`). */
+  /** UI framework the installed components target (`arckhe-shaders/<framework>`). */
   framework: ShadersFramework
   /**
    * ID of the shaders.com project this codebase is connected to. Set by

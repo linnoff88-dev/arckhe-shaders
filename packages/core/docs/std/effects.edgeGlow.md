@@ -37,8 +37,8 @@ alpha over a transparent background, so it composites over whatever sits behind 
 ## Example
 
 ```ts
-import {defineShader, effects, materials, math, call, animatedTime, transformPosition, transformColor, transformColorSpace} from 'shaders/std'
-import type {Expr} from 'shaders/std'
+import {defineShader, effects, materials, math, call, animatedTime, transformPosition, transformColor, transformColorSpace} from 'arckhe-shaders/std'
+import type {Expr} from 'arckhe-shaders/std'
 
 const {heartbeatPulse, edgeGlowBand, orbitSpotsAccum, edgeGlowAccumZero, edgeGlowAccumColorFor, edgeGlowCompose} = effects.edgeGlow
 

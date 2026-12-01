@@ -39,7 +39,7 @@ lower-level families take over: `sim.grids`, `sim.fluids`, `sim.feedback`, `sim.
 ## Example
 
 ```ts
-import {defineShader, p, simulate, op, pointer, pointerSpeed, displaceBy, transformEdges} from 'shaders/std'
+import {defineShader, p, simulate, op, pointer, pointerSpeed, displaceBy, transformEdges} from 'arckhe-shaders/std'
 
 // A 128-cell wave field the pointer stirs. The engine keeps two frames of history for the wave,
 // tracks the pointer (a jump into the canvas is not a stroke), and sleeps once the field has decayed.

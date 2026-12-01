@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Obsidian from '@coreroot/shaders/Obsidian/index'
+import Obsidian from '@coreroot/arckhe-shaders/Obsidian/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

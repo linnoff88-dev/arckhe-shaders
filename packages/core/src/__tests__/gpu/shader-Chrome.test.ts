@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Chrome from '@coreroot/shaders/Chrome/index'
+import Chrome from '@coreroot/arckhe-shaders/Chrome/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

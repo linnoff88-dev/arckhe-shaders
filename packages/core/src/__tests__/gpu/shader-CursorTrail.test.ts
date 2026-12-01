@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import CursorTrail, {cursorTrailScan} from '@coreroot/shaders/CursorTrail/index'
+import CursorTrail, {cursorTrailScan} from '@coreroot/arckhe-shaders/CursorTrail/index'
 
 /**
  * CursorTrail — analytic capsule-chain redesign (replaced the 128×128 stamp/decay compute grid).

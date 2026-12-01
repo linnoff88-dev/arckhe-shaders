@@ -4,7 +4,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import ErosionNoise from '@coreroot/shaders/ErosionNoise/index'
+import ErosionNoise from '@coreroot/arckhe-shaders/ErosionNoise/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /**

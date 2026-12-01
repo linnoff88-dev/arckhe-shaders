@@ -1,7 +1,7 @@
 import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Vesica from '@coreroot/shaders/Vesica/index'
+import Vesica from '@coreroot/arckhe-shaders/Vesica/index'
 import {composeShape, resolveShapeWgsl, structuralHashInputs} from './helpers/shapeRegistry'
 
 /**

@@ -26,7 +26,7 @@ const listeners = new Set<(name: string, definition: GpuShaderDefinition | null)
  *
  * @example
  * ```ts
- * import {createShader} from 'shaders/js'
+ * import {createShader} from 'arckhe-shaders/js'
  * import {Halo} from './halo'
  *
  * registerShader(Halo)

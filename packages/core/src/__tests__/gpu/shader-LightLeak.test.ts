@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import LightLeak from '@coreroot/shaders/LightLeak/index'
+import LightLeak from '@coreroot/arckhe-shaders/LightLeak/index'
 import {lightfields} from '@coreroot/gpu/kit'
 
 import {buildRegistry, RootContainer} from './noiseHarness'

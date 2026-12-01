@@ -272,8 +272,8 @@ async function copySvelteSource() {
       content = content.replace(/"shaders-core\/telemetry"/g, `"${normalizedPath}/telemetry/index.js"`)
       content = content.replace(/'shaders-core\/utilities\/([^']+)'/g, `'${normalizedPath}/utilities/$1/index.js'`)
       content = content.replace(/"shaders-core\/utilities\/([^"]+)"/g, `"${normalizedPath}/utilities/$1/index.js"`)
-      content = content.replace(/'shaders-core\/([^']+)'/g, `'${normalizedPath}/shaders/$1/index.js'`)
-      content = content.replace(/"shaders-core\/([^"]+)"/g, `"${normalizedPath}/shaders/$1/index.js"`)
+      content = content.replace(/'shaders-core\/([^']+)'/g, `'${normalizedPath}/arckhe-shaders/$1/index.js'`)
+      content = content.replace(/"shaders-core\/([^"]+)"/g, `"${normalizedPath}/arckhe-shaders/$1/index.js"`)
       content = content.replace(/'shaders-core'/g, `'${normalizedPath}/index.js'`)
       content = content.replace(/"shaders-core"/g, `"${normalizedPath}/index.js"`)
     }
@@ -337,9 +337,9 @@ async function rewriteJsImports() {
         // Handle utilities separately (maps directly to core/utilities/*)
         content = content.replace(/'shaders-core\/utilities\/([^']+)'/g, `'${normalizedPath}/utilities/$1/index.js'`)
         content = content.replace(/"shaders-core\/utilities\/([^"]+)"/g, `"${normalizedPath}/utilities/$1/index.js"`)
-        // Other subpaths are shaders (map to core/shaders/*)
-        content = content.replace(/'shaders-core\/([^']+)'/g, `'${normalizedPath}/shaders/$1/index.js'`)
-        content = content.replace(/"shaders-core\/([^"]+)"/g, `"${normalizedPath}/shaders/$1/index.js"`)
+        // Other subpaths are shaders (map to core/arckhe-shaders/*)
+        content = content.replace(/'shaders-core\/([^']+)'/g, `'${normalizedPath}/arckhe-shaders/$1/index.js'`)
+        content = content.replace(/"shaders-core\/([^"]+)"/g, `"${normalizedPath}/arckhe-shaders/$1/index.js"`)
         // Main module
         content = content.replace(/'shaders-core'/g, `'${normalizedPath}/index.js'`)
         content = content.replace(/"shaders-core"/g, `"${normalizedPath}/index.js"`)
@@ -390,9 +390,9 @@ async function verifyTypeImports() {
         // Handle utilities separately (maps directly to dist/utilities/*)
         content = content.replace(/'shaders-core\/utilities\/([^']+)'/g, `'${normalizedPath}/utilities/$1'`)
         content = content.replace(/"shaders-core\/utilities\/([^"]+)"/g, `"${normalizedPath}/utilities/$1"`)
-        // Other subpaths are shaders (map to dist/shaders/*)
-        content = content.replace(/'shaders-core\/([^']+)'/g, `'${normalizedPath}/shaders/$1'`)
-        content = content.replace(/"shaders-core\/([^"]+)"/g, `"${normalizedPath}/shaders/$1"`)
+        // Other subpaths are shaders (map to dist/arckhe-shaders/*)
+        content = content.replace(/'shaders-core\/([^']+)'/g, `'${normalizedPath}/arckhe-shaders/$1'`)
+        content = content.replace(/"shaders-core\/([^"]+)"/g, `"${normalizedPath}/arckhe-shaders/$1"`)
         // Main module
         content = content.replace(/'shaders-core'/g, `'${normalizedPath}'`)
         content = content.replace(/"shaders-core"/g, `"${normalizedPath}"`)
@@ -413,7 +413,7 @@ async function verifyTypeImports() {
  * Deprecated (former) shader names declared in a shader's `deprecatedNames: [...]` field, read by
  * text scan of the shader's built output (the field is a pure string-literal array by convention —
  * see GpuShaderDefinition.deprecatedNames). Old names get ALIAS export entries pointing at the
- * canonical folder's files, so old deep imports (`shaders/core/DOMTexture`) keep resolving with
+ * canonical folder's files, so old deep imports (`arckhe-shaders/core/DOMTexture`) keep resolving with
  * zero file duplication.
  */
 async function readDeprecatedNames(shaderIndexJsPath: string): Promise<string[]> {
@@ -488,9 +488,9 @@ async function updatePackageExports() {
   // canonical files — this also OVERWRITES the stale entry a rename leaves behind).
   for (const shader of shaderDirs) {
     const entry = {
-      types: `./dist/core/shaders/${shader}/index.d.ts`,
-      import: `./dist/core/shaders/${shader}/index.js`,
-      require: `./dist/core/shaders/${shader}/index.js`
+      types: `./dist/core/arckhe-shaders/${shader}/index.d.ts`,
+      import: `./dist/core/arckhe-shaders/${shader}/index.js`,
+      require: `./dist/core/arckhe-shaders/${shader}/index.js`
     }
     pkg.exports[`./core/${shader}`] = entry
     for (const oldName of deprecatedNamesMap[shader] ?? []) {
@@ -532,14 +532,14 @@ async function updatePackageExports() {
 
   // Add each shader to typesVersions (+ deprecated-name aliases → the canonical types)
   for (const shader of shaderDirs) {
-    typesVersions[`core/${shader}`] = [`./dist/core/shaders/${shader}/index.d.ts`]
+    typesVersions[`core/${shader}`] = [`./dist/core/arckhe-shaders/${shader}/index.d.ts`]
     for (const oldName of deprecatedNamesMap[shader] ?? []) {
-      typesVersions[`core/${oldName}`] = [`./dist/core/shaders/${shader}/index.d.ts`]
+      typesVersions[`core/${oldName}`] = [`./dist/core/arckhe-shaders/${shader}/index.d.ts`]
     }
   }
 
   // Also add the wildcard pattern for any shaders not explicitly listed
-  typesVersions['core/*'] = ['./dist/core/shaders/*/index.d.ts']
+  typesVersions['core/*'] = ['./dist/core/arckhe-shaders/*/index.d.ts']
 
   pkg.typesVersions = { '*': typesVersions }
 
@@ -565,10 +565,10 @@ export {
 } from './registry.js'
 
 // Note: Framework-specific imports should use subpath imports:
-// import { Shader, LinearGradient } from 'shaders/vue'
-// import { Shader, LinearGradient } from 'shaders/react'
-// import { Shader, LinearGradient } from 'shaders/svelte'
-// import { Shader, LinearGradient } from 'shaders/solid'
+// import { Shader, LinearGradient } from 'arckhe-shaders/vue'
+// import { Shader, LinearGradient } from 'arckhe-shaders/react'
+// import { Shader, LinearGradient } from 'arckhe-shaders/svelte'
+// import { Shader, LinearGradient } from 'arckhe-shaders/solid'
 `
 
   await fs.writeFile(path.join(distDir, 'index.js'), indexContent)
@@ -590,7 +590,7 @@ export type { ShaderMetadata } from './registry'
 }
 
 /**
- * Build a single-file ESM bundle of `shaders/react` for CDN consumption
+ * Build a single-file ESM bundle of `arckhe-shaders/react` for CDN consumption
  * (Framer code components, etc.). The published `./react` entry point is a
  * thin re-export of ~100 sibling shader modules — efficient for tree-shaking
  * Vite/webpack consumers but unfit for CDN delivery, which would require one
@@ -634,7 +634,7 @@ async function bundleReactForFramer() {
 }
 
 /**
- * Build a single-file ESM bundle of `shaders/js` for direct CDN consumption
+ * Build a single-file ESM bundle of `arckhe-shaders/js` for direct CDN consumption
  * (WordPress, plain HTML, no bundler required).
  *
  * Output: `dist/js/bundle.js` — minified, version-pinned via the package banner.
@@ -672,7 +672,7 @@ async function bundleJsForCDN() {
 }
 
 /**
- * Build the `shaders/config` entry (src/config.ts → dist/config.js + .d.ts):
+ * Build the `arckhe-shaders/config` entry (src/config.ts → dist/config.js + .d.ts):
  * the `defineConfig` helper that `npx shaders connect` writes into a project's
  * shaders.config.ts. Dependency-free, so a plain esbuild transform + tsc
  * declaration emit is all it needs.

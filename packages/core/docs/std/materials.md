@@ -104,7 +104,7 @@ debugging. Leave it out.
 ## Example
 
 ```ts
-import {defineShader, p, uniformOf, paint, frames, materials, compose, math, transformColor, transformColorSpace, colorSpaceOptions} from 'shaders/std'
+import {defineShader, p, uniformOf, paint, frames, materials, compose, math, transformColor, transformColorSpace, colorSpaceOptions} from 'arckhe-shaders/std'
 
 const {add, mul, dot, vec3, vec4} = math
 const {noiseField, warped, scaledVolume, tone, pair} = paint

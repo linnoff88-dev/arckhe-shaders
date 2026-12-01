@@ -44,7 +44,7 @@ pointwise pass. `progress` has no clock of its own; drive it from a prop.
 ## Example
 
 ```ts
-import {defineShader, p, effects, transformBoolean} from 'shaders/std'
+import {defineShader, p, effects, transformBoolean} from 'arckhe-shaders/std'
 
 const {reveal, coverage} = effects.reveal
 

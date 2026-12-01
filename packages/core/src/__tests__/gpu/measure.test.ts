@@ -5,14 +5,14 @@
 import { describe, it, expect } from 'vitest'
 import { measureNode } from '../../utilities/measure'
 import { registerNaturalSize } from '../../utilities/naturalSize'
-import { componentDefinition as Circle } from '../../shaders/Circle'
-import { componentDefinition as Ellipse } from '../../shaders/Ellipse'
-import { componentDefinition as Blob } from '../../shaders/Blob'
-import { componentDefinition as Trapezoid } from '../../shaders/Trapezoid'
-import { componentDefinition as Saturation } from '../../shaders/Saturation'
-import { componentDefinition as ImageTexture } from '../../shaders/ImageTexture'
-import { componentDefinition as VideoTexture } from '../../shaders/VideoTexture'
-import { componentDefinition as WebcamTexture } from '../../shaders/WebcamTexture'
+import { componentDefinition as Circle } from '../../arckhe-shaders/Circle'
+import { componentDefinition as Ellipse } from '../../arckhe-shaders/Ellipse'
+import { componentDefinition as Blob } from '../../arckhe-shaders/Blob'
+import { componentDefinition as Trapezoid } from '../../arckhe-shaders/Trapezoid'
+import { componentDefinition as Saturation } from '../../arckhe-shaders/Saturation'
+import { componentDefinition as ImageTexture } from '../../arckhe-shaders/ImageTexture'
+import { componentDefinition as VideoTexture } from '../../arckhe-shaders/VideoTexture'
+import { componentDefinition as WebcamTexture } from '../../arckhe-shaders/WebcamTexture'
 
 const CW = 1920
 const CH = 1080

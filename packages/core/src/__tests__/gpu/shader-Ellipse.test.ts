@@ -6,7 +6,7 @@ import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/compos
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import Ellipse from '@coreroot/shaders/Ellipse/index'
+import Ellipse from '@coreroot/arckhe-shaders/Ellipse/index'
 
 /**
  * Ellipse gate. Resolve+snapshot the generator; assert the distance algebra lowers through

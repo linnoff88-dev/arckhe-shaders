@@ -6,7 +6,7 @@ import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import TiltShift from '@coreroot/shaders/TiltShift/index'
+import TiltShift from '@coreroot/arckhe-shaders/TiltShift/index'
 import {buildTiltShiftFillGraph, buildTiltShiftFillMapGraph, tiltShiftBlurAmount, intensityToRadius, INTENSITY_TO_RADIUS, VARIABLE_BLUR_DISPERSION_SPREAD} from '@coreroot/gpu/kit/blur'
 
 /**

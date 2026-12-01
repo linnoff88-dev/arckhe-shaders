@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import AngularBlur from '@coreroot/shaders/AngularBlur/index'
+import AngularBlur from '@coreroot/arckhe-shaders/AngularBlur/index'
 import {angularBlurTapCoord, MOTION_BLUR_WEIGHTS, MOTION_BLUR_TAP_COUNT} from '@coreroot/gpu/kit/motionBlur'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

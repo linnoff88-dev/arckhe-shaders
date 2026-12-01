@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import {createGpuUniformsMap} from '@coreroot/gpu/uniformBridge'
 import {colorToRGBA} from '@coreroot/gpu/transforms'
-import LinearGradient from '@coreroot/shaders/LinearGradient/index'
+import LinearGradient from '@coreroot/arckhe-shaders/LinearGradient/index'
 import type {GpuShaderDefinition, GpuUniformsMap} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
 

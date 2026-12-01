@@ -4,7 +4,7 @@ import {composeNodeTree} from '@coreroot/gpu/composer'
 import {shaderRendererGPU} from '@coreroot/gpu/index'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import BlueNoise from '@coreroot/shaders/BlueNoise/index'
+import BlueNoise from '@coreroot/arckhe-shaders/BlueNoise/index'
 import {buildRegistry, RootContainer} from './noiseHarness'
 
 /** BlueNoise port gate (D1-C) — a STATIC per-pixel generator (no animatedTime). */

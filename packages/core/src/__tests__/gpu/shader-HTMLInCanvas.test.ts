@@ -5,7 +5,7 @@ import {SystemUniforms} from '@coreroot/gpu/kit/coords'
 import {composeNodeTree, type ComposeOptions} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, RegistryView, RegistryNode, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
 import type {NodeMetadata} from '@coreroot/types'
-import HTMLInCanvas from '@coreroot/shaders/HTMLInCanvas/index'
+import HTMLInCanvas from '@coreroot/arckhe-shaders/HTMLInCanvas/index'
 
 /**
  * HTMLInCanvas port gate. CANNOT be smoked headless (the WICG copyElementImageToTexture

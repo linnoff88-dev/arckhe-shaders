@@ -62,7 +62,7 @@ The result is a paint: put it in the definition's `paint:` field.
 ## Example
 
 ```ts
-import {defineShader, p, paint, transformColor, transformColorSpace, colorSpaceOptions, colorStopsPropConfig} from 'shaders/std'
+import {defineShader, p, paint, transformColor, transformColorSpace, colorSpaceOptions, colorStopsPropConfig} from 'arckhe-shaders/std'
 
 const {rampOver, tone, scaledVolume, warped, noiseField, stops} = paint
 

@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import HexGrid from '@coreroot/shaders/HexGrid/index'
+import HexGrid from '@coreroot/arckhe-shaders/HexGrid/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /** HexGrid port gate (D1-F). Honeycomb SDF pattern; fwidth AA → resolve + smoke coverage. */

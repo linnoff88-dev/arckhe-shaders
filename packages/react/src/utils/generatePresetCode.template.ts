@@ -287,8 +287,8 @@ export function generatePresetCode(preset: PresetConfig, colorSpace?: 'p3-linear
   const allImports = ['Shader', ...sortedTypes]
 
   const importStatement = allImports.length > 3
-    ? `import {\n  ${allImports.join(',\n  ')},\n} from 'shaders/react'`
-    : `import { ${allImports.join(', ')} } from 'shaders/react'`
+    ? `import {\n  ${allImports.join(',\n  ')},\n} from 'arckhe-shaders/react'`
+    : `import { ${allImports.join(', ')} } from 'arckhe-shaders/react'`
 
   return `${importStatement}
 

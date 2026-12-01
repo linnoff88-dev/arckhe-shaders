@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Frost from '@coreroot/shaders/Frost/index'
+import Frost from '@coreroot/arckhe-shaders/Frost/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

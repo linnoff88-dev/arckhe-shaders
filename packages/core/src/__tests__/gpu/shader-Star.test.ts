@@ -1,7 +1,7 @@
 import {describe, it, expect} from 'vitest'
 import {tgpu} from '@coreroot/gpu/kit'
 import type {GpuShaderDefinition} from '@coreroot/gpu/contract'
-import Star from '@coreroot/shaders/Star/index'
+import Star from '@coreroot/arckhe-shaders/Star/index'
 import {composeShape, resolveShapeWgsl, structuralHashInputs} from './helpers/shapeRegistry'
 
 /**

@@ -36,8 +36,8 @@ unpremultiply the final colour.
 ## Example
 
 ```ts
-import {defineShader, effects, math, call} from 'shaders/std'
-import type {Expr, GpuFragmentParams, KitTexture} from 'shaders/std'
+import {defineShader, effects, math, call} from 'arckhe-shaders/std'
+import type {Expr, GpuFragmentParams, KitTexture} from 'arckhe-shaders/std'
 
 const {voronoiRegionField, cellLaneUVFor, crackGeom, crackRefractUV, crackShardCompose} = effects.fracture
 const {vec4, div, max, sub, mul, float} = math

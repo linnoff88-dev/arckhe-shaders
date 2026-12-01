@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, collectStructuralHashInputs, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Crystal from '@coreroot/shaders/Crystal/index'
+import Crystal from '@coreroot/arckhe-shaders/Crystal/index'
 import {buildRegistry, RootContainer} from './_patternHarness'
 
 /**

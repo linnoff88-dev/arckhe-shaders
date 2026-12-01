@@ -2,7 +2,7 @@ import {describe, it, expect} from 'vitest'
 import {tgpu, d} from '@coreroot/gpu/kit'
 import {composeNodeTree, call} from '@coreroot/gpu/composer'
 import type {GpuShaderDefinition, GpuFragmentParams, Expr} from '@coreroot/gpu/contract'
-import Sharpness from '@coreroot/shaders/Sharpness/index'
+import Sharpness from '@coreroot/arckhe-shaders/Sharpness/index'
 import {sharpnessTapUV, sharpnessCompose} from '@coreroot/gpu/kit/motionBlur'
 import {buildRegistry, RootContainer} from './_patternHarness'
 

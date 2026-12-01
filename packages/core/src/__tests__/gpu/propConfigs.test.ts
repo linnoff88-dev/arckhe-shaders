@@ -7,15 +7,15 @@ import {
     shapeColorSpaceProp,
     shapeStrokeProps,
 } from '@coreroot/utilities/propConfigs'
-import {componentDefinition as circle} from '@coreroot/shaders/Circle'
-import {componentDefinition as heart} from '@coreroot/shaders/Heart'
-import {componentDefinition as ring} from '@coreroot/shaders/Ring'
-import {componentDefinition as mirror} from '@coreroot/shaders/Mirror'
-import {componentDefinition as twirl} from '@coreroot/shaders/Twirl'
-import {componentDefinition as bulge} from '@coreroot/shaders/Bulge'
-import {componentDefinition as reflectivePlane} from '@coreroot/shaders/ReflectivePlane'
-import {componentDefinition as imageTexture} from '@coreroot/shaders/ImageTexture'
-import {componentDefinition as webcamTexture} from '@coreroot/shaders/WebcamTexture'
+import {componentDefinition as circle} from '@coreroot/arckhe-shaders/Circle'
+import {componentDefinition as heart} from '@coreroot/arckhe-shaders/Heart'
+import {componentDefinition as ring} from '@coreroot/arckhe-shaders/Ring'
+import {componentDefinition as mirror} from '@coreroot/arckhe-shaders/Mirror'
+import {componentDefinition as twirl} from '@coreroot/arckhe-shaders/Twirl'
+import {componentDefinition as bulge} from '@coreroot/arckhe-shaders/Bulge'
+import {componentDefinition as reflectivePlane} from '@coreroot/arckhe-shaders/ReflectivePlane'
+import {componentDefinition as imageTexture} from '@coreroot/arckhe-shaders/ImageTexture'
+import {componentDefinition as webcamTexture} from '@coreroot/arckhe-shaders/WebcamTexture'
 
 /**
  * Gate A assertion for the prop-config factories: each factory's output must deep-equal the inline

@@ -1,6 +1,6 @@
 # Shaders — efectos WebGPU para sitios web (espejo + guía ARCKHÉ)
 
-[![Sitios con Shaders](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-shaders/guia/es/)
+[![Sitios con Shaders](https://linnoff88-dev.github.io/arckhe-shaders/guia/)](https://linnoff88-dev.github.io/arckhe-shaders/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

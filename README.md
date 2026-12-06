@@ -39,4 +39,4 @@ Este repositório é um **espelho** de [shader-effects-inc/shaders](https://gith
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-shaders)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-shaders/)

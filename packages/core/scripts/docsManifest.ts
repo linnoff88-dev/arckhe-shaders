@@ -319,7 +319,7 @@ function readIndexAccess(program: ts.Program, srcDir: string): IndexAccess {
         const abs = path.resolve(path.dirname(from.fileName), specifier)
         const candidates = [`${abs}.ts`, path.join(abs, 'index.ts'), abs]
         const found = candidates.find((c) => fs.existsSync(c))
-        return path.relative(srcDir, found ?? `${abs}.ts`)
+        return path.relative(srcDir, found ?? `${abs}.ts`).replace(/\\/g, '/')
     }
     const visit = (file: ts.SourceFile, prefix: string | null) => {
         for (const st of file.statements) {

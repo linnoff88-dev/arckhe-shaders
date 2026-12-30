@@ -12,8 +12,8 @@ importers:
         specifier: ^20.17.11
         version: 20.19.20
       '@vitejs/plugin-vue':
-        specifier: ^5.2.1
-        version: 5.2.4(rolldown-vite@7.1.16(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@20.19.20)(esbuild@0.25.10)(jiti@2.7.0)(terser@5.48.0)(tsx@4.20.6)(yaml@2.9.0))(vue@3.5.39(typescript@5.7.3))
+        specifier: ^6.0.2
+        version: 6.1.2(rolldown-vite@7.1.16(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@20.19.20)(esbuild@0.25.10)(jiti@2.7.0)(terser@5.48.0)(tsx@4.20.6)(yaml@2.9.0))(vue@3.5.39(typescript@5.7.3))
       '@vueuse/components':
         specifier: ^10.11.1
         version: 10.11.1(vue@3.5.39(typescript@5.7.3))
@@ -1134,6 +1134,9 @@ packages:
   '@rolldown/pluginutils@1.0.0-beta.42':
     resolution: {integrity: sha512-N7pQzk9CyE7q0bBN/q0J8s6Db279r5kUZc6d7/wWRe9/zXqC52HQovVyu6iXPIDY4BEzzgbVLhVFXrOuGJ22ZQ==}
 
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@rollup/pluginutils@5.3.0':
     resolution: {integrity: sha512-5EdhGZtnu3V88ces7s53hhfK5KSASnJZv8Lulpc04cWO3REESroJXg73DFsOmgbU2BhwV0E20bu2IDZb3VKW4Q==}
     engines: {node: '>=14.0.0'}
@@ -1461,12 +1464,12 @@ packages:
     peerDependencies:
       vite: ^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
 
-  '@vitejs/plugin-vue@5.2.4':
-    resolution: {integrity: sha512-7Yx/SXSOcQq5HiiV3orevHUFn+pmMB4cgbEkDYgnkUWb0WfeQ/wa2yFv6D5ICiCQOVpjA7vYDXrC7AGO8yjDHA==}
-    engines: {node: ^18.0.0 || >=20.0.0}
+  '@vitejs/plugin-vue@6.1.2':
+    resolution: {integrity: sha512-y8jggAgWIHNKA9/L15iEosqYrxIev4pj2akrYMfJ2VSLpLjRSJOakEj36g/QF1pxwN+I68B1PfayJ6kPREBdAA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: ^5.0.0 || ^6.0.0
-      vue: ^3.2.25
+      vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@vitest/expect@4.0.15':
     resolution: {integrity: sha512-Gfyva9/GxPAWXIWjyGDli9O+waHDC0Q0jaLdFP1qPAUUfo1FEXPXUfUkp3eZA0sSq340vPycSyOlYUeM15Ft1w==}
@@ -4010,6 +4013,8 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.0-beta.42': {}
 
+  '@rolldown/pluginutils@1.1.2': {}
+
   '@rollup/pluginutils@5.3.0(rollup@4.62.2)':
     dependencies:
       '@types/estree': 1.0.8
@@ -4346,8 +4351,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue@5.2.4(rolldown-vite@7.1.16(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@20.19.20)(esbuild@0.25.10)(jiti@2.7.0)(terser@5.48.0)(tsx@4.20.6)(yaml@2.9.0))(vue@3.5.39(typescript@5.7.3))':
+  '@vitejs/plugin-vue@6.1.2(rolldown-vite@7.1.16(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@20.19.20)(esbuild@0.25.10)(jiti@2.7.0)(terser@5.48.0)(tsx@4.20.6)(yaml@2.9.0))(vue@3.5.39(typescript@5.7.3))':
     dependencies:
+      '@rolldown/pluginutils': 1.1.2
       vite: rolldown-vite@7.1.16(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@20.19.20)(esbuild@0.25.10)(jiti@2.7.0)(terser@5.48.0)(tsx@4.20.6)(yaml@2.9.0)
       vue: 3.5.39(typescript@5.7.3)
 

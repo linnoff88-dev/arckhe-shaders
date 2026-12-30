@@ -11,7 +11,7 @@
   ],
   "devDependencies": {
     "@types/node": "^20.17.11",
-    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitejs/plugin-vue": "^6.0.2",
     "@vueuse/components": "^10.11.1",
     "@vueuse/core": "^10.11.1",
     "changelogen": "^0.6.2",
